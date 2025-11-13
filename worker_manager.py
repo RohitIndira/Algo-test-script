@@ -138,7 +138,7 @@ class Worker:
             
             # Start the scraper process
             self.process = await asyncio.create_subprocess_exec(
-                sys.executable, "reddit_multi_scraper.py",
+                sys.executable, "reddit_scraper_dataentity.py",
                 env=env,
                 stdout=asyncio.subprocess.PIPE,
                 stderr=asyncio.subprocess.PIPE

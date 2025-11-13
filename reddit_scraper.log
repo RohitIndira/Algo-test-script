@@ -6616,3 +6616,2076 @@
 2025-11-13 18:33:51,942 [INFO] [SCRAPE COMPLETE] r/Ethtrader - Collected 8 posts
 2025-11-13 18:33:51,943 [INFO] [SHUTDOWN] Cleanup complete
 2025-11-13 18:33:51,943 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:17:43,643 [INFO] ================================================================================
+2025-11-13 23:17:43,644 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:17:43,644 [INFO] ================================================================================
+2025-11-13 23:17:43,711 [ERROR] Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x726aa9c0a1a0>
+2025-11-13 23:24:33,726 [INFO] ================================================================================
+2025-11-13 23:24:33,726 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,726 [INFO] ================================================================================
+2025-11-13 23:24:33,726 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,730 [INFO] ================================================================================
+2025-11-13 23:24:33,730 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,731 [INFO] ================================================================================
+2025-11-13 23:24:33,731 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,765 [INFO] ================================================================================
+2025-11-13 23:24:33,765 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,765 [INFO] ================================================================================
+2025-11-13 23:24:33,765 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,770 [INFO] ================================================================================
+2025-11-13 23:24:33,770 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,770 [INFO] ================================================================================
+2025-11-13 23:24:33,770 [INFO] ================================================================================
+2025-11-13 23:24:33,770 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,770 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,770 [INFO] ================================================================================
+2025-11-13 23:24:33,770 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,771 [INFO] ================================================================================
+2025-11-13 23:24:33,771 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,771 [INFO] ================================================================================
+2025-11-13 23:24:33,771 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,779 [INFO] ================================================================================
+2025-11-13 23:24:33,779 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,779 [INFO] ================================================================================
+2025-11-13 23:24:33,779 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,781 [INFO] ================================================================================
+2025-11-13 23:24:33,781 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,781 [INFO] ================================================================================
+2025-11-13 23:24:33,781 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,781 [INFO] ================================================================================
+2025-11-13 23:24:33,782 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,782 [INFO] ================================================================================
+2025-11-13 23:24:33,782 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,784 [INFO] ================================================================================
+2025-11-13 23:24:33,784 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,784 [INFO] ================================================================================
+2025-11-13 23:24:33,784 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,788 [INFO] ================================================================================
+2025-11-13 23:24:33,788 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,788 [INFO] ================================================================================
+2025-11-13 23:24:33,788 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,797 [INFO] ================================================================================
+2025-11-13 23:24:33,797 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,798 [INFO] ================================================================================
+2025-11-13 23:24:33,798 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,799 [INFO] ================================================================================
+2025-11-13 23:24:33,799 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,799 [INFO] ================================================================================
+2025-11-13 23:24:33,799 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:33,802 [INFO] ================================================================================
+2025-11-13 23:24:33,802 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:24:33,802 [INFO] ================================================================================
+2025-11-13 23:24:33,803 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Using subreddits from WORKER: Solana
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Using subreddits from WORKER: EthereumClassic
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Using subreddits from WORKER: Cryptocurrency
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Worker ID: worker_13
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Using subreddits from WORKER: Filecoin
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Worker ID: worker_3
+2025-11-13 23:24:34,032 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Worker ID: worker_10
+2025-11-13 23:24:34,032 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Worker ID: worker_5
+2025-11-13 23:24:34,032 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,032 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,032 [INFO] [SCRAPE START] r/Solana - Historical scrape (last 30 days)
+2025-11-13 23:24:34,032 [INFO] [SCRAPE START] r/EthereumClassic - Historical scrape (last 30 days)
+2025-11-13 23:24:34,032 [INFO] [SCRAPE START] r/Cryptocurrency - Historical scrape (last 30 days)
+2025-11-13 23:24:34,032 [INFO] [SCRAPE START] r/Filecoin - Historical scrape (last 30 days)
+2025-11-13 23:24:34,032 [INFO] [CONFIG] Using subreddits from WORKER: Bittensor_
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Worker ID: worker_12
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Using subreddits from WORKER: bitcoin
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Using subreddits from WORKER: Ethtrader
+2025-11-13 23:24:34,033 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Worker ID: worker_11
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Using subreddits from WORKER: Polkadot
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Worker ID: worker_8
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Using subreddits from WORKER: Btc
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Using subreddits from WORKER: BitcoinCash
+2025-11-13 23:24:34,033 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Worker ID: worker_7
+2025-11-13 23:24:34,033 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Worker ID: worker_4
+2025-11-13 23:24:34,033 [INFO] [CONFIG] Worker ID: worker_1
+2025-11-13 23:24:34,033 [INFO] [SCRAPE START] r/Bittensor_ - Historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [SCRAPE START] r/bitcoin - Historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [SCRAPE START] r/Ethtrader - Historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [SCRAPE START] r/Polkadot - Historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [SCRAPE START] r/Btc - Historical scrape (last 30 days)
+2025-11-13 23:24:34,033 [INFO] [SCRAPE START] r/BitcoinCash - Historical scrape (last 30 days)
+2025-11-13 23:24:34,035 [INFO] [CONFIG] Using subreddits from WORKER: Monero
+2025-11-13 23:24:34,035 [INFO] [CONFIG] Worker ID: worker_9
+2025-11-13 23:24:34,035 [INFO] [CONFIG] Using subreddits from WORKER: WallstreetBets
+2025-11-13 23:24:34,035 [INFO] [CONFIG] Using subreddits from WORKER: Cryptomarkets
+2025-11-13 23:24:34,035 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,035 [INFO] [CONFIG] Worker ID: worker_2
+2025-11-13 23:24:34,035 [INFO] [CONFIG] Worker ID: worker_6
+2025-11-13 23:24:34,035 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,035 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,035 [INFO] [SCRAPE START] r/Monero - Historical scrape (last 30 days)
+2025-11-13 23:24:34,035 [INFO] [CONFIG] Using subreddits from WORKER: bittensor_
+2025-11-13 23:24:34,035 [INFO] [CONFIG] Worker ID: worker_14
+2025-11-13 23:24:34,035 [INFO] [SCRAPE START] r/WallstreetBets - Historical scrape (last 30 days)
+2025-11-13 23:24:34,035 [INFO] [SCRAPE START] r/Cryptomarkets - Historical scrape (last 30 days)
+2025-11-13 23:24:34,036 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:24:34,036 [INFO] [SCRAPE START] r/bittensor_ - Historical scrape (last 30 days)
+2025-11-13 23:24:34,330 [ERROR] [SCRAPE ERROR] r/Solana loop failed: OAuthException: invalid_grant error processing request
+2025-11-13 23:24:34,330 [INFO] [SAVE] 0 posts → reddit_data_Solana.json
+2025-11-13 23:24:34,330 [INFO] [SCRAPE COMPLETE] r/Solana - Collected 0 posts
+2025-11-13 23:24:34,330 [INFO] [PHASE 1] Historical scrape complete
+2025-11-13 23:24:34,330 [INFO] [PHASE 2] Starting live streaming mode
+2025-11-13 23:24:34,331 [INFO] [STREAM START] r/Solana - Live streaming mode
+2025-11-13 23:24:34,331 [INFO] [STREAM] Loaded existing data from reddit_data_Solana.json
+2025-11-13 23:24:34,448 [ERROR] [SCRAPE ERROR] r/bittensor_ loop failed: OAuthException: invalid_grant error processing request
+2025-11-13 23:24:34,448 [INFO] [SAVE] 0 posts → reddit_data_bittensor_.json
+2025-11-13 23:24:34,448 [INFO] [SCRAPE COMPLETE] r/bittensor_ - Collected 0 posts
+2025-11-13 23:24:34,449 [INFO] [PHASE 1] Historical scrape complete
+2025-11-13 23:24:34,449 [INFO] [PHASE 2] Starting live streaming mode
+2025-11-13 23:24:34,449 [INFO] [STREAM START] r/bittensor_ - Live streaming mode
+2025-11-13 23:24:34,449 [INFO] [STREAM] Loaded existing data from reddit_data_bittensor_.json
+2025-11-13 23:24:34,639 [ERROR] [STREAM FATAL] r/Solana: OAuthException: invalid_grant error processing request
+2025-11-13 23:24:34,639 [INFO] [SAVE] 0 posts → reddit_data_Solana.json
+2025-11-13 23:24:34,639 [INFO] [STREAM END] r/Solana
+2025-11-13 23:24:34,640 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:24:34,772 [ERROR] [STREAM FATAL] r/bittensor_: OAuthException: invalid_grant error processing request
+2025-11-13 23:24:34,772 [INFO] [SAVE] 0 posts → reddit_data_bittensor_.json
+2025-11-13 23:24:34,773 [INFO] [STREAM END] r/bittensor_
+2025-11-13 23:24:34,773 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:24:36,190 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,279 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,378 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,440 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,559 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,606 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,677 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,712 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,763 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:36,779 [INFO] [RATE UPDATE] remaining=998.0, resets_in=323.0s
+2025-11-13 23:24:36,784 [INFO] [r/Filecoin] POST 1: Filecoin 25% Token Burn?... (8 comments)
+2025-11-13 23:24:36,902 [INFO] [RATE UPDATE] remaining=998.0, resets_in=323.0s
+2025-11-13 23:24:36,903 [INFO] [r/bitcoin] POST 1: Just broke 100k. Good time to buy!... (0 comments)
+2025-11-13 23:24:36,973 [INFO] [RATE UPDATE] remaining=998.0, resets_in=323.0s
+2025-11-13 23:24:36,974 [INFO] [r/EthereumClassic] POST 1: Ethereum Classic Vision — Why Sovereignty Matters Now More T... (3 comments)
+2025-11-13 23:24:37,013 [INFO] [RATE UPDATE] remaining=998.0, resets_in=323.0s
+2025-11-13 23:24:37,014 [INFO] [r/Bittensor_] POST 1: James Altucher & JJ: Bittensor, the Open Source 2.0 That’s R... (0 comments)
+2025-11-13 23:24:37,054 [INFO] [RATE UPDATE] remaining=952.0, resets_in=324.0s
+2025-11-13 23:24:37,330 [INFO] [RATE UPDATE] remaining=998.0, resets_in=322.0s
+2025-11-13 23:24:37,330 [INFO] [r/Cryptomarkets] POST 1: so i’ve been cleaning up my 2024 trades and tested three too... (0 comments)
+2025-11-13 23:24:37,348 [INFO] [RATE UPDATE] remaining=998.0, resets_in=322.0s
+2025-11-13 23:24:37,349 [INFO] [r/Cryptocurrency] POST 1: Visa Pioneers Fiat-Funded Stablecoin Payouts for US Business... (0 comments)
+2025-11-13 23:24:37,413 [INFO] [RATE UPDATE] remaining=998.0, resets_in=322.0s
+2025-11-13 23:24:37,416 [INFO] [RATE UPDATE] remaining=998.0, resets_in=322.0s
+2025-11-13 23:24:37,417 [INFO] [r/Polkadot] POST 1: Breakthrough SNARK Research From Web3 Foundation 🧵... (1 comments)
+2025-11-13 23:24:37,483 [INFO] [RATE UPDATE] remaining=998.0, resets_in=322.0s
+2025-11-13 23:24:37,485 [INFO] [r/WallstreetBets] POST 1: PUTS 55K  11/14... (6 comments)
+2025-11-13 23:24:37,580 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:37,609 [INFO] [RATE UPDATE] remaining=951.0, resets_in=322.0s
+2025-11-13 23:24:37,611 [INFO] [r/BitcoinCash] POST 1: I’m keeping a bitcoin cash physical bill in my wallet... (1 comments)
+2025-11-13 23:24:37,730 [INFO] [RATE UPDATE] remaining=999.0, resets_in=324.0s
+2025-11-13 23:24:37,766 [INFO] [RATE UPDATE] remaining=997.0, resets_in=322.0s
+2025-11-13 23:24:37,767 [INFO] [r/Ethtrader] POST 1: SharpLink shows why patience pays (7k+ ETH and counting).... (21 comments)
+2025-11-13 23:24:38,400 [INFO] [RATE UPDATE] remaining=998.0, resets_in=321.0s
+2025-11-13 23:24:38,401 [INFO] [r/Monero] POST 1: Running My First Local Node! And Other Earnings.... (0 comments)
+2025-11-13 23:24:38,705 [INFO] [RATE UPDATE] remaining=998.0, resets_in=321.0s
+2025-11-13 23:24:38,710 [INFO] [r/Btc] POST 1: I’m planning to launch my own cryptocurrency soon!... (2 comments)
+2025-11-13 23:24:39,586 [INFO] [SCRAPE DONE] r/EthereumClassic reached 30-day cutoff (2025-10-05)
+2025-11-13 23:24:39,587 [INFO] [SAVE] 1 posts → reddit_data_EthereumClassic.json
+2025-11-13 23:24:39,587 [INFO] [SCRAPE COMPLETE] r/EthereumClassic - Collected 1 posts
+2025-11-13 23:24:39,587 [INFO] [PHASE 1] Historical scrape complete
+2025-11-13 23:24:39,587 [INFO] [PHASE 2] Starting live streaming mode
+2025-11-13 23:24:39,587 [INFO] [STREAM START] r/EthereumClassic - Live streaming mode
+2025-11-13 23:24:39,587 [INFO] [STREAM] Loaded existing data from reddit_data_EthereumClassic.json
+2025-11-13 23:24:39,827 [INFO] [RATE UPDATE] remaining=997.0, resets_in=320.0s
+2025-11-13 23:24:39,828 [INFO] [r/Filecoin] POST 2: The Filecoin Foundation’s Upload newsletter dives deep into ... (0 comments)
+2025-11-13 23:24:39,848 [INFO] [RATE UPDATE] remaining=997.0, resets_in=320.0s
+2025-11-13 23:24:39,849 [INFO] [r/Polkadot] POST 2: Join Global Hackathon & fight deepfakes, fake news & AI misu... (0 comments)
+2025-11-13 23:24:40,386 [INFO] [RATE UPDATE] remaining=996.0, resets_in=319.0s
+2025-11-13 23:24:40,437 [INFO] [RATE UPDATE] remaining=997.0, resets_in=319.0s
+2025-11-13 23:24:40,438 [INFO] [r/bitcoin] POST 2: Morningstar Article on the BTC Market... (0 comments)
+2025-11-13 23:24:40,701 [INFO] [RATE UPDATE] remaining=997.0, resets_in=319.0s
+2025-11-13 23:24:40,703 [INFO] [r/Bittensor_] POST 2: Tao is gradually collapsing 🤕... (9 comments)
+2025-11-13 23:24:40,710 [INFO] [RATE UPDATE] remaining=995.0, resets_in=319.0s
+2025-11-13 23:24:40,711 [INFO] [r/Ethtrader] POST 2: Vitalik Buterin champions decentralization in ‘Trustless Man... (10 comments)
+2025-11-13 23:24:41,051 [INFO] [RATE UPDATE] remaining=997.0, resets_in=320.0s
+2025-11-13 23:24:41,638 [INFO] [RATE UPDATE] remaining=996.0, resets_in=318.0s
+2025-11-13 23:24:42,010 [INFO] [RATE UPDATE] remaining=997.0, resets_in=318.0s
+2025-11-13 23:24:42,013 [INFO] [r/Btc] POST 2: Every cycle has that one guy who says it at 10 different pri... (18 comments)
+2025-11-13 23:24:42,276 [INFO] [RATE UPDATE] remaining=996.0, resets_in=317.0s
+2025-11-13 23:24:42,277 [INFO] [r/Filecoin] POST 3: 🚨Filecoin (FIL) Forecast🔮| Hidden Altcoin Setup!... (0 comments)
+2025-11-13 23:24:42,329 [INFO] [RATE UPDATE] remaining=997.0, resets_in=318.0s
+2025-11-13 23:24:42,455 [INFO] [RATE UPDATE] remaining=950.0, resets_in=317.0s
+2025-11-13 23:24:42,455 [INFO] [r/BitcoinCash] POST 2: Chaingraph v1.3.4 released, support for Bitcoin Cash's May 2... (0 comments)
+2025-11-13 23:24:42,492 [INFO] [RATE UPDATE] remaining=997.0, resets_in=317.0s
+2025-11-13 23:24:42,493 [INFO] [r/Cryptomarkets] POST 2: But Baby, we know !!... (0 comments)
+2025-11-13 23:24:42,660 [INFO] [RATE UPDATE] remaining=996.0, resets_in=317.0s
+2025-11-13 23:24:42,661 [INFO] [r/WallstreetBets] POST 2: NVDA = QQQ = SPY... (36 comments)
+2025-11-13 23:24:42,687 [INFO] [RATE UPDATE] remaining=997.0, resets_in=317.0s
+2025-11-13 23:24:42,688 [INFO] [r/Cryptocurrency] POST 2: 🕰️ Proof of Time (PoT) — Newly Launched on Base (Low Market ... (4 comments)
+2025-11-13 23:24:43,206 [INFO] [RATE UPDATE] remaining=996.0, resets_in=317.0s
+2025-11-13 23:24:43,207 [INFO] [r/Polkadot] POST 3: 🎁 Ever wanted to gift someone crypto? Now you actually can.... (3 comments)
+2025-11-13 23:24:43,721 [INFO] [RATE UPDATE] remaining=997.0, resets_in=316.0s
+2025-11-13 23:24:43,722 [INFO] [r/Monero] POST 2: Store support XMR... (1 comments)
+2025-11-13 23:24:43,855 [INFO] [RATE UPDATE] remaining=994.0, resets_in=316.0s
+2025-11-13 23:24:43,920 [INFO] [RATE UPDATE] remaining=995.0, resets_in=317.0s
+2025-11-13 23:24:44,164 [INFO] [RATE UPDATE] remaining=993.0, resets_in=316.0s
+2025-11-13 23:24:44,172 [INFO] [r/Ethtrader] POST 3: Bitwise’s exec says 2026 will be crypto’s real bull year, he... (18 comments)
+2025-11-13 23:24:44,376 [INFO] [RATE UPDATE] remaining=996.0, resets_in=315.0s
+2025-11-13 23:24:44,377 [INFO] [r/Btc] POST 3: When in doubt, zoom out📈🥳... (1 comments)
+2025-11-13 23:24:44,984 [INFO] [RATE UPDATE] remaining=996.0, resets_in=315.0s
+2025-11-13 23:24:44,985 [INFO] [r/Bittensor_] POST 3: Extremely weak price action, but at least it gives us an opp... (0 comments)
+2025-11-13 23:24:45,224 [INFO] [RATE UPDATE] remaining=996.0, resets_in=314.0s
+2025-11-13 23:24:45,225 [INFO] [r/bitcoin] POST 3: Each month, more people will realize the significance of own... (0 comments)
+2025-11-13 23:24:45,408 [INFO] [RATE UPDATE] remaining=996.0, resets_in=314.0s
+2025-11-13 23:24:45,409 [INFO] [r/Cryptomarkets] POST 3: THREE WINTERS VS ZERO: Why Crypto’s Scar Tissue Matters More... (0 comments)
+2025-11-13 23:24:45,895 [INFO] [RATE UPDATE] remaining=995.0, resets_in=314.0s
+2025-11-13 23:24:45,895 [INFO] [r/Filecoin] POST 4: file.app? Where can you see cost comparison?... (0 comments)
+2025-11-13 23:24:46,257 [INFO] [RATE UPDATE] remaining=996.0, resets_in=314.0s
+2025-11-13 23:24:46,258 [INFO] [r/Cryptocurrency] POST 3: Stablecoins Near a Breakout in Emerging Markets, Says Exodus... (1 comments)
+2025-11-13 23:24:46,262 [INFO] [RATE UPDATE] remaining=949.0, resets_in=313.0s
+2025-11-13 23:24:46,263 [INFO] [r/BitcoinCash] POST 3: BCH mining tips... (2 comments)
+2025-11-13 23:24:46,715 [INFO] [RATE UPDATE] remaining=992.0, resets_in=313.0s
+2025-11-13 23:24:46,915 [INFO] [RATE UPDATE] remaining=995.0, resets_in=313.0s
+2025-11-13 23:24:46,916 [INFO] [r/Polkadot] POST 4: PBA Bali 2025 Interview Episode #4 | Primavera de Filippi on... (0 comments)
+2025-11-13 23:24:47,073 [INFO] [RATE UPDATE] remaining=991.0, resets_in=313.0s
+2025-11-13 23:24:47,075 [INFO] [r/Ethtrader] POST 4: Daily General Discussion - November 13, 2025 (UTC+0)... (34 comments)
+2025-11-13 23:24:47,515 [INFO] [RATE UPDATE] remaining=995.0, resets_in=312.0s
+2025-11-13 23:24:47,516 [INFO] [r/WallstreetBets] POST 3: $BULL yolo... (10 comments)
+2025-11-13 23:24:47,650 [INFO] [RATE UPDATE] remaining=994.0, resets_in=313.0s
+2025-11-13 23:24:47,933 [INFO] [RATE UPDATE] remaining=996.0, resets_in=312.0s
+2025-11-13 23:24:47,934 [INFO] [r/Monero] POST 3: 2 main reasons why I think Monero’s adoption has been slow: ... (7 comments)
+2025-11-13 23:24:48,306 [INFO] [RATE UPDATE] remaining=995.0, resets_in=311.0s
+2025-11-13 23:24:48,307 [INFO] [r/Bittensor_] POST 4: Subnet "commodity" access... (0 comments)
+2025-11-13 23:24:48,354 [INFO] [RATE UPDATE] remaining=995.0, resets_in=311.0s
+2025-11-13 23:24:48,356 [INFO] [r/bitcoin] POST 4: Anyone not leading you to Bitcoin is misleading you... (3 comments)
+2025-11-13 23:24:48,864 [INFO] [RATE UPDATE] remaining=995.0, resets_in=311.0s
+2025-11-13 23:24:48,867 [INFO] [r/Cryptocurrency] POST 4: Trump Crypto Corruption: The $2 Billion Pardon Scandal... (0 comments)
+2025-11-13 23:24:49,116 [INFO] [RATE UPDATE] remaining=995.0, resets_in=311.0s
+2025-11-13 23:24:49,116 [INFO] [r/Cryptomarkets] POST 4: IRS announces 2026 401(k) contribution limits, raises saving... (1 comments)
+2025-11-13 23:24:49,410 [INFO] [RATE UPDATE] remaining=995.0, resets_in=310.0s
+2025-11-13 23:24:49,410 [INFO] [r/Btc] POST 4: Clearing Crypto: Risk, Yields & the Future #87... (0 comments)
+2025-11-13 23:24:50,104 [INFO] [RATE UPDATE] remaining=948.0, resets_in=310.0s
+2025-11-13 23:24:50,106 [INFO] [r/BitcoinCash] POST 4: Why are blocks so irregular?... (7 comments)
+2025-11-13 23:24:50,368 [INFO] [RATE UPDATE] remaining=994.0, resets_in=309.0s
+2025-11-13 23:24:50,371 [INFO] [r/Filecoin] POST 5: Filecoin Price Predictions | How High FIL Can Rise? Your Tho... (17 comments)
+2025-11-13 23:24:50,541 [INFO] [RATE UPDATE] remaining=994.0, resets_in=309.0s
+2025-11-13 23:24:50,542 [INFO] [r/Polkadot] POST 5: The Road to Astar Evolution Phase 2: The Scarcity Era Begins... (0 comments)
+2025-11-13 23:24:50,559 [INFO] [RATE UPDATE] remaining=994.0, resets_in=309.0s
+2025-11-13 23:24:50,568 [INFO] [r/WallstreetBets] POST 4: $BULL $15k Yolo..yada..yada... (40 comments)
+2025-11-13 23:24:51,188 [INFO] [RATE UPDATE] remaining=990.0, resets_in=309.0s
+2025-11-13 23:24:51,506 [INFO] [RATE UPDATE] remaining=989.0, resets_in=308.0s
+2025-11-13 23:24:51,506 [INFO] [r/Ethtrader] POST 5: If Hyperliquid really is the top perp DEX, how did it get th... (15 comments)
+2025-11-13 23:24:51,850 [INFO] [RATE UPDATE] remaining=994.0, resets_in=308.0s
+2025-11-13 23:24:51,858 [INFO] [r/Cryptomarkets] POST 5: How did you end up in the crypto market?... (7 comments)
+2025-11-13 23:24:52,326 [INFO] [RATE UPDATE] remaining=995.0, resets_in=307.0s
+2025-11-13 23:24:52,327 [INFO] [r/Monero] POST 4: Stallion... (2 comments)
+2025-11-13 23:24:52,656 [INFO] [RATE UPDATE] remaining=994.0, resets_in=307.0s
+2025-11-13 23:24:52,657 [INFO] [r/bitcoin] POST 5: Its over... (2 comments)
+2025-11-13 23:24:52,878 [INFO] [RATE UPDATE] remaining=994.0, resets_in=307.0s
+2025-11-13 23:24:52,879 [INFO] [r/Btc] POST 5: OneClickMiner... (1 comments)
+2025-11-13 23:24:53,193 [INFO] [RATE UPDATE] remaining=994.0, resets_in=307.0s
+2025-11-13 23:24:53,193 [INFO] [r/Bittensor_] POST 5: new genome and drug discovery subnet: a game changer?... (0 comments)
+2025-11-13 23:24:53,305 [INFO] [RATE UPDATE] remaining=993.0, resets_in=308.0s
+2025-11-13 23:24:53,740 [INFO] [RATE UPDATE] remaining=993.0, resets_in=306.0s
+2025-11-13 23:24:53,741 [INFO] [r/Filecoin] POST 6: SP storage evolution... (1 comments)
+2025-11-13 23:24:53,929 [INFO] [RATE UPDATE] remaining=994.0, resets_in=306.0s
+2025-11-13 23:24:53,930 [INFO] [r/Cryptocurrency] POST 5: Czech central bank buys $1 million in crypto assets for test... (0 comments)
+2025-11-13 23:24:54,126 [INFO] [RATE UPDATE] remaining=988.0, resets_in=306.0s
+2025-11-13 23:24:54,473 [INFO] [RATE UPDATE] remaining=987.0, resets_in=305.0s
+2025-11-13 23:24:54,475 [INFO] [r/Ethtrader] POST 6: I told him to buy eth at $4,600... (40 comments)
+2025-11-13 23:24:54,500 [INFO] [RATE UPDATE] remaining=993.0, resets_in=305.0s
+2025-11-13 23:24:54,509 [INFO] [r/WallstreetBets] POST 5: Housing Boom Coming (ITB, QXO, others)... (31 comments)
+2025-11-13 23:24:54,535 [INFO] [RATE UPDATE] remaining=993.0, resets_in=305.0s
+2025-11-13 23:24:54,538 [INFO] [r/Cryptomarkets] POST 6: What do you actually spend your crypto on? Or do you just ho... (33 comments)
+2025-11-13 23:24:54,611 [INFO] [RATE UPDATE] remaining=947.0, resets_in=305.0s
+2025-11-13 23:24:54,612 [INFO] [r/BitcoinCash] POST 5: Silent RPA: Unifying Privacy on Bitcoin Cash... (1 comments)
+2025-11-13 23:24:55,007 [INFO] [RATE UPDATE] remaining=993.0, resets_in=305.0s
+2025-11-13 23:24:55,008 [INFO] [r/Polkadot] POST 6: Polkadot Ecosystem News... (1 comments)
+2025-11-13 23:24:55,712 [INFO] [RATE UPDATE] remaining=993.0, resets_in=304.0s
+2025-11-13 23:24:55,718 [INFO] [r/Bittensor_] POST 6: TaoPod 11: Altucher + JJ  on the latest Bittensor / Tao / Dt... (6 comments)
+2025-11-13 23:24:55,857 [INFO] [RATE UPDATE] remaining=994.0, resets_in=304.0s
+2025-11-13 23:24:55,871 [INFO] [r/Monero] POST 5: Why hold XMR? (discussion)... (56 comments)
+2025-11-13 23:24:57,110 [INFO] [RATE UPDATE] remaining=986.0, resets_in=303.0s
+2025-11-13 23:24:57,403 [INFO] [RATE UPDATE] remaining=992.0, resets_in=302.0s
+2025-11-13 23:24:57,405 [INFO] [r/Filecoin] POST 7: Great day to own FIL... (22 comments)
+2025-11-13 23:24:57,458 [INFO] [RATE UPDATE] remaining=985.0, resets_in=302.0s
+2025-11-13 23:24:57,459 [INFO] [r/Ethtrader] POST 7: Ethereum keeps getting more decentralized while its rivals f... (28 comments)
+2025-11-13 23:24:57,493 [INFO] [RATE UPDATE] remaining=993.0, resets_in=302.0s
+2025-11-13 23:24:57,494 [INFO] [r/Btc] POST 6: Bitcoin for me... (1 comments)
+2025-11-13 23:24:57,789 [INFO] [RATE UPDATE] remaining=993.0, resets_in=302.0s
+2025-11-13 23:24:57,790 [INFO] [r/bitcoin] POST 6: Can someone smarter than me explain why this is wrong?... (2 comments)
+2025-11-13 23:24:57,841 [INFO] [RATE UPDATE] remaining=993.0, resets_in=302.0s
+2025-11-13 23:24:57,842 [INFO] [r/Cryptocurrency] POST 6: How real are Crypto Twitter follower counts?... (3 comments)
+2025-11-13 23:24:57,934 [INFO] [RATE UPDATE] remaining=992.0, resets_in=303.0s
+2025-11-13 23:24:58,278 [INFO] [RATE UPDATE] remaining=991.0, resets_in=301.0s
+2025-11-13 23:24:58,279 [INFO] [r/WallstreetBets] POST 6: Disney falls 5% pre-market as Q4 revenue misses estimates; s... (116 comments)
+2025-11-13 23:24:58,662 [INFO] [RATE UPDATE] remaining=992.0, resets_in=301.0s
+2025-11-13 23:24:58,663 [INFO] [r/Bittensor_] POST 7: Astrid Intelligence develops AI trading platform on bittenso... (1 comments)
+2025-11-13 23:24:58,814 [INFO] [RATE UPDATE] remaining=946.0, resets_in=301.0s
+2025-11-13 23:24:58,815 [INFO] [r/BitcoinCash] POST 6: First Team BCH block found using coordinated solo-mining ren... (0 comments)
+2025-11-13 23:24:59,507 [INFO] [RATE UPDATE] remaining=992.0, resets_in=300.0s
+2025-11-13 23:24:59,510 [INFO] [r/Cryptomarkets] POST 7: Anyone still trading?... (30 comments)
+2025-11-13 23:24:59,734 [INFO] [RATE UPDATE] remaining=993.0, resets_in=300.0s
+2025-11-13 23:24:59,735 [INFO] [r/Monero] POST 6: Linux Bazzite x Monero... (1 comments)
+2025-11-13 23:24:59,915 [INFO] [RATE UPDATE] remaining=992.0, resets_in=300.0s
+2025-11-13 23:24:59,916 [INFO] [r/Btc] POST 7: Chaingraph v1.3.4 released, support for Bitcoin Cash's May 2... (2 comments)
+2025-11-13 23:25:00,035 [INFO] [RATE UPDATE] remaining=992.0, resets_in=300.0s
+2025-11-13 23:25:00,035 [INFO] [r/Polkadot] POST 7: Polkadot Digest 13 November 2025... (0 comments)
+2025-11-13 23:25:00,081 [INFO] [RATE UPDATE] remaining=984.0, resets_in=300.0s
+2025-11-13 23:25:00,082 [INFO] [r/Ethtrader] POST 8: Advertise on r/EthTrader - Reach Thousands of Crypto Enthusi... (0 comments)
+2025-11-13 23:25:00,925 [INFO] [RATE UPDATE] remaining=992.0, resets_in=299.0s
+2025-11-13 23:25:00,926 [INFO] [r/Cryptocurrency] POST 7: JPMorgan sees bitcoin support at $94,000, keeps $170,000 ups... (1 comments)
+2025-11-13 23:25:01,389 [INFO] [RATE UPDATE] remaining=992.0, resets_in=298.0s
+2025-11-13 23:25:01,390 [INFO] [r/bitcoin] POST 7: Florida Congressional Candidate’s Bitcoin Mine Is Driving Mi... (0 comments)
+2025-11-13 23:25:02,224 [INFO] [RATE UPDATE] remaining=991.0, resets_in=298.0s
+2025-11-13 23:25:02,225 [INFO] [r/Bittensor_] POST 8: SubnetEdge is proud to be part of the first Bittensor mappin... (0 comments)
+2025-11-13 23:25:02,502 [INFO] [RATE UPDATE] remaining=991.0, resets_in=297.0s
+2025-11-13 23:25:02,504 [INFO] [r/Filecoin] POST 8: Great action….... (5 comments)
+2025-11-13 23:25:02,653 [INFO] [RATE UPDATE] remaining=992.0, resets_in=297.0s
+2025-11-13 23:25:02,654 [INFO] [r/Monero] POST 7: Has anyone got a link to the git tag for the latest FCMP rel... (2 comments)
+2025-11-13 23:25:02,975 [INFO] [RATE UPDATE] remaining=991.0, resets_in=297.0s
+2025-11-13 23:25:02,976 [INFO] [r/Cryptomarkets] POST 8: Daily Crypto Discussion - November 13, 2025... (1 comments)
+2025-11-13 23:25:03,098 [INFO] [RATE UPDATE] remaining=983.0, resets_in=297.0s
+2025-11-13 23:25:03,342 [INFO] [RATE UPDATE] remaining=992.0, resets_in=298.0s
+2025-11-13 23:25:03,465 [INFO] [RATE UPDATE] remaining=982.0, resets_in=296.0s
+2025-11-13 23:25:03,466 [INFO] [r/Ethtrader] POST 9: Ethereum Is Now More Scarce on Exchanges Than Bitcoin - A Ma... (40 comments)
+2025-11-13 23:25:03,673 [INFO] ================================================================================
+2025-11-13 23:25:03,674 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:25:03,674 [INFO] ================================================================================
+2025-11-13 23:25:03,674 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:25:03,675 [INFO] [CONFIG] Using subreddits from WORKER: Solana
+2025-11-13 23:25:03,675 [INFO] [CONFIG] Worker ID: worker_13
+2025-11-13 23:25:03,675 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:25:03,675 [INFO] [SCRAPE START] r/Solana - Historical scrape (last 30 days)
+2025-11-13 23:25:03,685 [INFO] ================================================================================
+2025-11-13 23:25:03,685 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:25:03,685 [INFO] ================================================================================
+2025-11-13 23:25:03,685 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:25:03,686 [INFO] [CONFIG] Using subreddits from WORKER: bittensor_
+2025-11-13 23:25:03,686 [INFO] [CONFIG] Worker ID: worker_14
+2025-11-13 23:25:03,686 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:25:03,686 [INFO] [SCRAPE START] r/bittensor_ - Historical scrape (last 30 days)
+2025-11-13 23:25:03,917 [INFO] [RATE UPDATE] remaining=991.0, resets_in=296.0s
+2025-11-13 23:25:03,918 [INFO] [r/Polkadot] POST 8: A fully on-chain Web3 game, no off-chain logic, no RPC trick... (2 comments)
+2025-11-13 23:25:03,927 [INFO] [RATE UPDATE] remaining=945.0, resets_in=296.0s
+2025-11-13 23:25:03,928 [INFO] [r/BitcoinCash] POST 7: I'm getting into Bitcoin cash, But...... (7 comments)
+2025-11-13 23:25:04,907 [INFO] [RATE UPDATE] remaining=991.0, resets_in=295.0s
+2025-11-13 23:25:04,913 [INFO] [r/Btc] POST 8: Coinbase packing their bags for Texas has big “follow the le... (2 comments)
+2025-11-13 23:25:05,430 [INFO] [RATE UPDATE] remaining=990.0, resets_in=297.0s
+2025-11-13 23:25:05,453 [INFO] [RATE UPDATE] remaining=991.0, resets_in=294.0s
+2025-11-13 23:25:05,788 [INFO] [RATE UPDATE] remaining=990.0, resets_in=294.0s
+2025-11-13 23:25:05,789 [INFO] [r/Monero] POST 8: There seems to be some issues with the centralization of com... (6 comments)
+2025-11-13 23:25:05,809 [INFO] [RATE UPDATE] remaining=991.0, resets_in=294.0s
+2025-11-13 23:25:05,811 [INFO] [r/Cryptocurrency] POST 8: What happens if the Fed cuts rates before Christmas Eve?... (15 comments)
+2025-11-13 23:25:05,979 [INFO] [RATE UPDATE] remaining=981.0, resets_in=294.0s
+2025-11-13 23:25:05,990 [INFO] [RATE UPDATE] remaining=990.0, resets_in=294.0s
+2025-11-13 23:25:05,991 [INFO] [r/Cryptomarkets] POST 9: Is KDA the new gamestop?... (4 comments)
+2025-11-13 23:25:06,160 [INFO] [RATE UPDATE] remaining=999.0, resets_in=295.0s
+2025-11-13 23:25:06,333 [INFO] [RATE UPDATE] remaining=980.0, resets_in=293.0s
+2025-11-13 23:25:06,334 [INFO] [r/Ethtrader] POST 10: Ethereum Spot Order Activity Hints at Institutional Re-Entry... (18 comments)
+2025-11-13 23:25:06,338 [INFO] [SAVE] 10 posts → reddit_data_Ethtrader.json
+2025-11-13 23:25:06,356 [INFO] [RATE UPDATE] remaining=991.0, resets_in=293.0s
+2025-11-13 23:25:06,357 [INFO] [r/bitcoin] POST 8: Nothing Great Has Ever Been Created By a Short Seller... (0 comments)
+2025-11-13 23:25:06,420 [INFO] [RATE UPDATE] remaining=990.0, resets_in=293.0s
+2025-11-13 23:25:06,420 [INFO] [r/Bittensor_] POST 9: The best subnet you don't know about... (0 comments)
+2025-11-13 23:25:06,695 [INFO] [RATE UPDATE] remaining=998.0, resets_in=293.0s
+2025-11-13 23:25:06,696 [INFO] [r/bittensor_] POST 1: James Altucher & JJ: Bittensor, the Open Source 2.0 That’s R... (0 comments)
+2025-11-13 23:25:06,789 [INFO] [RATE UPDATE] remaining=999.0, resets_in=295.0s
+2025-11-13 23:25:06,836 [INFO] [RATE UPDATE] remaining=990.0, resets_in=293.0s
+2025-11-13 23:25:06,837 [INFO] [r/Polkadot] POST 9: Free event at UTN next Monday: Gavin Wood explains JAM and t... (1 comments)
+2025-11-13 23:25:06,951 [INFO] [RATE UPDATE] remaining=990.0, resets_in=293.0s
+2025-11-13 23:25:06,959 [INFO] [r/Filecoin] POST 9: Stunning 24hrs, what is going on!?... (28 comments)
+2025-11-13 23:25:07,037 [INFO] [RATE UPDATE] remaining=989.0, resets_in=293.0s
+2025-11-13 23:25:07,574 [INFO] [RATE UPDATE] remaining=998.0, resets_in=292.0s
+2025-11-13 23:25:07,575 [INFO] [r/Solana] POST 1: A minimal Anchor example that finally “clicks” together PDAs... (1 comments)
+2025-11-13 23:25:07,610 [INFO] [RATE UPDATE] remaining=944.0, resets_in=292.0s
+2025-11-13 23:25:07,611 [INFO] [r/BitcoinCash] POST 8: Taproot: quantum vulnerable. P2PKH: maybe recoverable. Quant... (0 comments)
+2025-11-13 23:25:08,474 [INFO] [RATE UPDATE] remaining=988.0, resets_in=292.0s
+2025-11-13 23:25:09,359 [INFO] [RATE UPDATE] remaining=990.0, resets_in=290.0s
+2025-11-13 23:25:09,360 [INFO] [r/bitcoin] POST 9: The fundamentals in the space have never been stronger... (0 comments)
+2025-11-13 23:25:09,489 [INFO] [RATE UPDATE] remaining=987.0, resets_in=291.0s
+2025-11-13 23:25:10,047 [INFO] [RATE UPDATE] remaining=990.0, resets_in=290.0s
+2025-11-13 23:25:10,048 [INFO] [r/Btc] POST 9: If this “pre-parabolic” chart is right, we might be closer t... (4 comments)
+2025-11-13 23:25:10,130 [INFO] [RATE UPDATE] remaining=989.0, resets_in=290.0s
+2025-11-13 23:25:10,133 [INFO] [r/Filecoin] POST 10: Peaked at $2.20. Volume at $399.9M. Get ready for a bumpy ri... (14 comments)
+2025-11-13 23:25:10,135 [INFO] [SAVE] 10 posts → reddit_data_Filecoin.json
+2025-11-13 23:25:10,162 [INFO] [RATE UPDATE] remaining=989.0, resets_in=290.0s
+2025-11-13 23:25:10,163 [INFO] [r/Cryptomarkets] POST 10: Nano is the digital money of the future... (0 comments)
+2025-11-13 23:25:10,165 [INFO] [SAVE] 10 posts → reddit_data_Cryptomarkets.json
+2025-11-13 23:25:10,288 [INFO] [RATE UPDATE] remaining=989.0, resets_in=290.0s
+2025-11-13 23:25:10,297 [INFO] [r/Monero] POST 9: NAXO... (47 comments)
+2025-11-13 23:25:10,345 [INFO] [RATE UPDATE] remaining=989.0, resets_in=289.0s
+2025-11-13 23:25:10,346 [INFO] [r/Polkadot] POST 10: Introducing a new trio from PAPI: Staking Optimizer, Staking... (0 comments)
+2025-11-13 23:25:10,347 [INFO] [SAVE] 10 posts → reddit_data_Polkadot.json
+2025-11-13 23:25:10,453 [INFO] [RATE UPDATE] remaining=986.0, resets_in=290.0s
+2025-11-13 23:25:10,672 [INFO] [RATE UPDATE] remaining=997.0, resets_in=289.0s
+2025-11-13 23:25:10,673 [INFO] [r/Solana] POST 2: I built and launched a vibe coded game on Pump.fun (6vjQQTFQ... (2 comments)
+2025-11-13 23:25:10,740 [INFO] [RATE UPDATE] remaining=989.0, resets_in=289.0s
+2025-11-13 23:25:10,745 [INFO] [r/Bittensor_] POST 10: Sportstensor SN41  levels up: what Leo Chan’s interview real... (3 comments)
+2025-11-13 23:25:10,746 [INFO] [SAVE] 10 posts → reddit_data_Bittensor_.json
+2025-11-13 23:25:11,098 [INFO] [RATE UPDATE] remaining=990.0, resets_in=289.0s
+2025-11-13 23:25:11,100 [INFO] [r/Cryptocurrency] POST 9: What the Visa, Mastercard legal settlement means for your re... (3 comments)
+2025-11-13 23:25:11,157 [INFO] [RATE UPDATE] remaining=943.0, resets_in=289.0s
+2025-11-13 23:25:11,158 [INFO] [r/BitcoinCash] POST 9: Added "Team Mining" mode for those learning mining without b... (0 comments)
+2025-11-13 23:25:11,217 [INFO] [RATE UPDATE] remaining=997.0, resets_in=289.0s
+2025-11-13 23:25:11,218 [INFO] [r/bittensor_] POST 2: Tao is gradually collapsing 🤕... (9 comments)
+2025-11-13 23:25:11,280 [INFO] [RATE UPDATE] remaining=979.0, resets_in=289.0s
+2025-11-13 23:25:11,463 [INFO] [RATE UPDATE] remaining=985.0, resets_in=289.0s
+2025-11-13 23:25:11,616 [INFO] [RATE UPDATE] remaining=978.0, resets_in=288.0s
+2025-11-13 23:25:11,618 [INFO] [r/Ethtrader] POST 11: Daily General Discussion - November 12, 2025 (UTC+0)... (29 comments)
+2025-11-13 23:25:12,676 [INFO] [RATE UPDATE] remaining=984.0, resets_in=288.0s
+2025-11-13 23:25:13,151 [INFO] [RATE UPDATE] remaining=996.0, resets_in=287.0s
+2025-11-13 23:25:13,152 [INFO] [r/Solana] POST 3: Obtained my first SOL 😎 — starting my 2-year experiment... (2 comments)
+2025-11-13 23:25:13,731 [INFO] [RATE UPDATE] remaining=983.0, resets_in=287.0s
+2025-11-13 23:25:13,751 [INFO] [RATE UPDATE] remaining=989.0, resets_in=286.0s
+2025-11-13 23:25:13,756 [INFO] [r/bitcoin] POST 10: How do I buy a whole Bitcoin?... (33 comments)
+2025-11-13 23:25:13,757 [INFO] [SAVE] 10 posts → reddit_data_bitcoin.json
+2025-11-13 23:25:13,924 [INFO] [RATE UPDATE] remaining=989.0, resets_in=286.0s
+2025-11-13 23:25:13,925 [INFO] [r/Btc] POST 10: Is tether buying gold or is this fake news?... (1 comments)
+2025-11-13 23:25:13,926 [INFO] [SAVE] 10 posts → reddit_data_Btc.json
+2025-11-13 23:25:14,450 [INFO] [RATE UPDATE] remaining=988.0, resets_in=285.0s
+2025-11-13 23:25:14,451 [INFO] [r/Polkadot] POST 11: Bybit report: fund freezing?... (3 comments)
+2025-11-13 23:25:14,562 [INFO] [RATE UPDATE] remaining=988.0, resets_in=285.0s
+2025-11-13 23:25:14,564 [INFO] [r/Bittensor_] POST 11: AtcoinDaily talks Bittensor @ 9 min 30... (4 comments)
+2025-11-13 23:25:14,573 [INFO] [RATE UPDATE] remaining=977.0, resets_in=285.0s
+2025-11-13 23:25:14,575 [INFO] [r/Ethtrader] POST 12: is this real or scam ?... (15 comments)
+2025-11-13 23:25:14,578 [INFO] [RATE UPDATE] remaining=942.0, resets_in=285.0s
+2025-11-13 23:25:14,579 [INFO] [r/BitcoinCash] POST 10: #165: BCH Promotion & ZCash Pump feat. John Moriarty... (0 comments)
+2025-11-13 23:25:14,580 [INFO] [SAVE] 10 posts → reddit_data_BitcoinCash.json
+2025-11-13 23:25:14,717 [INFO] [RATE UPDATE] remaining=982.0, resets_in=286.0s
+2025-11-13 23:25:14,839 [INFO] [RATE UPDATE] remaining=988.0, resets_in=285.0s
+2025-11-13 23:25:14,841 [INFO] [r/Monero] POST 10: Use case... (10 comments)
+2025-11-13 23:25:14,843 [INFO] [SAVE] 10 posts → reddit_data_Monero.json
+2025-11-13 23:25:15,044 [INFO] [RATE UPDATE] remaining=989.0, resets_in=285.0s
+2025-11-13 23:25:15,045 [INFO] [r/Cryptocurrency] POST 10: What’s more important when choosing a crypto for payments: t... (4 comments)
+2025-11-13 23:25:15,047 [INFO] [SAVE] 10 posts → reddit_data_Cryptocurrency.json
+2025-11-13 23:25:15,419 [INFO] [RATE UPDATE] remaining=988.0, resets_in=284.0s
+2025-11-13 23:25:15,421 [INFO] [r/Filecoin] POST 11: Scam... (4 comments)
+2025-11-13 23:25:15,522 [INFO] [RATE UPDATE] remaining=988.0, resets_in=284.0s
+2025-11-13 23:25:15,523 [INFO] [r/Cryptomarkets] POST 11: Digital Gold and Blood: The Bitcoin Cyberwar is Declared Bet... (0 comments)
+2025-11-13 23:25:15,817 [INFO] [RATE UPDATE] remaining=995.0, resets_in=284.0s
+2025-11-13 23:25:15,818 [INFO] [r/Solana] POST 4: CashApp, With 57 Million Monthly Users, To Enable USDC Payme... (1 comments)
+2025-11-13 23:25:16,091 [INFO] [RATE UPDATE] remaining=981.0, resets_in=285.0s
+2025-11-13 23:25:16,344 [INFO] [RATE UPDATE] remaining=996.0, resets_in=283.0s
+2025-11-13 23:25:16,345 [INFO] [r/bittensor_] POST 3: Extremely weak price action, but at least it gives us an opp... (0 comments)
+2025-11-13 23:25:16,953 [INFO] [RATE UPDATE] remaining=988.0, resets_in=284.0s
+2025-11-13 23:25:16,963 [INFO] [r/bitcoin] POST 11: History Rhymes... (0 comments)
+2025-11-13 23:25:17,086 [INFO] [RATE UPDATE] remaining=980.0, resets_in=283.0s
+2025-11-13 23:25:17,335 [INFO] [RATE UPDATE] remaining=987.0, resets_in=282.0s
+2025-11-13 23:25:17,336 [INFO] [r/Monero] POST 11: Trezor Safe 3 + Monero shows 0 XMR after full sync, likely p... (1 comments)
+2025-11-13 23:25:17,474 [INFO] [RATE UPDATE] remaining=941.0, resets_in=282.0s
+2025-11-13 23:25:17,474 [INFO] [r/BitcoinCash] POST 11: CashConnect and Token Approvals (GP Shorts)... (1 comments)
+2025-11-13 23:25:17,904 [INFO] [RATE UPDATE] remaining=987.0, resets_in=282.0s
+2025-11-13 23:25:17,905 [INFO] [r/Bittensor_] POST 12: Ventura Labs Ep. 70 - MentatMinds... (0 comments)
+2025-11-13 23:25:18,041 [INFO] [RATE UPDATE] remaining=987.0, resets_in=282.0s
+2025-11-13 23:25:18,042 [INFO] [r/Cryptomarkets] POST 12: If Artificial Superintelligence Can't........ (7 comments)
+2025-11-13 23:25:18,122 [INFO] [RATE UPDATE] remaining=988.0, resets_in=282.0s
+2025-11-13 23:25:18,131 [INFO] [r/Cryptocurrency] POST 11: Michael Saylor: 'Nothing great has ever been created by a sh... (58 comments)
+2025-11-13 23:25:18,222 [INFO] [RATE UPDATE] remaining=988.0, resets_in=282.0s
+2025-11-13 23:25:18,222 [INFO] [r/Btc] POST 11: BTC Fear & Greed Index just hit its lowest sentiment reading... (0 comments)
+2025-11-13 23:25:18,328 [INFO] [RATE UPDATE] remaining=979.0, resets_in=282.0s
+2025-11-13 23:25:18,574 [INFO] [RATE UPDATE] remaining=994.0, resets_in=281.0s
+2025-11-13 23:25:18,575 [INFO] [r/Solana] POST 5: SEC Commissioner Peirce Just Gave Crypto a Massive Win: Most... (1 comments)
+2025-11-13 23:25:19,283 [INFO] [RATE UPDATE] remaining=976.0, resets_in=281.0s
+2025-11-13 23:25:19,348 [INFO] [RATE UPDATE] remaining=987.0, resets_in=280.0s
+2025-11-13 23:25:19,348 [INFO] [r/Polkadot] POST 12: Nova Shots x BLAST Premier: Rivals Season 2 is LIVE! Here’s ... (1 comments)
+2025-11-13 23:25:19,642 [INFO] [RATE UPDATE] remaining=975.0, resets_in=280.0s
+2025-11-13 23:25:19,644 [INFO] [r/Ethtrader] POST 13: ETH below $4k feels a lot like BTC below $10k.... (90 comments)
+2025-11-13 23:25:19,686 [INFO] [RATE UPDATE] remaining=987.0, resets_in=280.0s
+2025-11-13 23:25:19,687 [INFO] [r/Filecoin] POST 12: The Filecoin Foundation’s Upload newsletter dives deep into ... (0 comments)
+2025-11-13 23:25:20,003 [INFO] [RATE UPDATE] remaining=978.0, resets_in=281.0s
+2025-11-13 23:25:20,474 [INFO] [RATE UPDATE] remaining=995.0, resets_in=279.0s
+2025-11-13 23:25:20,479 [INFO] [r/bittensor_] POST 4: Subnet "commodity" access... (0 comments)
+2025-11-13 23:25:20,718 [INFO] [RATE UPDATE] remaining=986.0, resets_in=279.0s
+2025-11-13 23:25:20,719 [INFO] [r/Bittensor_] POST 13: Dual Gain Potential?... (4 comments)
+2025-11-13 23:25:20,794 [INFO] [RATE UPDATE] remaining=987.0, resets_in=279.0s
+2025-11-13 23:25:20,796 [INFO] [r/Cryptocurrency] POST 12: Welcome to crypto - All coins in one chart... (15 comments)
+2025-11-13 23:25:20,817 [INFO] [RATE UPDATE] remaining=991.0, resets_in=280.0s
+2025-11-13 23:25:20,941 [INFO] [RATE UPDATE] remaining=986.0, resets_in=279.0s
+2025-11-13 23:25:20,942 [INFO] [r/Cryptomarkets] POST 13: Eth Bearish Pennant... (2 comments)
+2025-11-13 23:25:20,968 [INFO] [RATE UPDATE] remaining=977.0, resets_in=279.0s
+2025-11-13 23:25:21,757 [INFO] [RATE UPDATE] remaining=987.0, resets_in=278.0s
+2025-11-13 23:25:21,767 [INFO] [r/bitcoin] POST 12: Bitcoin Didn’t pull back by Accident — Banks Want It Cheap.... (35 comments)
+2025-11-13 23:25:22,006 [INFO] [RATE UPDATE] remaining=976.0, resets_in=278.0s
+2025-11-13 23:25:22,062 [INFO] [RATE UPDATE] remaining=940.0, resets_in=278.0s
+2025-11-13 23:25:22,062 [INFO] [r/BitcoinCash] POST 12: A Vehicle That Became a Mobile Bitcoin Cash Classroom... (0 comments)
+2025-11-13 23:25:22,250 [INFO] [RATE UPDATE] remaining=986.0, resets_in=277.0s
+2025-11-13 23:25:22,252 [INFO] [r/Monero] POST 12: So is the home server currently not taking in any new accoun... (6 comments)
+2025-11-13 23:25:22,814 [INFO] [RATE UPDATE] remaining=994.0, resets_in=277.0s
+2025-11-13 23:25:22,815 [INFO] [r/bittensor_] POST 5: new genome and drug discovery subnet: a game changer?... (0 comments)
+2025-11-13 23:25:22,902 [INFO] [RATE UPDATE] remaining=993.0, resets_in=277.0s
+2025-11-13 23:25:22,905 [INFO] [r/Solana] POST 6: Need help to swap Bitcoin to Solana... (18 comments)
+2025-11-13 23:25:22,916 [INFO] [RATE UPDATE] remaining=986.0, resets_in=277.0s
+2025-11-13 23:25:22,917 [INFO] [r/Polkadot] POST 13: The Power You Carry with Acurast | Proof of Possibility... (0 comments)
+2025-11-13 23:25:22,950 [INFO] [RATE UPDATE] remaining=975.0, resets_in=277.0s
+2025-11-13 23:25:23,014 [INFO] [RATE UPDATE] remaining=987.0, resets_in=277.0s
+2025-11-13 23:25:23,025 [INFO] [r/Btc] POST 12: US Government Shutdown is Over - What Does It Mean for Bitco... (55 comments)
+2025-11-13 23:25:23,426 [INFO] [RATE UPDATE] remaining=974.0, resets_in=276.0s
+2025-11-13 23:25:23,467 [INFO] [RATE UPDATE] remaining=985.0, resets_in=276.0s
+2025-11-13 23:25:23,468 [INFO] [r/Cryptomarkets] POST 14: Why ASTER ?... (4 comments)
+2025-11-13 23:25:23,706 [INFO] [RATE UPDATE] remaining=985.0, resets_in=276.0s
+2025-11-13 23:25:23,715 [INFO] [r/Bittensor_] POST 14: Tik Tok Tik … 30 days to Bittensor Halving... (16 comments)
+2025-11-13 23:25:23,761 [INFO] [RATE UPDATE] remaining=986.0, resets_in=276.0s
+2025-11-13 23:25:23,762 [INFO] [r/Filecoin] POST 13: Filecoin moving nicely today….... (11 comments)
+2025-11-13 23:25:23,774 [INFO] [RATE UPDATE] remaining=973.0, resets_in=276.0s
+2025-11-13 23:25:23,774 [INFO] [r/Ethtrader] POST 14: The mashup culture is reborn! On-chain, using the NFT 2.0 (E... (18 comments)
+2025-11-13 23:25:23,942 [INFO] [RATE UPDATE] remaining=974.0, resets_in=276.0s
+2025-11-13 23:25:24,691 [INFO] [RATE UPDATE] remaining=990.0, resets_in=276.0s
+2025-11-13 23:25:24,952 [INFO] [RATE UPDATE] remaining=986.0, resets_in=275.0s
+2025-11-13 23:25:24,952 [INFO] [r/Cryptocurrency] POST 13: $AVNT Avantis spike in trading this morning up 13+%... (1 comments)
+2025-11-13 23:25:25,045 [INFO] [RATE UPDATE] remaining=973.0, resets_in=275.0s
+2025-11-13 23:25:25,114 [INFO] [RATE UPDATE] remaining=985.0, resets_in=275.0s
+2025-11-13 23:25:25,114 [INFO] [r/Monero] POST 13: BawdyAnarchist's Monero Interview w/ ThreadGuy... (0 comments)
+2025-11-13 23:25:25,327 [INFO] [RATE UPDATE] remaining=939.0, resets_in=274.0s
+2025-11-13 23:25:25,328 [INFO] [r/BitcoinCash] POST 13: "I've created a specification and example implementation for... (3 comments)
+2025-11-13 23:25:25,444 [INFO] [RATE UPDATE] remaining=992.0, resets_in=274.0s
+2025-11-13 23:25:25,445 [INFO] [r/Solana] POST 7: The Solana X402 Hackathon Ended With More Than 402 Submissio... (3 comments)
+2025-11-13 23:25:26,017 [INFO] [RATE UPDATE] remaining=993.0, resets_in=274.0s
+2025-11-13 23:25:26,019 [INFO] [r/bittensor_] POST 6: TaoPod 11: Altucher + JJ  on the latest Bittensor / Tao / Dt... (6 comments)
+2025-11-13 23:25:26,040 [INFO] [RATE UPDATE] remaining=972.0, resets_in=274.0s
+2025-11-13 23:25:26,354 [INFO] [RATE UPDATE] remaining=986.0, resets_in=273.0s
+2025-11-13 23:25:26,354 [INFO] [r/bitcoin] POST 13: Lower your time preference, set up a Bitcoin savings plan, a... (1 comments)
+2025-11-13 23:25:26,995 [INFO] [RATE UPDATE] remaining=984.0, resets_in=273.0s
+2025-11-13 23:25:26,996 [INFO] [r/Cryptomarkets] POST 15: Liquidations Hit $613M With XRP & ADA Pulling Back Hard... (0 comments)
+2025-11-13 23:25:27,004 [INFO] [RATE UPDATE] remaining=971.0, resets_in=273.0s
+2025-11-13 23:25:27,027 [INFO] [RATE UPDATE] remaining=985.0, resets_in=273.0s
+2025-11-13 23:25:27,027 [INFO] [RATE UPDATE] remaining=972.0, resets_in=273.0s
+2025-11-13 23:25:27,028 [INFO] [r/Polkadot] POST 14: Following in Phala, Kilt not looking good... (3 comments)
+2025-11-13 23:25:27,265 [INFO] [RATE UPDATE] remaining=989.0, resets_in=273.0s
+2025-11-13 23:25:27,358 [INFO] [RATE UPDATE] remaining=971.0, resets_in=272.0s
+2025-11-13 23:25:27,359 [INFO] [r/Ethtrader] POST 15: Base just processed 15.4M transactions on Nov. 9th... (13 comments)
+2025-11-13 23:25:27,664 [INFO] [RATE UPDATE] remaining=985.0, resets_in=272.0s
+2025-11-13 23:25:27,665 [INFO] [r/Filecoin] POST 14: The Filecoin Foundation’s Upload newsletter dives deep into ... (1 comments)
+2025-11-13 23:25:27,793 [INFO] [RATE UPDATE] remaining=986.0, resets_in=272.0s
+2025-11-13 23:25:27,794 [INFO] [r/Btc] POST 13: ITRG va atteindre 25$ ! Les résultats du T3 sont de fous ! L... (0 comments)
+2025-11-13 23:25:27,847 [INFO] [RATE UPDATE] remaining=985.0, resets_in=272.0s
+2025-11-13 23:25:27,851 [INFO] [r/Cryptocurrency] POST 14: The Crypto Market Has Other Plans... (4 comments)
+2025-11-13 23:25:28,031 [INFO] [RATE UPDATE] remaining=984.0, resets_in=272.0s
+2025-11-13 23:25:28,032 [INFO] [r/Bittensor_] POST 15: Accidentally sent staked TAO to Binance — any chance of reco... (3 comments)
+2025-11-13 23:25:28,200 [INFO] [RATE UPDATE] remaining=984.0, resets_in=272.0s
+2025-11-13 23:25:28,210 [INFO] [r/Monero] POST 14: ZCash vs Monero pros and cons... (44 comments)
+2025-11-13 23:25:28,228 [INFO] [RATE UPDATE] remaining=970.0, resets_in=272.0s
+2025-11-13 23:25:28,988 [INFO] [RATE UPDATE] remaining=969.0, resets_in=271.0s
+2025-11-13 23:25:29,223 [INFO] [RATE UPDATE] remaining=992.0, resets_in=270.0s
+2025-11-13 23:25:29,224 [INFO] [r/bittensor_] POST 7: Astrid Intelligence develops AI trading platform on bittenso... (1 comments)
+2025-11-13 23:25:29,884 [INFO] [RATE UPDATE] remaining=968.0, resets_in=270.0s
+2025-11-13 23:25:30,022 [INFO] [RATE UPDATE] remaining=938.0, resets_in=270.0s
+2025-11-13 23:25:30,023 [INFO] [r/BitcoinCash] POST 14: The BCH Bullet — Sunday 9th November 2025... (0 comments)
+2025-11-13 23:25:30,131 [INFO] [RATE UPDATE] remaining=970.0, resets_in=270.0s
+2025-11-13 23:25:30,232 [INFO] [RATE UPDATE] remaining=985.0, resets_in=269.0s
+2025-11-13 23:25:30,233 [INFO] [r/bitcoin] POST 14: There is No Stopping, Only More Adoption... (0 comments)
+2025-11-13 23:25:30,382 [INFO] [RATE UPDATE] remaining=983.0, resets_in=269.0s
+2025-11-13 23:25:30,382 [INFO] [RATE UPDATE] remaining=984.0, resets_in=269.0s
+2025-11-13 23:25:30,383 [INFO] [r/Polkadot] POST 15: Polkadot CodeCamp - Walk through Polkadot Grant Ecosystem... (0 comments)
+2025-11-13 23:25:30,392 [INFO] [r/Cryptomarkets] POST 16: How do you guys feel about ATOM? Is it still relevant?... (14 comments)
+2025-11-13 23:25:30,474 [INFO] [RATE UPDATE] remaining=969.0, resets_in=269.0s
+2025-11-13 23:25:30,475 [INFO] [r/Ethtrader] POST 16: Uniswap Token Soars Amid Fee Switch Proposal to ‘Align Incen... (19 comments)
+2025-11-13 23:25:30,638 [INFO] [RATE UPDATE] remaining=984.0, resets_in=269.0s
+2025-11-13 23:25:30,639 [INFO] [r/Cryptocurrency] POST 15: Institutions and Whales Stockpile Ethereum Amid Volatility, ... (2 comments)
+2025-11-13 23:25:30,650 [INFO] [RATE UPDATE] remaining=991.0, resets_in=269.0s
+2025-11-13 23:25:30,651 [INFO] [r/Solana] POST 8: Accelerate with Mert - Balaji Srinivasan: The Future of Cryp... (1 comments)
+2025-11-13 23:25:30,840 [INFO] [RATE UPDATE] remaining=988.0, resets_in=270.0s
+2025-11-13 23:25:30,972 [INFO] [RATE UPDATE] remaining=985.0, resets_in=269.0s
+2025-11-13 23:25:30,976 [INFO] [RATE UPDATE] remaining=967.0, resets_in=269.0s
+2025-11-13 23:25:30,978 [INFO] [r/Btc] POST 14: BTC mixer... (25 comments)
+2025-11-13 23:25:31,193 [INFO] [RATE UPDATE] remaining=984.0, resets_in=269.0s
+2025-11-13 23:25:31,194 [INFO] [r/Filecoin] POST 15: AWS Outage: Impact Analysis & Filecoin Resilience Report... (6 comments)
+2025-11-13 23:25:31,714 [INFO] [RATE UPDATE] remaining=966.0, resets_in=268.0s
+2025-11-13 23:25:31,933 [INFO] [RATE UPDATE] remaining=991.0, resets_in=268.0s
+2025-11-13 23:25:31,934 [INFO] [r/bittensor_] POST 8: SubnetEdge is proud to be part of the first Bittensor mappin... (0 comments)
+2025-11-13 23:25:32,638 [INFO] [RATE UPDATE] remaining=965.0, resets_in=267.0s
+2025-11-13 23:25:33,115 [INFO] [RATE UPDATE] remaining=983.0, resets_in=267.0s
+2025-11-13 23:25:33,116 [INFO] [r/Monero] POST 15: Help with downloading blockchain to external hard drive... (3 comments)
+2025-11-13 23:25:33,324 [INFO] [RATE UPDATE] remaining=983.0, resets_in=266.0s
+2025-11-13 23:25:33,325 [INFO] [r/Bittensor_] POST 16: Bittensor is Kaggle on Steroids... (0 comments)
+2025-11-13 23:25:33,520 [INFO] [RATE UPDATE] remaining=964.0, resets_in=267.0s
+2025-11-13 23:25:33,833 [INFO] [RATE UPDATE] remaining=983.0, resets_in=266.0s
+2025-11-13 23:25:33,835 [INFO] [r/Cryptocurrency] POST 16: Taiwan is reviewing its seized Bitcoin to assess a potential... (8 comments)
+2025-11-13 23:25:34,003 [INFO] [RATE UPDATE] remaining=984.0, resets_in=266.0s
+2025-11-13 23:25:34,004 [INFO] [r/bitcoin] POST 15: Is the Metaplanet bubble popping real soon?... (1 comments)
+2025-11-13 23:25:34,605 [INFO] [RATE UPDATE] remaining=963.0, resets_in=266.0s
+2025-11-13 23:25:34,747 [INFO] [RATE UPDATE] remaining=990.0, resets_in=265.0s
+2025-11-13 23:25:34,748 [INFO] [r/Solana] POST 9: Daily Discussion Thread, Chats & Trading Talks | November 13... (1 comments)
+2025-11-13 23:25:35,136 [INFO] [RATE UPDATE] remaining=984.0, resets_in=265.0s
+2025-11-13 23:25:35,138 [INFO] [r/Btc] POST 15: When money gets devalued, assets go up in price.... (7 comments)
+2025-11-13 23:25:35,226 [INFO] [RATE UPDATE] remaining=983.0, resets_in=265.0s
+2025-11-13 23:25:35,235 [INFO] [r/Filecoin] POST 16: The Filecoin Foundation’s Upload newsletter dives deep into ... (4 comments)
+2025-11-13 23:25:35,346 [INFO] [RATE UPDATE] remaining=982.0, resets_in=264.0s
+2025-11-13 23:25:35,347 [INFO] [r/Cryptomarkets] POST 17: Bitcoin Tests $100K Support as ETFs Draw $300M Amid Market V... (1 comments)
+2025-11-13 23:25:35,371 [INFO] [RATE UPDATE] remaining=962.0, resets_in=265.0s
+2025-11-13 23:25:35,375 [INFO] [RATE UPDATE] remaining=937.0, resets_in=264.0s
+2025-11-13 23:25:35,376 [INFO] [r/BitcoinCash] POST 15: How to Read BCH Bull Premiums Like a Pro... (2 comments)
+2025-11-13 23:25:35,499 [INFO] [RATE UPDATE] remaining=968.0, resets_in=264.0s
+2025-11-13 23:25:35,587 [INFO] [RATE UPDATE] remaining=983.0, resets_in=264.0s
+2025-11-13 23:25:35,587 [INFO] [r/Polkadot] POST 16: Polkadot Made Easy: How to Connect your Ledger Account on No... (0 comments)
+2025-11-13 23:25:35,863 [INFO] [RATE UPDATE] remaining=967.0, resets_in=264.0s
+2025-11-13 23:25:35,865 [INFO] [r/Ethtrader] POST 17: Ethereum’s Trust Layer Expands Beyond the Blockchain... (16 comments)
+2025-11-13 23:25:36,513 [INFO] [RATE UPDATE] remaining=961.0, resets_in=264.0s
+2025-11-13 23:25:36,538 [INFO] [RATE UPDATE] remaining=987.0, resets_in=264.0s
+2025-11-13 23:25:36,988 [INFO] [RATE UPDATE] remaining=990.0, resets_in=263.0s
+2025-11-13 23:25:36,989 [INFO] [r/bittensor_] POST 9: The best subnet you don't know about... (0 comments)
+2025-11-13 23:25:37,258 [INFO] [RATE UPDATE] remaining=960.0, resets_in=263.0s
+2025-11-13 23:25:37,738 [INFO] [RATE UPDATE] remaining=982.0, resets_in=262.0s
+2025-11-13 23:25:37,743 [INFO] [r/Cryptocurrency] POST 17: Hyperliquid Temporarily Paused Some Withdrawals as Popcat Tr... (1 comments)
+2025-11-13 23:25:37,863 [INFO] [RATE UPDATE] remaining=983.0, resets_in=262.0s
+2025-11-13 23:25:37,865 [INFO] [r/bitcoin] POST 16: real talk... (5 comments)
+2025-11-13 23:25:38,097 [INFO] [RATE UPDATE] remaining=982.0, resets_in=262.0s
+2025-11-13 23:25:38,098 [INFO] [r/Monero] POST 16: Monerujo wallet?... (2 comments)
+2025-11-13 23:25:38,166 [INFO] [RATE UPDATE] remaining=959.0, resets_in=262.0s
+2025-11-13 23:25:38,274 [INFO] [RATE UPDATE] remaining=989.0, resets_in=261.0s
+2025-11-13 23:25:38,281 [INFO] [r/Solana] POST 10: After Solana ETFs got approved, I started watching DEX volum... (9 comments)
+2025-11-13 23:25:38,283 [INFO] [SAVE] 10 posts → reddit_data_Solana.json
+2025-11-13 23:25:38,291 [INFO] [RATE UPDATE] remaining=982.0, resets_in=261.0s
+2025-11-13 23:25:38,293 [INFO] [r/Bittensor_] POST 17: The $170B AI Accounting Gap And Why Bittensor Can’t Replicat... (2 comments)
+2025-11-13 23:25:38,587 [INFO] [RATE UPDATE] remaining=982.0, resets_in=261.0s
+2025-11-13 23:25:38,591 [INFO] [r/Filecoin] POST 17: BUY SIGNAL—> Don’t care about the 99%, ‘cause it’s showing 6... (11 comments)
+2025-11-13 23:25:38,821 [INFO] [RATE UPDATE] remaining=982.0, resets_in=261.0s
+2025-11-13 23:25:38,822 [INFO] [r/Polkadot] POST 17: Velocity Labs Announces First Cohort of the DeFi Builders Pr... (0 comments)
+2025-11-13 23:25:39,089 [INFO] [RATE UPDATE] remaining=983.0, resets_in=261.0s
+2025-11-13 23:25:39,091 [INFO] [r/Btc] POST 16: Now that Valve is relaunching the Steam PC, will they can gi... (14 comments)
+2025-11-13 23:25:39,250 [INFO] [RATE UPDATE] remaining=958.0, resets_in=261.0s
+2025-11-13 23:25:39,548 [INFO] [RATE UPDATE] remaining=936.0, resets_in=260.0s
+2025-11-13 23:25:39,553 [INFO] [r/BitcoinCash] POST 16: How to anonymize Bitcoin Cash with CashFusion... (10 comments)
+2025-11-13 23:25:39,722 [INFO] [RATE UPDATE] remaining=989.0, resets_in=260.0s
+2025-11-13 23:25:39,723 [INFO] [r/bittensor_] POST 10: Sportstensor SN41  levels up: what Leo Chan’s interview real... (3 comments)
+2025-11-13 23:25:39,724 [INFO] [SAVE] 10 posts → reddit_data_bittensor_.json
+2025-11-13 23:25:40,121 [INFO] [RATE UPDATE] remaining=981.0, resets_in=260.0s
+2025-11-13 23:25:40,122 [INFO] [r/Cryptomarkets] POST 18: A 1/1000 memecoin to achieve this... (0 comments)
+2025-11-13 23:25:40,578 [INFO] [RATE UPDATE] remaining=957.0, resets_in=260.0s
+2025-11-13 23:25:40,956 [INFO] [SCRAPE DONE] r/Filecoin reached 30-day cutoff (2025-10-14)
+2025-11-13 23:25:40,960 [INFO] [SAVE] 17 posts → reddit_data_Filecoin.json
+2025-11-13 23:25:40,960 [INFO] [SCRAPE COMPLETE] r/Filecoin - Collected 17 posts
+2025-11-13 23:25:40,960 [INFO] [PHASE 1] Historical scrape complete
+2025-11-13 23:25:40,960 [INFO] [PHASE 2] Starting live streaming mode
+2025-11-13 23:25:40,960 [INFO] [STREAM START] r/Filecoin - Live streaming mode
+2025-11-13 23:25:40,961 [INFO] [STREAM] Loaded existing data from reddit_data_Filecoin.json
+2025-11-13 23:25:41,029 [INFO] [RATE UPDATE] remaining=966.0, resets_in=259.0s
+2025-11-13 23:25:41,311 [INFO] [RATE UPDATE] remaining=956.0, resets_in=259.0s
+2025-11-13 23:25:41,422 [INFO] [RATE UPDATE] remaining=965.0, resets_in=258.0s
+2025-11-13 23:25:41,424 [INFO] [r/Ethtrader] POST 18: Senate committee unveils crypto market structure bill draft... (13 comments)
+2025-11-13 23:25:41,437 [INFO] [RATE UPDATE] remaining=982.0, resets_in=258.0s
+2025-11-13 23:25:41,438 [INFO] [r/bitcoin] POST 17: Bitcoin is Winning!... (7 comments)
+2025-11-13 23:25:41,988 [INFO] [RATE UPDATE] remaining=981.0, resets_in=258.0s
+2025-11-13 23:25:42,003 [INFO] [r/Monero] POST 17: Introducing Send XMR, a simple way to share your Monero addr... (58 comments)
+2025-11-13 23:25:42,149 [INFO] [RATE UPDATE] remaining=982.0, resets_in=258.0s
+2025-11-13 23:25:42,151 [INFO] [r/Btc] POST 17: Which one would you Pick??... (7 comments)
+2025-11-13 23:25:42,241 [INFO] [RATE UPDATE] remaining=981.0, resets_in=258.0s
+2025-11-13 23:25:42,415 [INFO] [RATE UPDATE] remaining=935.0, resets_in=257.0s
+2025-11-13 23:25:42,417 [INFO] [r/BitcoinCash] POST 17: BLAZE Workshop 3 live with Kallisti!... (0 comments)
+2025-11-13 23:25:42,462 [INFO] [RATE UPDATE] remaining=955.0, resets_in=258.0s
+2025-11-13 23:25:42,668 [INFO] [RATE UPDATE] remaining=980.0, resets_in=257.0s
+2025-11-13 23:25:42,703 [INFO] [RATE UPDATE] remaining=981.0, resets_in=257.0s
+2025-11-13 23:25:42,705 [INFO] [r/Cryptocurrency] POST 18: TKO, Polymarket strike multiyear deal to integrate predictio... (3 comments)
+2025-11-13 23:25:43,180 [INFO] [RATE UPDATE] remaining=954.0, resets_in=257.0s
+2025-11-13 23:25:43,206 [INFO] [RATE UPDATE] remaining=981.0, resets_in=257.0s
+2025-11-13 23:25:43,207 [INFO] [r/Bittensor_] POST 18: What is the staking APY% when staking on root?... (8 comments)
+2025-11-13 23:25:43,222 [INFO] [RATE UPDATE] remaining=988.0, resets_in=257.0s
+2025-11-13 23:25:43,224 [INFO] [r/bittensor_] POST 11: AtcoinDaily talks Bittensor @ 9 min 30... (4 comments)
+2025-11-13 23:25:43,607 [INFO] [RATE UPDATE] remaining=988.0, resets_in=256.0s
+2025-11-13 23:25:43,607 [INFO] [r/Solana] POST 11: Empire Podcast - Phantom CEO: The Next Chapter For Phantom |... (1 comments)
+2025-11-13 23:25:44,087 [INFO] [RATE UPDATE] remaining=953.0, resets_in=256.0s
+2025-11-13 23:25:44,087 [INFO] [RATE UPDATE] remaining=981.0, resets_in=256.0s
+2025-11-13 23:25:44,088 [INFO] [r/Polkadot] POST 18: New tutorial drop: Build Walkthrough - Launching a dApp with... (1 comments)
+2025-11-13 23:25:44,382 [INFO] [RATE UPDATE] remaining=980.0, resets_in=255.0s
+2025-11-13 23:25:44,385 [INFO] [r/Cryptomarkets] POST 19: Decided to make my own Trading AI... (0 comments)
+2025-11-13 23:25:44,845 [INFO] [RATE UPDATE] remaining=981.0, resets_in=255.0s
+2025-11-13 23:25:44,846 [INFO] [r/Btc] POST 18: See you in four years...... (1 comments)
+2025-11-13 23:25:44,969 [INFO] [RATE UPDATE] remaining=979.0, resets_in=256.0s
+2025-11-13 23:25:44,981 [INFO] [RATE UPDATE] remaining=952.0, resets_in=255.0s
+2025-11-13 23:25:45,711 [INFO] [RATE UPDATE] remaining=980.0, resets_in=254.0s
+2025-11-13 23:25:45,715 [INFO] [r/Monero] POST 18: Experiences with RetoSwap and taint... (17 comments)
+2025-11-13 23:25:45,896 [INFO] [RATE UPDATE] remaining=951.0, resets_in=254.0s
+2025-11-13 23:25:46,048 [INFO] [RATE UPDATE] remaining=987.0, resets_in=254.0s
+2025-11-13 23:25:46,053 [INFO] [r/bittensor_] POST 12: Ventura Labs Ep. 70 - MentatMinds... (0 comments)
+2025-11-13 23:25:46,103 [INFO] [RATE UPDATE] remaining=987.0, resets_in=254.0s
+2025-11-13 23:25:46,104 [INFO] [r/Solana] POST 12: On The Road With Nick Duckoff Podcast - Mike Cagney, Figure... (1 comments)
+2025-11-13 23:25:46,123 [INFO] [RATE UPDATE] remaining=986.0, resets_in=255.0s
+2025-11-13 23:25:46,413 [INFO] [RATE UPDATE] remaining=981.0, resets_in=253.0s
+2025-11-13 23:25:46,414 [INFO] [r/bitcoin] POST 18: Its a one way path.... (1 comments)
+2025-11-13 23:25:46,511 [INFO] [RATE UPDATE] remaining=964.0, resets_in=254.0s
+2025-11-13 23:25:46,760 [INFO] [RATE UPDATE] remaining=934.0, resets_in=253.0s
+2025-11-13 23:25:46,761 [INFO] [r/BitcoinCash] POST 18: BLAZE workshop starts in just over an hour & BCH Podcast is ... (0 comments)
+2025-11-13 23:25:46,773 [INFO] [RATE UPDATE] remaining=980.0, resets_in=253.0s
+2025-11-13 23:25:46,774 [INFO] [r/Bittensor_] POST 19: Joined the club... (4 comments)
+2025-11-13 23:25:46,788 [INFO] [RATE UPDATE] remaining=980.0, resets_in=253.0s
+2025-11-13 23:25:46,789 [INFO] [r/Cryptocurrency] POST 19: Czech Central Bank buys 1 million USD of crypto for balance ... (6 comments)
+2025-11-13 23:25:46,851 [INFO] [RATE UPDATE] remaining=950.0, resets_in=253.0s
+2025-11-13 23:25:46,860 [INFO] [RATE UPDATE] remaining=963.0, resets_in=253.0s
+2025-11-13 23:25:46,862 [INFO] [r/Ethtrader] POST 19: Daily General Discussion - November 11, 2025 (UTC+0)... (43 comments)
+2025-11-13 23:25:47,390 [INFO] [RATE UPDATE] remaining=980.0, resets_in=252.0s
+2025-11-13 23:25:47,391 [INFO] [r/Polkadot] POST 19: Urgent | Lost all my DOTs on Fearless app... (6 comments)
+2025-11-13 23:25:47,696 [INFO] [RATE UPDATE] remaining=980.0, resets_in=252.0s
+2025-11-13 23:25:47,699 [INFO] [r/Btc] POST 19: Should I come out at a bitcoiner to my dad?... (17 comments)
+2025-11-13 23:25:47,766 [INFO] [RATE UPDATE] remaining=949.0, resets_in=252.0s
+2025-11-13 23:25:47,834 [INFO] [RATE UPDATE] remaining=979.0, resets_in=252.0s
+2025-11-13 23:25:47,845 [INFO] [r/Cryptomarkets] POST 20: Scammer?... (18 comments)
+2025-11-13 23:25:47,847 [INFO] [SAVE] 20 posts → reddit_data_Cryptomarkets.json
+2025-11-13 23:25:48,436 [INFO] [RATE UPDATE] remaining=979.0, resets_in=251.0s
+2025-11-13 23:25:48,446 [INFO] [RATE UPDATE] remaining=978.0, resets_in=252.0s
+2025-11-13 23:25:48,447 [INFO] [r/Monero] POST 19: Got permanently banned on r/zec lol... (44 comments)
+2025-11-13 23:25:48,669 [INFO] [RATE UPDATE] remaining=986.0, resets_in=251.0s
+2025-11-13 23:25:48,670 [INFO] [r/Solana] POST 13: SOL Brothers Podcast - All you need to know about Solana Fou... (1 comments)
+2025-11-13 23:25:48,686 [INFO] [RATE UPDATE] remaining=948.0, resets_in=251.0s
+2025-11-13 23:25:49,080 [INFO] [RATE UPDATE] remaining=986.0, resets_in=251.0s
+2025-11-13 23:25:49,082 [INFO] [r/bittensor_] POST 13: Dual Gain Potential?... (4 comments)
+2025-11-13 23:25:49,392 [INFO] [RATE UPDATE] remaining=979.0, resets_in=250.0s
+2025-11-13 23:25:49,394 [INFO] [r/Bittensor_] POST 20: Predictive Markets: Guessing the Future Has Never Paid This ... (1 comments)
+2025-11-13 23:25:49,396 [INFO] [SAVE] 20 posts → reddit_data_Bittensor_.json
+2025-11-13 23:25:49,421 [INFO] [RATE UPDATE] remaining=947.0, resets_in=251.0s
+2025-11-13 23:25:49,768 [INFO] [RATE UPDATE] remaining=962.0, resets_in=250.0s
+2025-11-13 23:25:49,770 [INFO] [r/Ethtrader] POST 20: AI And Web3 Drive Dubai’s Quest For 30 Unicorns By 2030... (5 comments)
+2025-11-13 23:25:49,780 [INFO] [SAVE] 20 posts → reddit_data_Ethtrader.json
+2025-11-13 23:25:49,968 [INFO] [RATE UPDATE] remaining=980.0, resets_in=250.0s
+2025-11-13 23:25:49,969 [INFO] [r/bitcoin] POST 19: Curiosity... (0 comments)
+2025-11-13 23:25:50,311 [INFO] [RATE UPDATE] remaining=946.0, resets_in=250.0s
+2025-11-13 23:25:50,939 [INFO] [RATE UPDATE] remaining=979.0, resets_in=249.0s
+2025-11-13 23:25:50,940 [INFO] [r/Cryptocurrency] POST 20: Digital Gold and Blood: The Bitcoin Cyberwar is Declared Bet... (7 comments)
+2025-11-13 23:25:50,943 [INFO] [SAVE] 20 posts → reddit_data_Cryptocurrency.json
+2025-11-13 23:25:51,081 [INFO] [RATE UPDATE] remaining=945.0, resets_in=249.0s
+2025-11-13 23:25:51,548 [INFO] [RATE UPDATE] remaining=979.0, resets_in=248.0s
+2025-11-13 23:25:51,549 [INFO] [r/Polkadot] POST 20: Blockdaemon is partnering with Polkadot Capital Group to bri... (0 comments)
+2025-11-13 23:25:51,550 [INFO] [SAVE] 20 posts → reddit_data_Polkadot.json
+2025-11-13 23:25:51,636 [INFO] [RATE UPDATE] remaining=933.0, resets_in=248.0s
+2025-11-13 23:25:51,636 [INFO] [RATE UPDATE] remaining=978.0, resets_in=248.0s
+2025-11-13 23:25:51,637 [INFO] [r/Cryptomarkets] POST 21: Injective ETF: Key Dates and What to Expect... (0 comments)
+2025-11-13 23:25:51,637 [INFO] [r/BitcoinCash] POST 19: Layers of Compatibility (GP Shorts)... (1 comments)
+2025-11-13 23:25:51,815 [INFO] [RATE UPDATE] remaining=985.0, resets_in=248.0s
+2025-11-13 23:25:51,816 [INFO] [r/Solana] POST 14: Nasdaq "Figure" Brings $YLDS To Solana, Unlocking Real RWA U... (1 comments)
+2025-11-13 23:25:51,853 [INFO] [RATE UPDATE] remaining=944.0, resets_in=248.0s
+2025-11-13 23:25:52,456 [INFO] [RATE UPDATE] remaining=985.0, resets_in=247.0s
+2025-11-13 23:25:52,458 [INFO] [r/bittensor_] POST 14: Tik Tok Tik … 30 days to Bittensor Halving... (16 comments)
+2025-11-13 23:25:52,518 [INFO] [RATE UPDATE] remaining=978.0, resets_in=247.0s
+2025-11-13 23:25:52,519 [INFO] [r/Bittensor_] POST 21: Const and Affine showing the power of Interconnectivity of s... (4 comments)
+2025-11-13 23:25:52,754 [INFO] [RATE UPDATE] remaining=943.0, resets_in=247.0s
+2025-11-13 23:25:52,768 [INFO] [RATE UPDATE] remaining=979.0, resets_in=247.0s
+2025-11-13 23:25:52,770 [INFO] [r/Btc] POST 20: The only solution to Lightnings Liquidity routing problems? ... (11 comments)
+2025-11-13 23:25:52,774 [INFO] [SAVE] 20 posts → reddit_data_Btc.json
+2025-11-13 23:25:53,286 [INFO] [RATE UPDATE] remaining=978.0, resets_in=246.0s
+2025-11-13 23:25:53,287 [INFO] [r/Monero] POST 20: Need help restoring old Monero wallet from 2016-2019 (I stil... (2 comments)
+2025-11-13 23:25:53,292 [INFO] [SAVE] 20 posts → reddit_data_Monero.json
+2025-11-13 23:25:53,502 [INFO] [RATE UPDATE] remaining=942.0, resets_in=247.0s
+2025-11-13 23:25:53,717 [INFO] [RATE UPDATE] remaining=979.0, resets_in=246.0s
+2025-11-13 23:25:53,719 [INFO] [r/bitcoin] POST 20: Top 10 stupid ways to store your seed phrase... (9 comments)
+2025-11-13 23:25:53,721 [INFO] [SAVE] 20 posts → reddit_data_bitcoin.json
+2025-11-13 23:25:53,902 [INFO] [RATE UPDATE] remaining=977.0, resets_in=247.0s
+2025-11-13 23:25:54,193 [INFO] [RATE UPDATE] remaining=941.0, resets_in=246.0s
+2025-11-13 23:25:54,798 [INFO] [RATE UPDATE] remaining=940.0, resets_in=245.0s
+2025-11-13 23:25:54,897 [INFO] [RATE UPDATE] remaining=978.0, resets_in=245.0s
+2025-11-13 23:25:54,899 [INFO] [r/Cryptocurrency] POST 21: Beware! These 16 Blockchains Can Freeze Your Funds Anytime... (15 comments)
+2025-11-13 23:25:55,110 [INFO] [RATE UPDATE] remaining=961.0, resets_in=245.0s
+2025-11-13 23:25:55,112 [INFO] [r/Ethtrader] POST 21: Would you pay for an app that stops crypto analysis paralysi... (9 comments)
+2025-11-13 23:25:55,266 [INFO] [RATE UPDATE] remaining=977.0, resets_in=244.0s
+2025-11-13 23:25:55,267 [INFO] [r/Cryptomarkets] POST 22: Staking... (5 comments)
+2025-11-13 23:25:55,454 [INFO] [RATE UPDATE] remaining=932.0, resets_in=244.0s
+2025-11-13 23:25:55,464 [INFO] [r/BitcoinCash] POST 20: 2 BCH blocks found in 24 hours with rented ASIC hash power -... (7 comments)
+2025-11-13 23:25:55,466 [INFO] [SAVE] 20 posts → reddit_data_BitcoinCash.json
+2025-11-13 23:25:55,599 [INFO] [RATE UPDATE] remaining=984.0, resets_in=244.0s
+2025-11-13 23:25:55,602 [INFO] [r/Solana] POST 15: anyone else feel like solana defi is getting overcomplicated... (15 comments)
+2025-11-13 23:25:55,603 [INFO] [RATE UPDATE] remaining=939.0, resets_in=245.0s
+2025-11-13 23:25:55,731 [INFO] [RATE UPDATE] remaining=978.0, resets_in=244.0s
+2025-11-13 23:25:55,732 [INFO] [r/Btc] POST 21: Prediction Markets As Bitcoin Indicator... (0 comments)
+2025-11-13 23:25:55,960 [INFO] [RATE UPDATE] remaining=984.0, resets_in=244.0s
+2025-11-13 23:25:55,961 [INFO] [r/bittensor_] POST 15: Accidentally sent staked TAO to Binance — any chance of reco... (3 comments)
+2025-11-13 23:25:56,007 [INFO] [RATE UPDATE] remaining=977.0, resets_in=244.0s
+2025-11-13 23:25:56,008 [INFO] [r/Bittensor_] POST 22: Genomes.io plans to Launch a Bittensor Subnet for Human Geno... (0 comments)
+2025-11-13 23:25:56,473 [INFO] [RATE UPDATE] remaining=938.0, resets_in=244.0s
+2025-11-13 23:25:56,774 [INFO] [RATE UPDATE] remaining=978.0, resets_in=243.0s
+2025-11-13 23:25:56,775 [INFO] [r/Polkadot] POST 21: JAM Primitives Series Episode #4: ELVES — Sampling Proofs fo... (1 comments)
+2025-11-13 23:25:57,169 [INFO] [RATE UPDATE] remaining=937.0, resets_in=243.0s
+2025-11-13 23:25:58,034 [INFO] [RATE UPDATE] remaining=936.0, resets_in=242.0s
+2025-11-13 23:25:58,075 [INFO] [RATE UPDATE] remaining=978.0, resets_in=242.0s
+2025-11-13 23:25:58,075 [INFO] [r/bitcoin] POST 21: When in doubt, zoom out📈🥳... (1 comments)
+2025-11-13 23:25:58,373 [INFO] [RATE UPDATE] remaining=931.0, resets_in=241.0s
+2025-11-13 23:25:58,375 [INFO] [r/BitcoinCash] POST 21: GP Spaces 53 Recap: Technical walkthrough of an XO transacti... (0 comments)
+2025-11-13 23:25:58,560 [INFO] [RATE UPDATE] remaining=977.0, resets_in=241.0s
+2025-11-13 23:25:58,571 [INFO] [r/Monero] POST 21: Well that happened…... (29 comments)
+2025-11-13 23:25:58,746 [INFO] [RATE UPDATE] remaining=935.0, resets_in=241.0s
+2025-11-13 23:25:58,787 [INFO] [RATE UPDATE] remaining=977.0, resets_in=241.0s
+2025-11-13 23:25:58,789 [INFO] [r/Cryptocurrency] POST 22: Blockchain interoperability challenges are killing adoption... (13 comments)
+2025-11-13 23:25:58,855 [INFO] [RATE UPDATE] remaining=977.0, resets_in=241.0s
+2025-11-13 23:26:00,064 [INFO] [RATE UPDATE] remaining=976.0, resets_in=240.0s
+2025-11-13 23:26:00,065 [INFO] [r/Cryptomarkets] POST 23: Corporate Bitcoin adoption keeps quietly gaining ground.... (0 comments)
+2025-11-13 23:26:00,158 [INFO] [RATE UPDATE] remaining=976.0, resets_in=241.0s
+2025-11-13 23:26:00,159 [INFO] [r/Btc] POST 22: Shadow banned from r/Bitcoin?... (22 comments)
+2025-11-13 23:26:00,536 [INFO] [RATE UPDATE] remaining=960.0, resets_in=239.0s
+2025-11-13 23:26:00,850 [INFO] [RATE UPDATE] remaining=934.0, resets_in=241.0s
+2025-11-13 23:26:00,948 [INFO] [RATE UPDATE] remaining=959.0, resets_in=239.0s
+2025-11-13 23:26:01,118 [INFO] [RATE UPDATE] remaining=976.0, resets_in=239.0s
+2025-11-13 23:26:01,119 [INFO] [r/Bittensor_] POST 23: New Open-Source Dashboard for $TAO: Live Tracking of Emissio... (0 comments)
+2025-11-13 23:26:01,175 [INFO] [RATE UPDATE] remaining=983.0, resets_in=239.0s
+2025-11-13 23:26:01,183 [INFO] [r/bittensor_] POST 16: Bittensor is Kaggle on Steroids... (0 comments)
+2025-11-13 23:26:01,279 [INFO] [RATE UPDATE] remaining=983.0, resets_in=240.0s
+2025-11-13 23:26:01,280 [INFO] [r/Solana] POST 16: Understanding Solana’s Account Model: why everything revolve... (2 comments)
+2025-11-13 23:26:01,547 [INFO] [RATE UPDATE] remaining=930.0, resets_in=238.0s
+2025-11-13 23:26:01,549 [INFO] [r/BitcoinCash] POST 22: Two Months, One Mission: Expanding BCH Through Public Transp... (1 comments)
+2025-11-13 23:26:01,557 [INFO] [RATE UPDATE] remaining=977.0, resets_in=238.0s
+2025-11-13 23:26:01,558 [INFO] [r/bitcoin] POST 22: Chat_150 - Why We Argue with Chris Guida... (1 comments)
+2025-11-13 23:26:01,610 [INFO] [RATE UPDATE] remaining=958.0, resets_in=238.0s
+2025-11-13 23:26:01,612 [INFO] [r/Ethtrader] POST 22: Why ETH is the real privacy coin.... (50 comments)
+2025-11-13 23:26:01,645 [INFO] [RATE UPDATE] remaining=977.0, resets_in=238.0s
+2025-11-13 23:26:01,646 [INFO] [r/Polkadot] POST 22: 🚀 vBNC Locking Guide: Secure Your Spot Before the Next Payou... (0 comments)
+2025-11-13 23:26:01,810 [INFO] [RATE UPDATE] remaining=933.0, resets_in=238.0s
+2025-11-13 23:26:02,571 [INFO] [RATE UPDATE] remaining=932.0, resets_in=238.0s
+2025-11-13 23:26:02,662 [INFO] [RATE UPDATE] remaining=976.0, resets_in=238.0s
+2025-11-13 23:26:02,677 [INFO] [r/Cryptocurrency] POST 23: Crypto Scammer Behind $500M Scheme And His Wife Found Butche... (67 comments)
+2025-11-13 23:26:02,955 [INFO] [RATE UPDATE] remaining=975.0, resets_in=237.0s
+2025-11-13 23:26:02,961 [INFO] [r/Cryptomarkets] POST 24: I’ve Seen Thousands of Crypto Traders Fail (and a Few Succee... (10 comments)
+2025-11-13 23:26:03,396 [INFO] [RATE UPDATE] remaining=931.0, resets_in=237.0s
+2025-11-13 23:26:03,521 [INFO] [RATE UPDATE] remaining=976.0, resets_in=236.0s
+2025-11-13 23:26:03,523 [INFO] [r/Monero] POST 22: Akash, but a Monero Alternative?... (6 comments)
+2025-11-13 23:26:03,669 [INFO] [RATE UPDATE] remaining=976.0, resets_in=237.0s
+2025-11-13 23:26:03,995 [INFO] [RATE UPDATE] remaining=982.0, resets_in=236.0s
+2025-11-13 23:26:03,996 [INFO] [r/bittensor_] POST 17: The $170B AI Accounting Gap And Why Bittensor Can’t Replicat... (2 comments)
+2025-11-13 23:26:04,070 [INFO] [RATE UPDATE] remaining=985.0, resets_in=237.0s
+2025-11-13 23:26:04,178 [INFO] [RATE UPDATE] remaining=975.0, resets_in=236.0s
+2025-11-13 23:26:04,186 [INFO] [r/Btc] POST 23: BTC is now below the 50MA on the 1 year chart...... (33 comments)
+2025-11-13 23:26:04,250 [INFO] [RATE UPDATE] remaining=930.0, resets_in=236.0s
+2025-11-13 23:26:04,357 [INFO] [RATE UPDATE] remaining=929.0, resets_in=235.0s
+2025-11-13 23:26:04,358 [INFO] [r/BitcoinCash] POST 23: The Bitcoin Cash Podcast: Episodes 166 - 175... (0 comments)
+2025-11-13 23:26:04,776 [INFO] [RATE UPDATE] remaining=976.0, resets_in=235.0s
+2025-11-13 23:26:04,782 [INFO] [r/bitcoin] POST 23: This is huge for Bitcoin adoption. This flips the script for... (40 comments)
+2025-11-13 23:26:05,089 [INFO] [RATE UPDATE] remaining=929.0, resets_in=235.0s
+2025-11-13 23:26:05,251 [INFO] [RATE UPDATE] remaining=982.0, resets_in=235.0s
+2025-11-13 23:26:05,253 [INFO] [r/Solana] POST 17: Options on Grayscale Solana Trust (GSOL) ETFs are now availa... (4 comments)
+2025-11-13 23:26:05,263 [INFO] [RATE UPDATE] remaining=975.0, resets_in=234.0s
+2025-11-13 23:26:05,264 [INFO] [r/Bittensor_] POST 24: How dTAO drove Bittensor's ideological shift... (2 comments)
+2025-11-13 23:26:05,957 [INFO] [RATE UPDATE] remaining=928.0, resets_in=234.0s
+2025-11-13 23:26:06,054 [INFO] [RATE UPDATE] remaining=976.0, resets_in=234.0s
+2025-11-13 23:26:06,055 [INFO] [r/Polkadot] POST 23: The Road to Astar Evolution Phase 2: Strengthening Foundatio... (0 comments)
+2025-11-13 23:26:06,811 [INFO] [RATE UPDATE] remaining=927.0, resets_in=233.0s
+2025-11-13 23:26:06,917 [INFO] [RATE UPDATE] remaining=928.0, resets_in=233.0s
+2025-11-13 23:26:06,918 [INFO] [r/BitcoinCash] POST 24: Another BCH block found with rented hash power (Hammer packa... (4 comments)
+2025-11-13 23:26:06,993 [INFO] [RATE UPDATE] remaining=974.0, resets_in=233.0s
+2025-11-13 23:26:06,994 [INFO] [r/Cryptomarkets] POST 25: James Wynn Doubles Down on Bitcoin Shorts After Multiple Liq... (6 comments)
+2025-11-13 23:26:07,111 [INFO] [RATE UPDATE] remaining=957.0, resets_in=233.0s
+2025-11-13 23:26:07,468 [INFO] [RATE UPDATE] remaining=956.0, resets_in=232.0s
+2025-11-13 23:26:07,470 [INFO] [r/Ethtrader] POST 23: My kids’ college fund is in this man’s hands 👍... (56 comments)
+2025-11-13 23:26:07,563 [INFO] [RATE UPDATE] remaining=975.0, resets_in=232.0s
+2025-11-13 23:26:07,564 [INFO] [r/Monero] POST 23: Skepticism Sunday – November 09, 2025... (2 comments)
+2025-11-13 23:26:07,585 [INFO] [RATE UPDATE] remaining=974.0, resets_in=232.0s
+2025-11-13 23:26:07,586 [INFO] [r/Btc] POST 24: BTC and Banks (Liquid and Lightning)... (1 comments)
+2025-11-13 23:26:07,597 [INFO] [RATE UPDATE] remaining=984.0, resets_in=233.0s
+2025-11-13 23:26:07,597 [INFO] [RATE UPDATE] remaining=975.0, resets_in=232.0s
+2025-11-13 23:26:07,599 [INFO] [r/Cryptocurrency] POST 24: ETH News: Ethereum Whale Accumulates $105M in ETH, $1.33B Si... (11 comments)
+2025-11-13 23:26:07,664 [INFO] [RATE UPDATE] remaining=926.0, resets_in=233.0s
+2025-11-13 23:26:08,302 [INFO] [RATE UPDATE] remaining=981.0, resets_in=231.0s
+2025-11-13 23:26:08,304 [INFO] [r/bittensor_] POST 18: What is the staking APY% when staking on root?... (8 comments)
+2025-11-13 23:26:08,537 [INFO] [RATE UPDATE] remaining=925.0, resets_in=232.0s
+2025-11-13 23:26:09,037 [INFO] [RATE UPDATE] remaining=975.0, resets_in=231.0s
+2025-11-13 23:26:09,038 [INFO] [r/bitcoin] POST 24: Your Daily Bitcoin Breakdown newsletter is now live. Check o... (1 comments)
+2025-11-13 23:26:09,415 [INFO] [RATE UPDATE] remaining=924.0, resets_in=231.0s
+2025-11-13 23:26:09,542 [INFO] [RATE UPDATE] remaining=974.0, resets_in=230.0s
+2025-11-13 23:26:09,543 [INFO] [r/Bittensor_] POST 25: Candel SN31 volume up 278.11% .... (0 comments)
+2025-11-13 23:26:09,772 [INFO] [RATE UPDATE] remaining=975.0, resets_in=230.0s
+2025-11-13 23:26:09,773 [INFO] [r/Polkadot] POST 24: bbBNC Ignites Growth: vBNC Hits Record 12.47M as Holders Pos... (0 comments)
+2025-11-13 23:26:10,033 [INFO] [RATE UPDATE] remaining=981.0, resets_in=230.0s
+2025-11-13 23:26:10,035 [INFO] [r/Solana] POST 18: Introducing "Unruggable", A Solana-native Hardware Wallet An... (1 comments)
+2025-11-13 23:26:10,193 [INFO] [RATE UPDATE] remaining=983.0, resets_in=231.0s
+2025-11-13 23:26:10,259 [INFO] [RATE UPDATE] remaining=927.0, resets_in=229.0s
+2025-11-13 23:26:10,260 [INFO] [r/BitcoinCash] POST 25: Anyone did build own BCH node?... (3 comments)
+2025-11-13 23:26:10,283 [INFO] [RATE UPDATE] remaining=923.0, resets_in=230.0s
+2025-11-13 23:26:10,901 [INFO] [RATE UPDATE] remaining=955.0, resets_in=229.0s
+2025-11-13 23:26:11,131 [INFO] [RATE UPDATE] remaining=922.0, resets_in=229.0s
+2025-11-13 23:26:11,250 [INFO] [RATE UPDATE] remaining=954.0, resets_in=228.0s
+2025-11-13 23:26:11,251 [INFO] [r/Ethtrader] POST 24: Ethereum network gas fees drop to just 0.067 Gwei... (32 comments)
+2025-11-13 23:26:11,295 [INFO] [RATE UPDATE] remaining=974.0, resets_in=229.0s
+2025-11-13 23:26:11,317 [INFO] [r/Monero] POST 24: Guys check XMR rn... (141 comments)
+2025-11-13 23:26:11,353 [INFO] [RATE UPDATE] remaining=974.0, resets_in=228.0s
+2025-11-13 23:26:11,354 [INFO] [r/Cryptocurrency] POST 25: Kyrgyzstan launches $50 million of tokens in national stable... (3 comments)
+2025-11-13 23:26:11,391 [INFO] [RATE UPDATE] remaining=973.0, resets_in=228.0s
+2025-11-13 23:26:11,391 [INFO] [r/Btc] POST 25: Bitcoin steadies near $104K as $524m of institutional inflow... (0 comments)
+2025-11-13 23:26:11,989 [INFO] [RATE UPDATE] remaining=921.0, resets_in=228.0s
+2025-11-13 23:26:12,103 [INFO] [RATE UPDATE] remaining=980.0, resets_in=228.0s
+2025-11-13 23:26:12,105 [INFO] [r/bittensor_] POST 19: Joined the club... (4 comments)
+2025-11-13 23:26:12,618 [INFO] [RATE UPDATE] remaining=973.0, resets_in=228.0s
+2025-11-13 23:26:12,632 [INFO] [r/Cryptomarkets] POST 26: $100,000,000 worth of crypto longs liquidated in the past 60... (98 comments)
+2025-11-13 23:26:12,650 [INFO] [RATE UPDATE] remaining=920.0, resets_in=227.0s
+2025-11-13 23:26:12,704 [INFO] [RATE UPDATE] remaining=973.0, resets_in=227.0s
+2025-11-13 23:26:12,705 [INFO] [r/Bittensor_] POST 26: Ultimate Guide to Bittensor on Talisman... (0 comments)
+2025-11-13 23:26:13,123 [INFO] [RATE UPDATE] remaining=926.0, resets_in=227.0s
+2025-11-13 23:26:13,125 [INFO] [r/BitcoinCash] POST 26: Pay to NFT (GP Shorts)... (1 comments)
+2025-11-13 23:26:13,157 [INFO] [RATE UPDATE] remaining=974.0, resets_in=227.0s
+2025-11-13 23:26:13,158 [INFO] [r/Polkadot] POST 25: Polkadot Digest 12 November 2025... (0 comments)
+2025-11-13 23:26:13,294 [INFO] [RATE UPDATE] remaining=919.0, resets_in=227.0s
+2025-11-13 23:26:13,649 [INFO] [RATE UPDATE] remaining=974.0, resets_in=226.0s
+2025-11-13 23:26:13,650 [INFO] [r/bitcoin] POST 25: Bitcoin will be a larger asset class than gold by 2035, Mich... (1 comments)
+2025-11-13 23:26:13,680 [INFO] [RATE UPDATE] remaining=982.0, resets_in=227.0s
+2025-11-13 23:26:13,871 [INFO] [RATE UPDATE] remaining=972.0, resets_in=226.0s
+2025-11-13 23:26:13,872 [INFO] [r/Btc] POST 26: 🚨 JUST IN: Bybit reveals that 16 major blockchains contain h... (1 comments)
+2025-11-13 23:26:13,924 [INFO] [RATE UPDATE] remaining=918.0, resets_in=226.0s
+2025-11-13 23:26:14,358 [INFO] [RATE UPDATE] remaining=953.0, resets_in=225.0s
+2025-11-13 23:26:14,413 [INFO] [RATE UPDATE] remaining=917.0, resets_in=225.0s
+2025-11-13 23:26:14,763 [INFO] [RATE UPDATE] remaining=952.0, resets_in=225.0s
+2025-11-13 23:26:14,765 [INFO] [r/Ethtrader] POST 25: Tip Leaderboard - Week 45... (35 comments)
+2025-11-13 23:26:14,846 [INFO] [RATE UPDATE] remaining=916.0, resets_in=225.0s
+2025-11-13 23:26:14,921 [INFO] [RATE UPDATE] remaining=980.0, resets_in=225.0s
+2025-11-13 23:26:14,922 [INFO] [r/Solana] POST 19: NEW ECONOMIES Podcast - How Solana Survived When Most Other ... (2 comments)
+2025-11-13 23:26:15,232 [INFO] [RATE UPDATE] remaining=915.0, resets_in=225.0s
+2025-11-13 23:26:15,604 [INFO] [RATE UPDATE] remaining=973.0, resets_in=224.0s
+2025-11-13 23:26:15,612 [INFO] [r/Polkadot] POST 26: Bifrost Achieves 38/40 in Blockworks Token Transparency Fram... (0 comments)
+2025-11-13 23:26:15,622 [INFO] [RATE UPDATE] remaining=914.0, resets_in=224.0s
+2025-11-13 23:26:15,742 [INFO] [RATE UPDATE] remaining=972.0, resets_in=224.0s
+2025-11-13 23:26:15,744 [INFO] [r/Bittensor_] POST 27: TAO bittensor... (20 comments)
+2025-11-13 23:26:15,778 [INFO] [RATE UPDATE] remaining=973.0, resets_in=224.0s
+2025-11-13 23:26:15,779 [INFO] [r/Monero] POST 25: How Much of Your Expenses Are Paid With Monero?... (8 comments)
+2025-11-13 23:26:15,861 [INFO] [RATE UPDATE] remaining=925.0, resets_in=224.0s
+2025-11-13 23:26:15,863 [INFO] [r/BitcoinCash] POST 27: Moria POS... (4 comments)
+2025-11-13 23:26:16,016 [INFO] [RATE UPDATE] remaining=913.0, resets_in=224.0s
+2025-11-13 23:26:16,034 [INFO] [RATE UPDATE] remaining=972.0, resets_in=224.0s
+2025-11-13 23:26:16,034 [INFO] [RATE UPDATE] remaining=973.0, resets_in=224.0s
+2025-11-13 23:26:16,036 [INFO] [r/Cryptocurrency] POST 26: Justin Sun Dodges Legal Trouble Yet Again... (5 comments)
+2025-11-13 23:26:16,044 [INFO] [r/Cryptomarkets] POST 27: If you could start again, what would you do different?... (54 comments)
+2025-11-13 23:26:16,140 [INFO] [RATE UPDATE] remaining=973.0, resets_in=224.0s
+2025-11-13 23:26:16,142 [INFO] [r/bitcoin] POST 26: Who is #8 ?... (8 comments)
+2025-11-13 23:26:16,399 [INFO] [RATE UPDATE] remaining=912.0, resets_in=223.0s
+2025-11-13 23:26:16,762 [INFO] [RATE UPDATE] remaining=911.0, resets_in=223.0s
+2025-11-13 23:26:16,824 [INFO] [RATE UPDATE] remaining=979.0, resets_in=223.0s
+2025-11-13 23:26:16,825 [INFO] [r/bittensor_] POST 20: Predictive Markets: Guessing the Future Has Never Paid This ... (1 comments)
+2025-11-13 23:26:16,827 [INFO] [SAVE] 20 posts → reddit_data_bittensor_.json
+2025-11-13 23:26:17,164 [INFO] [RATE UPDATE] remaining=910.0, resets_in=223.0s
+2025-11-13 23:26:17,529 [INFO] [RATE UPDATE] remaining=909.0, resets_in=222.0s
+2025-11-13 23:26:17,903 [INFO] [RATE UPDATE] remaining=908.0, resets_in=222.0s
+2025-11-13 23:26:18,079 [INFO] [RATE UPDATE] remaining=971.0, resets_in=222.0s
+2025-11-13 23:26:18,081 [INFO] [r/Btc] POST 27: Liquidity Pattern Has Appeared Before Every  BTC$BTC Surge, ... (4 comments)
+2025-11-13 23:26:18,640 [INFO] [RATE UPDATE] remaining=907.0, resets_in=221.0s
+2025-11-13 23:26:18,968 [INFO] [RATE UPDATE] remaining=951.0, resets_in=221.0s
+2025-11-13 23:26:19,020 [INFO] [RATE UPDATE] remaining=906.0, resets_in=221.0s
+2025-11-13 23:26:19,250 [INFO] [RATE UPDATE] remaining=972.0, resets_in=220.0s
+2025-11-13 23:26:19,251 [INFO] [r/Polkadot] POST 27: Bifrost’s bbBNC Revolution: How Buyback Tokenomics and Real ... (0 comments)
+2025-11-13 23:26:19,256 [INFO] [RATE UPDATE] remaining=981.0, resets_in=221.0s
+2025-11-13 23:26:19,326 [INFO] [RATE UPDATE] remaining=950.0, resets_in=220.0s
+2025-11-13 23:26:19,328 [INFO] [r/Ethtrader] POST 26: Daily General Discussion - November 10, 2025 (UTC+0)... (53 comments)
+2025-11-13 23:26:19,398 [INFO] [RATE UPDATE] remaining=972.0, resets_in=220.0s
+2025-11-13 23:26:19,398 [INFO] [RATE UPDATE] remaining=905.0, resets_in=220.0s
+2025-11-13 23:26:19,412 [INFO] [r/Cryptocurrency] POST 27: Not a single genuine influencer in this space.... (33 comments)
+2025-11-13 23:26:19,775 [INFO] [RATE UPDATE] remaining=904.0, resets_in=220.0s
+2025-11-13 23:26:19,844 [INFO] [RATE UPDATE] remaining=924.0, resets_in=220.0s
+2025-11-13 23:26:19,845 [INFO] [r/BitcoinCash] POST 28: Real-World Assets trading from your wallet — no middlemen... (1 comments)
+2025-11-13 23:26:20,036 [INFO] [RATE UPDATE] remaining=979.0, resets_in=220.0s
+2025-11-13 23:26:20,106 [INFO] [RATE UPDATE] remaining=972.0, resets_in=220.0s
+2025-11-13 23:26:20,109 [INFO] [r/bitcoin] POST 27: Czech National Bank becomes the first central bank to buy Bi... (24 comments)
+2025-11-13 23:26:20,151 [INFO] [RATE UPDATE] remaining=903.0, resets_in=220.0s
+2025-11-13 23:26:20,346 [INFO] [RATE UPDATE] remaining=971.0, resets_in=219.0s
+2025-11-13 23:26:20,350 [INFO] [r/Cryptomarkets] POST 28: Is HODLing strategy over?... (29 comments)
+2025-11-13 23:26:20,365 [INFO] [RATE UPDATE] remaining=978.0, resets_in=219.0s
+2025-11-13 23:26:20,366 [INFO] [r/Solana] POST 20: whats the safest place to stack solana in 2025 and how much ... (13 comments)
+2025-11-13 23:26:20,368 [INFO] [SAVE] 20 posts → reddit_data_Solana.json
+2025-11-13 23:26:20,370 [INFO] [RATE UPDATE] remaining=972.0, resets_in=219.0s
+2025-11-13 23:26:20,424 [INFO] [RATE UPDATE] remaining=978.0, resets_in=219.0s
+2025-11-13 23:26:20,425 [INFO] [r/bittensor_] POST 21: Const and Affine showing the power of Interconnectivity of s... (4 comments)
+2025-11-13 23:26:20,624 [INFO] [RATE UPDATE] remaining=902.0, resets_in=219.0s
+2025-11-13 23:26:20,721 [INFO] [RATE UPDATE] remaining=971.0, resets_in=219.0s
+2025-11-13 23:26:20,732 [INFO] [RATE UPDATE] remaining=975.0, resets_in=220.0s
+2025-11-13 23:26:20,914 [INFO] [RATE UPDATE] remaining=971.0, resets_in=219.0s
+2025-11-13 23:26:20,915 [INFO] [r/Bittensor_] POST 28: Staked Bittensor ETP buy the rumour sell the news event inco... (4 comments)
+2025-11-13 23:26:20,985 [INFO] [RATE UPDATE] remaining=901.0, resets_in=219.0s
+2025-11-13 23:26:21,087 [INFO] [RATE UPDATE] remaining=970.0, resets_in=219.0s
+2025-11-13 23:26:21,096 [INFO] [r/Monero] POST 26: monero.town being phased out, /c/monero thrives on lemmy.caf... (30 comments)
+2025-11-13 23:26:21,358 [INFO] [RATE UPDATE] remaining=900.0, resets_in=218.0s
+2025-11-13 23:26:21,726 [INFO] [RATE UPDATE] remaining=899.0, resets_in=218.0s
+2025-11-13 23:26:21,930 [INFO] [RATE UPDATE] remaining=971.0, resets_in=218.0s
+2025-11-13 23:26:21,931 [INFO] [r/Polkadot] POST 28: Swiss Federal Railways makes train travel safer & more susta... (1 comments)
+2025-11-13 23:26:22,090 [INFO] [RATE UPDATE] remaining=898.0, resets_in=218.0s
+2025-11-13 23:26:22,454 [INFO] [RATE UPDATE] remaining=897.0, resets_in=217.0s
+2025-11-13 23:26:22,595 [INFO] [RATE UPDATE] remaining=970.0, resets_in=217.0s
+2025-11-13 23:26:22,597 [INFO] [r/Btc] POST 28: $BTC is holding the line near $103K but feels like it’s runn... (10 comments)
+2025-11-13 23:26:22,821 [INFO] [RATE UPDATE] remaining=896.0, resets_in=217.0s
+2025-11-13 23:26:22,835 [INFO] [RATE UPDATE] remaining=977.0, resets_in=217.0s
+2025-11-13 23:26:22,835 [INFO] [r/bittensor_] POST 22: Genomes.io plans to Launch a Bittensor Subnet for Human Geno... (0 comments)
+2025-11-13 23:26:22,975 [INFO] [RATE UPDATE] remaining=949.0, resets_in=217.0s
+2025-11-13 23:26:23,181 [INFO] [RATE UPDATE] remaining=895.0, resets_in=217.0s
+2025-11-13 23:26:23,278 [INFO] [RATE UPDATE] remaining=971.0, resets_in=216.0s
+2025-11-13 23:26:23,283 [INFO] [r/Cryptocurrency] POST 28: Madras HC ruling recognising cryptocurrency as property: Wha... (1 comments)
+2025-11-13 23:26:23,363 [INFO] [RATE UPDATE] remaining=948.0, resets_in=216.0s
+2025-11-13 23:26:23,365 [INFO] [r/Ethtrader] POST 27: Crypto Prices Rise as Trump Announces ‘At Least’ $2K Tariff ... (35 comments)
+2025-11-13 23:26:23,546 [INFO] [RATE UPDATE] remaining=894.0, resets_in=216.0s
+2025-11-13 23:26:23,916 [INFO] [RATE UPDATE] remaining=893.0, resets_in=216.0s
+2025-11-13 23:26:24,108 [INFO] [RATE UPDATE] remaining=971.0, resets_in=216.0s
+2025-11-13 23:26:24,110 [INFO] [r/bitcoin] POST 28: No more pennies, inflation will eventually kill the dollar. ... (20 comments)
+2025-11-13 23:26:24,187 [INFO] [RATE UPDATE] remaining=977.0, resets_in=216.0s
+2025-11-13 23:26:24,189 [INFO] [r/Solana] POST 21: What’s your take on xStocks on Jupiter? Seeing some red flag... (3 comments)
+2025-11-13 23:26:24,189 [INFO] [RATE UPDATE] remaining=974.0, resets_in=217.0s
+2025-11-13 23:26:24,298 [INFO] [RATE UPDATE] remaining=892.0, resets_in=215.0s
+2025-11-13 23:26:24,319 [INFO] [RATE UPDATE] remaining=970.0, resets_in=215.0s
+2025-11-13 23:26:24,319 [INFO] [RATE UPDATE] remaining=923.0, resets_in=215.0s
+2025-11-13 23:26:24,320 [INFO] [r/Cryptomarkets] POST 29: Daily Crypto Discussion - November 12, 2025... (2 comments)
+2025-11-13 23:26:24,321 [INFO] [r/BitcoinCash] POST 29: Today i am happy... (4 comments)
+2025-11-13 23:26:24,652 [INFO] [RATE UPDATE] remaining=891.0, resets_in=215.0s
+2025-11-13 23:26:24,851 [INFO] [RATE UPDATE] remaining=969.0, resets_in=215.0s
+2025-11-13 23:26:24,858 [INFO] [r/Monero] POST 27: /r/Monero Weekly Discussion – November 08, 2025 - Use this t... (2 comments)
+2025-11-13 23:26:25,011 [INFO] [RATE UPDATE] remaining=890.0, resets_in=215.0s
+2025-11-13 23:26:25,397 [INFO] [RATE UPDATE] remaining=889.0, resets_in=214.0s
+2025-11-13 23:26:25,567 [INFO] [RATE UPDATE] remaining=969.0, resets_in=214.0s
+2025-11-13 23:26:25,578 [INFO] [r/Btc] POST 29: We Are So Back 😤... (15 comments)
+2025-11-13 23:26:25,744 [INFO] [RATE UPDATE] remaining=888.0, resets_in=214.0s
+2025-11-13 23:26:25,744 [INFO] [RATE UPDATE] remaining=970.0, resets_in=214.0s
+2025-11-13 23:26:25,747 [INFO] [r/Bittensor_] POST 29: Tao dead?... (12 comments)
+2025-11-13 23:26:26,110 [INFO] [RATE UPDATE] remaining=887.0, resets_in=214.0s
+2025-11-13 23:26:26,446 [INFO] [RATE UPDATE] remaining=973.0, resets_in=214.0s
+2025-11-13 23:26:26,460 [INFO] [RATE UPDATE] remaining=886.0, resets_in=213.0s
+2025-11-13 23:26:26,477 [INFO] [RATE UPDATE] remaining=970.0, resets_in=213.0s
+2025-11-13 23:26:26,478 [INFO] [r/Polkadot] POST 29: Why Did Web3 Foundation Stop Funding Core Infrastructure? (P... (4 comments)
+2025-11-13 23:26:26,751 [INFO] [RATE UPDATE] remaining=976.0, resets_in=213.0s
+2025-11-13 23:26:26,752 [INFO] [r/Solana] POST 22: Seeker Unable to Open Links... (10 comments)
+2025-11-13 23:26:26,808 [INFO] [RATE UPDATE] remaining=970.0, resets_in=213.0s
+2025-11-13 23:26:26,830 [INFO] [RATE UPDATE] remaining=885.0, resets_in=213.0s
+2025-11-13 23:26:27,150 [INFO] [RATE UPDATE] remaining=976.0, resets_in=213.0s
+2025-11-13 23:26:27,151 [INFO] [r/bittensor_] POST 23: New Open-Source Dashboard for $TAO: Live Tracking of Emissio... (0 comments)
+2025-11-13 23:26:27,192 [INFO] [RATE UPDATE] remaining=969.0, resets_in=213.0s
+2025-11-13 23:26:27,193 [INFO] [r/bitcoin] POST 29: Czech Central Bank Becomes First Central Bank to Buy Bitcoin... (49 comments)
+2025-11-13 23:26:27,204 [INFO] [RATE UPDATE] remaining=884.0, resets_in=213.0s
+2025-11-13 23:26:27,584 [INFO] [RATE UPDATE] remaining=883.0, resets_in=212.0s
+2025-11-13 23:26:27,759 [INFO] [RATE UPDATE] remaining=969.0, resets_in=212.0s
+2025-11-13 23:26:27,760 [INFO] [r/Cryptomarkets] POST 30: Polkadot new supply upgrade... (2 comments)
+2025-11-13 23:26:27,765 [INFO] [SAVE] 30 posts → reddit_data_Cryptomarkets.json
+2025-11-13 23:26:27,908 [INFO] [RATE UPDATE] remaining=922.0, resets_in=212.0s
+2025-11-13 23:26:27,910 [INFO] [r/BitcoinCash] POST 30: 🚨🚨🚨BCH BANK RUN v17.0 (1st November 2025 )!!🚨🚨🚨... (0 comments)
+2025-11-13 23:26:27,912 [INFO] [SAVE] 30 posts → reddit_data_BitcoinCash.json
+2025-11-13 23:26:27,946 [INFO] [RATE UPDATE] remaining=882.0, resets_in=212.0s
+2025-11-13 23:26:28,261 [INFO] [RATE UPDATE] remaining=947.0, resets_in=211.0s
+2025-11-13 23:26:28,300 [INFO] [RATE UPDATE] remaining=881.0, resets_in=211.0s
+2025-11-13 23:26:28,597 [INFO] [RATE UPDATE] remaining=946.0, resets_in=211.0s
+2025-11-13 23:26:28,598 [INFO] [r/Ethtrader] POST 28: Monaco is integrating LINK to power secure cross-chain tradi... (4 comments)
+2025-11-13 23:26:28,672 [INFO] [RATE UPDATE] remaining=880.0, resets_in=211.0s
+2025-11-13 23:26:28,802 [INFO] [RATE UPDATE] remaining=968.0, resets_in=211.0s
+2025-11-13 23:26:28,803 [INFO] [r/Monero] POST 28: This Week In Monero #9: 23 Oct 2025 - 6 Nov 2025... (0 comments)
+2025-11-13 23:26:28,827 [INFO] [RATE UPDATE] remaining=980.0, resets_in=212.0s
+2025-11-13 23:26:29,029 [INFO] [RATE UPDATE] remaining=879.0, resets_in=211.0s
+2025-11-13 23:26:29,386 [INFO] [RATE UPDATE] remaining=878.0, resets_in=210.0s
+2025-11-13 23:26:29,519 [INFO] [RATE UPDATE] remaining=969.0, resets_in=210.0s
+2025-11-13 23:26:29,520 [INFO] [r/Polkadot] POST 30: Missed Max from Harbour Industrial Capital (HIC) at the Polk... (1 comments)
+2025-11-13 23:26:29,521 [INFO] [SAVE] 30 posts → reddit_data_Polkadot.json
+2025-11-13 23:26:29,703 [INFO] [RATE UPDATE] remaining=972.0, resets_in=211.0s
+2025-11-13 23:26:29,763 [INFO] [RATE UPDATE] remaining=877.0, resets_in=210.0s
+2025-11-13 23:26:30,080 [INFO] [RATE UPDATE] remaining=969.0, resets_in=210.0s
+2025-11-13 23:26:30,081 [INFO] [r/Bittensor_] POST 30: if data is the new oil is data universe the new oil well?... (5 comments)
+2025-11-13 23:26:30,084 [INFO] [SAVE] 30 posts → reddit_data_Bittensor_.json
+2025-11-13 23:26:30,129 [INFO] [RATE UPDATE] remaining=876.0, resets_in=210.0s
+2025-11-13 23:26:30,166 [INFO] [RATE UPDATE] remaining=970.0, resets_in=212.0s
+2025-11-13 23:26:30,393 [INFO] [RATE UPDATE] remaining=968.0, resets_in=209.0s
+2025-11-13 23:26:30,393 [INFO] [r/Btc] POST 30: Transak deepens U.S. regulatory footprint, now licensed in 1... (0 comments)
+2025-11-13 23:26:30,398 [INFO] [SAVE] 30 posts → reddit_data_Btc.json
+2025-11-13 23:26:30,505 [INFO] [RATE UPDATE] remaining=875.0, resets_in=209.0s
+2025-11-13 23:26:30,795 [INFO] [RATE UPDATE] remaining=969.0, resets_in=209.0s
+2025-11-13 23:26:30,869 [INFO] [RATE UPDATE] remaining=874.0, resets_in=209.0s
+2025-11-13 23:26:31,155 [INFO] [RATE UPDATE] remaining=968.0, resets_in=209.0s
+2025-11-13 23:26:31,233 [INFO] [RATE UPDATE] remaining=873.0, resets_in=209.0s
+2025-11-13 23:26:31,261 [INFO] [RATE UPDATE] remaining=967.0, resets_in=208.0s
+2025-11-13 23:26:31,262 [INFO] [r/Monero] POST 29: [Ad] Monero Daemon & RPC Node Hosting - Fully Synced, Instan... (2 comments)
+2025-11-13 23:26:31,513 [INFO] [RATE UPDATE] remaining=967.0, resets_in=208.0s
+2025-11-13 23:26:31,573 [INFO] [RATE UPDATE] remaining=968.0, resets_in=208.0s
+2025-11-13 23:26:31,574 [INFO] [r/bitcoin] POST 30: Fiat v Bitcoin.... (1 comments)
+2025-11-13 23:26:31,580 [INFO] [SAVE] 30 posts → reddit_data_bitcoin.json
+2025-11-13 23:26:31,606 [INFO] [RATE UPDATE] remaining=872.0, resets_in=208.0s
+2025-11-13 23:26:31,821 [INFO] [RATE UPDATE] remaining=975.0, resets_in=208.0s
+2025-11-13 23:26:31,822 [INFO] [r/bittensor_] POST 24: How dTAO drove Bittensor's ideological shift... (2 comments)
+2025-11-13 23:26:31,834 [INFO] [RATE UPDATE] remaining=966.0, resets_in=208.0s
+2025-11-13 23:26:31,853 [INFO] [RATE UPDATE] remaining=975.0, resets_in=208.0s
+2025-11-13 23:26:31,855 [INFO] [r/Solana] POST 23: What do you love about 2020 vs. 2025 Solana — An OG among ne... (13 comments)
+2025-11-13 23:26:31,965 [INFO] [RATE UPDATE] remaining=871.0, resets_in=208.0s
+2025-11-13 23:26:32,151 [INFO] [RATE UPDATE] remaining=965.0, resets_in=208.0s
+2025-11-13 23:26:32,318 [INFO] [RATE UPDATE] remaining=870.0, resets_in=207.0s
+2025-11-13 23:26:32,477 [INFO] [RATE UPDATE] remaining=964.0, resets_in=207.0s
+2025-11-13 23:26:32,692 [INFO] [RATE UPDATE] remaining=869.0, resets_in=207.0s
+2025-11-13 23:26:32,746 [INFO] [RATE UPDATE] remaining=968.0, resets_in=207.0s
+2025-11-13 23:26:32,753 [INFO] [RATE UPDATE] remaining=921.0, resets_in=207.0s
+2025-11-13 23:26:32,753 [INFO] [r/BitcoinCash] POST 31: Konk - Bitcoin Cash marketplace... (0 comments)
+2025-11-13 23:26:32,755 [INFO] [r/Cryptomarkets] POST 31: Before chasing the profit, learn the roots... (18 comments)
+2025-11-13 23:26:32,818 [INFO] [RATE UPDATE] remaining=963.0, resets_in=207.0s
+2025-11-13 23:26:32,841 [INFO] [RATE UPDATE] remaining=945.0, resets_in=207.0s
+2025-11-13 23:26:33,055 [INFO] [RATE UPDATE] remaining=868.0, resets_in=207.0s
+2025-11-13 23:26:33,137 [INFO] [RATE UPDATE] remaining=962.0, resets_in=207.0s
+2025-11-13 23:26:33,210 [INFO] [RATE UPDATE] remaining=944.0, resets_in=207.0s
+2025-11-13 23:26:33,212 [INFO] [r/Ethtrader] POST 29: Time To Watch ETH & DONUT Charts 24/7... (39 comments)
+2025-11-13 23:26:33,403 [INFO] [RATE UPDATE] remaining=867.0, resets_in=206.0s
+2025-11-13 23:26:33,460 [INFO] [RATE UPDATE] remaining=961.0, resets_in=206.0s
+2025-11-13 23:26:33,488 [INFO] [RATE UPDATE] remaining=968.0, resets_in=206.0s
+2025-11-13 23:26:33,492 [INFO] [r/Bittensor_] POST 31: TAO and alpha tokens real world utility... (12 comments)
+2025-11-13 23:26:33,762 [INFO] [RATE UPDATE] remaining=866.0, resets_in=206.0s
+2025-11-13 23:26:33,786 [INFO] [RATE UPDATE] remaining=960.0, resets_in=206.0s
+2025-11-13 23:26:34,119 [INFO] [RATE UPDATE] remaining=865.0, resets_in=206.0s
+2025-11-13 23:26:34,119 [INFO] [RATE UPDATE] remaining=959.0, resets_in=206.0s
+2025-11-13 23:26:34,259 [INFO] [RATE UPDATE] remaining=968.0, resets_in=205.0s
+2025-11-13 23:26:34,259 [INFO] [RATE UPDATE] remaining=974.0, resets_in=205.0s
+2025-11-13 23:26:34,260 [INFO] [r/Polkadot] POST 31: Why most blockchains can't handle AI (and what changes that)... (0 comments)
+2025-11-13 23:26:34,260 [INFO] [r/bittensor_] POST 25: Candel SN31 volume up 278.11% .... (0 comments)
+2025-11-13 23:26:34,442 [INFO] [RATE UPDATE] remaining=958.0, resets_in=205.0s
+2025-11-13 23:26:34,481 [INFO] [RATE UPDATE] remaining=864.0, resets_in=205.0s
+2025-11-13 23:26:34,762 [INFO] [RATE UPDATE] remaining=957.0, resets_in=205.0s
+2025-11-13 23:26:34,842 [INFO] [RATE UPDATE] remaining=863.0, resets_in=205.0s
+2025-11-13 23:26:35,066 [INFO] [RATE UPDATE] remaining=967.0, resets_in=205.0s
+2025-11-13 23:26:35,067 [INFO] [r/Btc] POST 31: Morgan Stanley Warns: Bitcoin Has Entered Its “Fall Season” ... (0 comments)
+2025-11-13 23:26:35,072 [INFO] [RATE UPDATE] remaining=956.0, resets_in=205.0s
+2025-11-13 23:26:35,142 [INFO] [RATE UPDATE] remaining=971.0, resets_in=206.0s
+2025-11-13 23:26:35,203 [INFO] [RATE UPDATE] remaining=862.0, resets_in=205.0s
+2025-11-13 23:26:35,395 [INFO] [RATE UPDATE] remaining=955.0, resets_in=204.0s
+2025-11-13 23:26:35,555 [INFO] [RATE UPDATE] remaining=861.0, resets_in=204.0s
+2025-11-13 23:26:35,709 [INFO] [RATE UPDATE] remaining=954.0, resets_in=204.0s
+2025-11-13 23:26:35,910 [INFO] [RATE UPDATE] remaining=974.0, resets_in=204.0s
+2025-11-13 23:26:35,916 [INFO] [r/Solana] POST 24: US Chartered Bank SoFi Allows Its 12.6 Million Customers To ... (12 comments)
+2025-11-13 23:26:35,926 [INFO] [RATE UPDATE] remaining=860.0, resets_in=204.0s
+2025-11-13 23:26:35,951 [INFO] [RATE UPDATE] remaining=967.0, resets_in=205.0s
+2025-11-13 23:26:35,986 [INFO] [r/bitcoin] POST 31: 401k loan bought my BTC... (210 comments)
+2025-11-13 23:26:35,993 [INFO] [RATE UPDATE] remaining=966.0, resets_in=204.0s
+2025-11-13 23:26:35,994 [INFO] [r/Monero] POST 30: Why Monero - Agorism... (7 comments)
+2025-11-13 23:26:36,002 [INFO] [SAVE] 30 posts → reddit_data_Monero.json
+2025-11-13 23:26:36,021 [INFO] [RATE UPDATE] remaining=953.0, resets_in=204.0s
+2025-11-13 23:26:36,290 [INFO] [RATE UPDATE] remaining=859.0, resets_in=203.0s
+2025-11-13 23:26:36,309 [INFO] [RATE UPDATE] remaining=967.0, resets_in=203.0s
+2025-11-13 23:26:36,310 [INFO] [r/Cryptomarkets] POST 32: Bitcoin to gold... (14 comments)
+2025-11-13 23:26:36,349 [INFO] [RATE UPDATE] remaining=952.0, resets_in=203.0s
+2025-11-13 23:26:36,472 [INFO] [RATE UPDATE] remaining=920.0, resets_in=203.0s
+2025-11-13 23:26:36,472 [INFO] [r/BitcoinCash] POST 32: People continue waking up... (0 comments)
+2025-11-13 23:26:36,658 [INFO] [RATE UPDATE] remaining=858.0, resets_in=203.0s
+2025-11-13 23:26:36,739 [INFO] [RATE UPDATE] remaining=951.0, resets_in=203.0s
+2025-11-13 23:26:36,742 [INFO] [r/Cryptocurrency] POST 29: Daily Crypto Discussion - November 13, 2025 (GMT+0)... (499 comments)
+2025-11-13 23:26:37,017 [INFO] [RATE UPDATE] remaining=857.0, resets_in=203.0s
+2025-11-13 23:26:37,203 [INFO] [RATE UPDATE] remaining=943.0, resets_in=203.0s
+2025-11-13 23:26:37,385 [INFO] [RATE UPDATE] remaining=856.0, resets_in=202.0s
+2025-11-13 23:26:37,557 [INFO] [RATE UPDATE] remaining=942.0, resets_in=202.0s
+2025-11-13 23:26:37,558 [INFO] [r/Ethtrader] POST 30: Italian banks back digital euro but urge ECB to spread out c... (7 comments)
+2025-11-13 23:26:37,571 [INFO] [SAVE] 30 posts → reddit_data_Ethtrader.json
+2025-11-13 23:26:37,754 [INFO] [RATE UPDATE] remaining=855.0, resets_in=202.0s
+2025-11-13 23:26:37,855 [INFO] [RATE UPDATE] remaining=967.0, resets_in=202.0s
+2025-11-13 23:26:37,871 [INFO] [r/Bittensor_] POST 32: Bitten by something... (32 comments)
+2025-11-13 23:26:38,051 [INFO] [RATE UPDATE] remaining=967.0, resets_in=202.0s
+2025-11-13 23:26:38,052 [INFO] [r/Polkadot] POST 32: Polkadot 2.0 Hits Campus! The First Stop of the “Polkadot Ca... (0 comments)
+2025-11-13 23:26:38,114 [INFO] [RATE UPDATE] remaining=854.0, resets_in=202.0s
+2025-11-13 23:26:38,471 [INFO] [RATE UPDATE] remaining=853.0, resets_in=201.0s
+2025-11-13 23:26:38,675 [INFO] [RATE UPDATE] remaining=973.0, resets_in=201.0s
+2025-11-13 23:26:38,676 [INFO] [r/Solana] POST 25: SoFi & Solana made friends🤝🏾... (3 comments)
+2025-11-13 23:26:38,842 [INFO] [RATE UPDATE] remaining=852.0, resets_in=201.0s
+2025-11-13 23:26:39,127 [INFO] [RATE UPDATE] remaining=919.0, resets_in=201.0s
+2025-11-13 23:26:39,128 [INFO] [r/BitcoinCash] POST 33: Fundme.cash (GP Shorts)... (1 comments)
+2025-11-13 23:26:39,202 [INFO] [RATE UPDATE] remaining=851.0, resets_in=201.0s
+2025-11-13 23:26:39,314 [INFO] [RATE UPDATE] remaining=973.0, resets_in=200.0s
+2025-11-13 23:26:39,314 [INFO] [r/bittensor_] POST 26: Ultimate Guide to Bittensor on Talisman... (0 comments)
+2025-11-13 23:26:39,570 [INFO] [RATE UPDATE] remaining=850.0, resets_in=200.0s
+2025-11-13 23:26:39,619 [INFO] [RATE UPDATE] remaining=966.0, resets_in=200.0s
+2025-11-13 23:26:39,621 [INFO] [r/Btc] POST 32: BITCOIN GAINED $40B IN VALUE OVER THE LAST 3 HOURS... (17 comments)
+2025-11-13 23:26:39,941 [INFO] [RATE UPDATE] remaining=849.0, resets_in=200.0s
+2025-11-13 23:26:40,306 [INFO] [RATE UPDATE] remaining=848.0, resets_in=199.0s
+2025-11-13 23:26:40,531 [INFO] [RATE UPDATE] remaining=965.0, resets_in=199.0s
+2025-11-13 23:26:40,532 [INFO] [r/Monero] POST 31: Friday Monero Market Thread - November 07, 2025... (3 comments)
+2025-11-13 23:26:40,672 [INFO] [RATE UPDATE] remaining=847.0, resets_in=199.0s
+2025-11-13 23:26:40,777 [INFO] [RATE UPDATE] remaining=966.0, resets_in=199.0s
+2025-11-13 23:26:40,777 [INFO] [r/bitcoin] POST 32: any advanced users care to share their experience with bitke... (1 comments)
+2025-11-13 23:26:41,038 [INFO] [RATE UPDATE] remaining=846.0, resets_in=199.0s
+2025-11-13 23:26:41,197 [INFO] [RATE UPDATE] remaining=966.0, resets_in=199.0s
+2025-11-13 23:26:41,199 [INFO] [r/Cryptomarkets] POST 33: What’s the real deal with crypto trading bots and their actu... (13 comments)
+2025-11-13 23:26:41,348 [INFO] [RATE UPDATE] remaining=950.0, resets_in=198.0s
+2025-11-13 23:26:41,349 [INFO] [r/Cryptocurrency] POST 30: Bybit finds 16 blockchains with power to freeze user funds... (5 comments)
+2025-11-13 23:26:41,361 [INFO] [SAVE] 30 posts → reddit_data_Cryptocurrency.json
+2025-11-13 23:26:41,401 [INFO] [RATE UPDATE] remaining=845.0, resets_in=198.0s
+2025-11-13 23:26:41,759 [INFO] [RATE UPDATE] remaining=844.0, resets_in=198.0s
+2025-11-13 23:26:41,957 [INFO] [RATE UPDATE] remaining=966.0, resets_in=198.0s
+2025-11-13 23:26:41,959 [INFO] [r/Polkadot] POST 33: I think my staking rewards returned to normal today. Is anyo... (6 comments)
+2025-11-13 23:26:42,111 [INFO] [RATE UPDATE] remaining=843.0, resets_in=198.0s
+2025-11-13 23:26:42,469 [INFO] [RATE UPDATE] remaining=842.0, resets_in=197.0s
+2025-11-13 23:26:42,836 [INFO] [RATE UPDATE] remaining=841.0, resets_in=197.0s
+2025-11-13 23:26:42,933 [INFO] [RATE UPDATE] remaining=941.0, resets_in=197.0s
+2025-11-13 23:26:43,026 [INFO] [RATE UPDATE] remaining=966.0, resets_in=197.0s
+2025-11-13 23:26:43,032 [INFO] [r/Bittensor_] POST 33: Subnets and why... (10 comments)
+2025-11-13 23:26:43,120 [INFO] [RATE UPDATE] remaining=972.0, resets_in=197.0s
+2025-11-13 23:26:43,132 [INFO] [r/Solana] POST 26: SolanaFloor - Solana Seeker Airdrop Guide: How to Maximize Y... (6 comments)
+2025-11-13 23:26:43,260 [INFO] [RATE UPDATE] remaining=840.0, resets_in=197.0s
+2025-11-13 23:26:43,329 [INFO] [RATE UPDATE] remaining=972.0, resets_in=196.0s
+2025-11-13 23:26:43,332 [INFO] [r/bittensor_] POST 27: TAO bittensor... (20 comments)
+2025-11-13 23:26:43,343 [INFO] [RATE UPDATE] remaining=940.0, resets_in=196.0s
+2025-11-13 23:26:43,345 [INFO] [r/Ethtrader] POST 31: Daily General Discussion - November 09, 2025 (UTC+0)... (42 comments)
+2025-11-13 23:26:43,608 [INFO] [RATE UPDATE] remaining=839.0, resets_in=196.0s
+2025-11-13 23:26:43,971 [INFO] [RATE UPDATE] remaining=838.0, resets_in=196.0s
+2025-11-13 23:26:44,005 [INFO] [RATE UPDATE] remaining=949.0, resets_in=196.0s
+2025-11-13 23:26:44,006 [INFO] [r/Cryptocurrency] POST 31: ‘Defi as a form of savings is finally viable’: Vitalik Buter... (3 comments)
+2025-11-13 23:26:44,065 [INFO] [RATE UPDATE] remaining=965.0, resets_in=196.0s
+2025-11-13 23:26:44,065 [INFO] [r/Btc] POST 33: Trump Media reels from crypto collapse — $54.8M loss turns T... (0 comments)
+2025-11-13 23:26:44,210 [INFO] [RATE UPDATE] remaining=970.0, resets_in=196.0s
+2025-11-13 23:26:44,275 [INFO] [RATE UPDATE] remaining=918.0, resets_in=195.0s
+2025-11-13 23:26:44,276 [INFO] [r/BitcoinCash] POST 34: Bitcoin Cash May 2026 Upgrade - What to Expect | BHS... (0 comments)
+2025-11-13 23:26:44,331 [INFO] [RATE UPDATE] remaining=837.0, resets_in=195.0s
+2025-11-13 23:26:44,684 [INFO] [RATE UPDATE] remaining=836.0, resets_in=195.0s
+2025-11-13 23:26:44,830 [INFO] [RATE UPDATE] remaining=965.0, resets_in=195.0s
+2025-11-13 23:26:44,838 [INFO] [r/bitcoin] POST 33: Shutdown is over... (42 comments)
+2025-11-13 23:26:45,034 [INFO] [RATE UPDATE] remaining=835.0, resets_in=195.0s
+2025-11-13 23:26:45,323 [INFO] [RATE UPDATE] remaining=964.0, resets_in=194.0s
+2025-11-13 23:26:45,327 [INFO] [r/Monero] POST 32: New piece paid with XMR 🤣... (27 comments)
+2025-11-13 23:26:45,417 [INFO] [RATE UPDATE] remaining=834.0, resets_in=194.0s
+2025-11-13 23:26:45,702 [INFO] [RATE UPDATE] remaining=965.0, resets_in=194.0s
+2025-11-13 23:26:45,703 [INFO] [r/Polkadot] POST 34: Discover the new PBA-X website! 🎓✨... (0 comments)
+2025-11-13 23:26:45,778 [INFO] [RATE UPDATE] remaining=833.0, resets_in=194.0s
+2025-11-13 23:26:45,888 [INFO] [RATE UPDATE] remaining=965.0, resets_in=194.0s
+2025-11-13 23:26:45,889 [INFO] [r/Cryptomarkets] POST 34: Who Will Pay for Bitcoin Security After 2140? A 3-Minute Gui... (0 comments)
+2025-11-13 23:26:46,127 [INFO] [RATE UPDATE] remaining=832.0, resets_in=194.0s
+2025-11-13 23:26:46,367 [INFO] [RATE UPDATE] remaining=979.0, resets_in=194.0s
+2025-11-13 23:26:46,500 [INFO] [RATE UPDATE] remaining=831.0, resets_in=193.0s
+2025-11-13 23:26:46,854 [INFO] [RATE UPDATE] remaining=830.0, resets_in=193.0s
+2025-11-13 23:26:46,909 [INFO] [RATE UPDATE] remaining=948.0, resets_in=193.0s
+2025-11-13 23:26:46,918 [INFO] [r/Cryptocurrency] POST 32: U.S. Launches New Strike Force to Combat $10 Billion Scam In... (30 comments)
+2025-11-13 23:26:47,211 [INFO] [RATE UPDATE] remaining=964.0, resets_in=193.0s
+2025-11-13 23:26:47,211 [INFO] [r/Btc] POST 34: Silent RPA: Unifying Privacy on Bitcoin Cash... (0 comments)
+2025-11-13 23:26:47,217 [INFO] [RATE UPDATE] remaining=829.0, resets_in=193.0s
+2025-11-13 23:26:47,578 [INFO] [RATE UPDATE] remaining=828.0, resets_in=192.0s
+2025-11-13 23:26:47,668 [INFO] [RATE UPDATE] remaining=939.0, resets_in=192.0s
+2025-11-13 23:26:47,936 [INFO] [RATE UPDATE] remaining=827.0, resets_in=192.0s
+2025-11-13 23:26:48,008 [INFO] [RATE UPDATE] remaining=938.0, resets_in=192.0s
+2025-11-13 23:26:48,009 [INFO] [r/Ethtrader] POST 32: Ethereum’s Fragmented L2s Show First Signs of Acting Like On... (11 comments)
+2025-11-13 23:26:48,069 [INFO] [RATE UPDATE] remaining=971.0, resets_in=192.0s
+2025-11-13 23:26:48,071 [INFO] [r/Solana] POST 27: Which exchange is good in India?... (14 comments)
+2025-11-13 23:26:48,090 [INFO] [RATE UPDATE] remaining=964.0, resets_in=192.0s
+2025-11-13 23:26:48,090 [INFO] [r/bitcoin] POST 34: Question on the next stage of adoption.... (0 comments)
+2025-11-13 23:26:48,122 [INFO] [RATE UPDATE] remaining=965.0, resets_in=192.0s
+2025-11-13 23:26:48,123 [INFO] [r/Bittensor_] POST 34: So I finally woke up to a 250% profit on INSP today on uphol... (5 comments)
+2025-11-13 23:26:48,181 [INFO] [RATE UPDATE] remaining=971.0, resets_in=192.0s
+2025-11-13 23:26:48,182 [INFO] [r/bittensor_] POST 28: Staked Bittensor ETP buy the rumour sell the news event inco... (4 comments)
+2025-11-13 23:26:48,284 [INFO] [RATE UPDATE] remaining=826.0, resets_in=191.0s
+2025-11-13 23:26:48,637 [INFO] [RATE UPDATE] remaining=825.0, resets_in=191.0s
+2025-11-13 23:26:48,784 [INFO] [RATE UPDATE] remaining=964.0, resets_in=191.0s
+2025-11-13 23:26:48,786 [INFO] [r/Cryptomarkets] POST 35: And just like that 401jk survives another flash sell... (7 comments)
+2025-11-13 23:26:48,830 [INFO] [RATE UPDATE] remaining=963.0, resets_in=191.0s
+2025-11-13 23:26:48,832 [INFO] [r/Monero] POST 33: Solo mining success with rented hash power - Block #3538156 ... (4 comments)
+2025-11-13 23:26:48,989 [INFO] [RATE UPDATE] remaining=824.0, resets_in=191.0s
+2025-11-13 23:26:49,115 [INFO] [RATE UPDATE] remaining=917.0, resets_in=191.0s
+2025-11-13 23:26:49,116 [INFO] [r/BitcoinCash] POST 35: New XO Blog post: Vision to Reality 2: Managing State and Ow... (2 comments)
+2025-11-13 23:26:49,337 [INFO] [RATE UPDATE] remaining=823.0, resets_in=190.0s
+2025-11-13 23:26:49,696 [INFO] [RATE UPDATE] remaining=822.0, resets_in=190.0s
+2025-11-13 23:26:49,856 [INFO] [RATE UPDATE] remaining=978.0, resets_in=191.0s
+2025-11-13 23:26:50,043 [INFO] [RATE UPDATE] remaining=821.0, resets_in=190.0s
+2025-11-13 23:26:50,417 [INFO] [RATE UPDATE] remaining=820.0, resets_in=189.0s
+2025-11-13 23:26:50,667 [INFO] [RATE UPDATE] remaining=964.0, resets_in=189.0s
+2025-11-13 23:26:50,668 [INFO] [r/Polkadot] POST 35: Funds frozen... (5 comments)
+2025-11-13 23:26:50,804 [INFO] [RATE UPDATE] remaining=819.0, resets_in=189.0s
+2025-11-13 23:26:51,163 [INFO] [RATE UPDATE] remaining=947.0, resets_in=189.0s
+2025-11-13 23:26:51,163 [INFO] [RATE UPDATE] remaining=818.0, resets_in=189.0s
+2025-11-13 23:26:51,181 [INFO] [r/Cryptocurrency] POST 33: MicroStrategy Briefly Worth Less Than Its Bitcoin as Market ... (55 comments)
+2025-11-13 23:26:51,529 [INFO] [RATE UPDATE] remaining=817.0, resets_in=188.0s
+2025-11-13 23:26:51,645 [INFO] [RATE UPDATE] remaining=963.0, resets_in=189.0s
+2025-11-13 23:26:51,883 [INFO] [RATE UPDATE] remaining=816.0, resets_in=188.0s
+2025-11-13 23:26:52,016 [INFO] [RATE UPDATE] remaining=962.0, resets_in=188.0s
+2025-11-13 23:26:52,248 [INFO] [RATE UPDATE] remaining=815.0, resets_in=187.0s
+2025-11-13 23:26:52,305 [INFO] [RATE UPDATE] remaining=962.0, resets_in=187.0s
+2025-11-13 23:26:52,307 [INFO] [r/Monero] POST 34: Trezor Wallet Access Issue on Monero CLI... (7 comments)
+2025-11-13 23:26:52,345 [INFO] [RATE UPDATE] remaining=977.0, resets_in=188.0s
+2025-11-13 23:26:52,379 [INFO] [RATE UPDATE] remaining=961.0, resets_in=187.0s
+2025-11-13 23:26:52,528 [INFO] [RATE UPDATE] remaining=963.0, resets_in=187.0s
+2025-11-13 23:26:52,530 [INFO] [r/bitcoin] POST 35: I stopped preaching about Bitcoin and started listening.... (10 comments)
+2025-11-13 23:26:52,599 [INFO] [RATE UPDATE] remaining=814.0, resets_in=187.0s
+2025-11-13 23:26:52,764 [INFO] [RATE UPDATE] remaining=960.0, resets_in=187.0s
+2025-11-13 23:26:52,766 [INFO] [r/Btc] POST 35: Things Warren Buffett Doesn’t Understand About Bitcoin... (92 comments)
+2025-11-13 23:26:52,858 [INFO] [RATE UPDATE] remaining=963.0, resets_in=187.0s
+2025-11-13 23:26:52,860 [INFO] [r/Cryptomarkets] POST 36: MINERS ARE SELLING LESS. SUPPLY PRESSURE IS EASING. Bitcoin ... (1 comments)
+2025-11-13 23:26:52,903 [INFO] [RATE UPDATE] remaining=916.0, resets_in=187.0s
+2025-11-13 23:26:52,904 [INFO] [r/BitcoinCash] POST 36: Bitcoin Cash block #922751 found with just 1 Ph (Hammer) on ... (1 comments)
+2025-11-13 23:26:52,962 [INFO] [RATE UPDATE] remaining=813.0, resets_in=187.0s
+2025-11-13 23:26:53,011 [INFO] [RATE UPDATE] remaining=964.0, resets_in=187.0s
+2025-11-13 23:26:53,012 [INFO] [r/Bittensor_] POST 35: Beginner Q: I have some reserved tao according to my talisma... (3 comments)
+2025-11-13 23:26:53,060 [INFO] [RATE UPDATE] remaining=970.0, resets_in=187.0s
+2025-11-13 23:26:53,062 [INFO] [r/Solana] POST 28: Colosseum - The Solana Cypherpunk Hackathon Product Director... (1 comments)
+2025-11-13 23:26:53,110 [INFO] [RATE UPDATE] remaining=970.0, resets_in=187.0s
+2025-11-13 23:26:53,112 [INFO] [r/bittensor_] POST 29: Tao dead?... (12 comments)
+2025-11-13 23:26:53,312 [INFO] [RATE UPDATE] remaining=812.0, resets_in=186.0s
+2025-11-13 23:26:53,433 [INFO] [RATE UPDATE] remaining=937.0, resets_in=186.0s
+2025-11-13 23:26:53,672 [INFO] [RATE UPDATE] remaining=811.0, resets_in=186.0s
+2025-11-13 23:26:53,814 [INFO] [RATE UPDATE] remaining=936.0, resets_in=186.0s
+2025-11-13 23:26:53,816 [INFO] [r/Ethtrader] POST 33: Ethereum Daily Gas Usage Hits A New All-Time High In 2025 - ... (37 comments)
+2025-11-13 23:26:54,055 [INFO] [RATE UPDATE] remaining=810.0, resets_in=186.0s
+2025-11-13 23:26:54,409 [INFO] [RATE UPDATE] remaining=809.0, resets_in=185.0s
+2025-11-13 23:26:54,765 [INFO] [RATE UPDATE] remaining=808.0, resets_in=185.0s
+2025-11-13 23:26:55,021 [INFO] [RATE UPDATE] remaining=963.0, resets_in=185.0s
+2025-11-13 23:26:55,022 [INFO] [r/Polkadot] POST 36: Unbonded DOT still showing “1 day left” after 35+ days (Ledg... (4 comments)
+2025-11-13 23:26:55,129 [INFO] [RATE UPDATE] remaining=807.0, resets_in=185.0s
+2025-11-13 23:26:55,497 [INFO] [RATE UPDATE] remaining=806.0, resets_in=184.0s
+2025-11-13 23:26:55,634 [INFO] [RATE UPDATE] remaining=946.0, resets_in=184.0s
+2025-11-13 23:26:55,645 [INFO] [r/Cryptocurrency] POST 34: Tax Loss Harvesting... (12 comments)
+2025-11-13 23:26:55,815 [INFO] [RATE UPDATE] remaining=976.0, resets_in=185.0s
+2025-11-13 23:26:55,857 [INFO] [RATE UPDATE] remaining=805.0, resets_in=184.0s
+2025-11-13 23:26:56,035 [INFO] [RATE UPDATE] remaining=969.0, resets_in=184.0s
+2025-11-13 23:26:56,037 [INFO] [r/bittensor_] POST 30: if data is the new oil is data universe the new oil well?... (5 comments)
+2025-11-13 23:26:56,040 [INFO] [SAVE] 30 posts → reddit_data_bittensor_.json
+2025-11-13 23:26:56,193 [INFO] [RATE UPDATE] remaining=963.0, resets_in=184.0s
+2025-11-13 23:26:56,194 [INFO] [r/Bittensor_] POST 36: Talisman Wallet leveled up the Bittensor dTAO experience. He... (7 comments)
+2025-11-13 23:26:56,214 [INFO] [RATE UPDATE] remaining=804.0, resets_in=184.0s
+2025-11-13 23:26:56,495 [INFO] [RATE UPDATE] remaining=915.0, resets_in=183.0s
+2025-11-13 23:26:56,498 [INFO] [r/BitcoinCash] POST 37: offline Bitcoin Cash wallets... (19 comments)
+2025-11-13 23:26:56,579 [INFO] [RATE UPDATE] remaining=803.0, resets_in=183.0s
+2025-11-13 23:26:56,788 [INFO] [RATE UPDATE] remaining=961.0, resets_in=183.0s
+2025-11-13 23:26:56,822 [INFO] [r/Monero] POST 35: Million Downloads of Cake Wallet - a personal message... (69 comments)
+2025-11-13 23:26:56,832 [INFO] [RATE UPDATE] remaining=962.0, resets_in=183.0s
+2025-11-13 23:26:56,834 [INFO] [r/Cryptomarkets] POST 37: mexc... (0 comments)
+2025-11-13 23:26:56,926 [INFO] [RATE UPDATE] remaining=802.0, resets_in=183.0s
+2025-11-13 23:26:56,934 [INFO] [RATE UPDATE] remaining=969.0, resets_in=183.0s
+2025-11-13 23:26:56,949 [INFO] [r/Solana] POST 29: What do people put percent chance Solana gets used to tokeni... (39 comments)
+2025-11-13 23:26:57,278 [INFO] [RATE UPDATE] remaining=801.0, resets_in=182.0s
+2025-11-13 23:26:57,309 [INFO] [RATE UPDATE] remaining=962.0, resets_in=182.0s
+2025-11-13 23:26:57,310 [INFO] [r/bitcoin] POST 36: Bitcoin Only!... (3 comments)
+2025-11-13 23:26:57,623 [INFO] [RATE UPDATE] remaining=962.0, resets_in=182.0s
+2025-11-13 23:26:57,623 [INFO] [r/Polkadot] POST 37: Polkadot Builder Party Talk: Web3 Cloud Scalability | Today ... (0 comments)
+2025-11-13 23:26:57,628 [INFO] [RATE UPDATE] remaining=800.0, resets_in=182.0s
+2025-11-13 23:26:57,877 [INFO] [RATE UPDATE] remaining=935.0, resets_in=182.0s
+2025-11-13 23:26:57,975 [INFO] [RATE UPDATE] remaining=799.0, resets_in=182.0s
+2025-11-13 23:26:58,010 [INFO] [RATE UPDATE] remaining=959.0, resets_in=182.0s
+2025-11-13 23:26:58,012 [INFO] [r/Btc] POST 36: ‏What is the best way to buy Bitcoin via P2P?... (11 comments)
+2025-11-13 23:26:58,211 [INFO] [RATE UPDATE] remaining=934.0, resets_in=181.0s
+2025-11-13 23:26:58,212 [INFO] [r/Ethtrader] POST 34: Expert: NYSE-Like Oversight Could Prevent Crypto Crashes... (17 comments)
+2025-11-13 23:26:58,335 [INFO] [RATE UPDATE] remaining=798.0, resets_in=181.0s
+2025-11-13 23:26:58,433 [INFO] [RATE UPDATE] remaining=945.0, resets_in=181.0s
+2025-11-13 23:26:58,434 [INFO] [r/Cryptocurrency] POST 35: Brazil's Central Bank Classifies Stablecoins as Foreign Exch... (1 comments)
+2025-11-13 23:26:58,694 [INFO] [RATE UPDATE] remaining=797.0, resets_in=181.0s
+2025-11-13 23:26:58,761 [INFO] [RATE UPDATE] remaining=962.0, resets_in=181.0s
+2025-11-13 23:26:58,762 [INFO] [r/Bittensor_] POST 37: You have not received your Bittensor Root Staking rewards ? ... (0 comments)
+2025-11-13 23:26:59,064 [INFO] [RATE UPDATE] remaining=796.0, resets_in=181.0s
+2025-11-13 23:26:59,425 [INFO] [RATE UPDATE] remaining=795.0, resets_in=180.0s
+2025-11-13 23:26:59,696 [INFO] [RATE UPDATE] remaining=961.0, resets_in=180.0s
+2025-11-13 23:26:59,704 [INFO] [r/Cryptomarkets] POST 38: Are you bullish or bearish?... (42 comments)
+2025-11-13 23:26:59,809 [INFO] [RATE UPDATE] remaining=794.0, resets_in=180.0s
+2025-11-13 23:27:00,183 [INFO] [RATE UPDATE] remaining=793.0, resets_in=180.0s
+2025-11-13 23:27:00,314 [INFO] [RATE UPDATE] remaining=968.0, resets_in=179.0s
+2025-11-13 23:27:00,315 [INFO] [r/Solana] POST 30: 📰 Jupiter Lend Processes $1.2B in Flash Loans With Zero-Fee ... (1 comments)
+2025-11-13 23:27:00,319 [INFO] [SAVE] 30 posts → reddit_data_Solana.json
+2025-11-13 23:27:00,592 [INFO] [RATE UPDATE] remaining=792.0, resets_in=179.0s
+2025-11-13 23:27:00,706 [INFO] [RATE UPDATE] remaining=961.0, resets_in=179.0s
+2025-11-13 23:27:00,773 [INFO] [RATE UPDATE] remaining=961.0, resets_in=179.0s
+2025-11-13 23:27:00,775 [INFO] [r/bitcoin] POST 37: 12 vs. 24 vs. 20 words | Seed-Phrase-Backup... (15 comments)
+2025-11-13 23:27:00,940 [INFO] [RATE UPDATE] remaining=958.0, resets_in=179.0s
+2025-11-13 23:27:00,941 [INFO] [r/Btc] POST 37: Join uppp... (0 comments)
+2025-11-13 23:27:00,962 [INFO] [RATE UPDATE] remaining=791.0, resets_in=179.0s
+2025-11-13 23:27:01,035 [INFO] [RATE UPDATE] remaining=960.0, resets_in=179.0s
+2025-11-13 23:27:01,035 [INFO] [r/Polkadot] POST 38: I know most of you have already seen the news, but I still w... (10 comments)
+2025-11-13 23:27:01,108 [INFO] [RATE UPDATE] remaining=975.0, resets_in=179.0s
+2025-11-13 23:27:01,159 [INFO] [RATE UPDATE] remaining=968.0, resets_in=179.0s
+2025-11-13 23:27:01,167 [INFO] [r/bittensor_] POST 31: TAO and alpha tokens real world utility... (12 comments)
+2025-11-13 23:27:01,235 [INFO] [RATE UPDATE] remaining=933.0, resets_in=179.0s
+2025-11-13 23:27:01,317 [INFO] [RATE UPDATE] remaining=790.0, resets_in=178.0s
+2025-11-13 23:27:01,546 [INFO] [RATE UPDATE] remaining=932.0, resets_in=178.0s
+2025-11-13 23:27:01,548 [INFO] [r/Ethtrader] POST 35: Daily General Discussion - November 08, 2025 (UTC+0)... (22 comments)
+2025-11-13 23:27:01,668 [INFO] [RATE UPDATE] remaining=789.0, resets_in=178.0s
+2025-11-13 23:27:01,798 [INFO] [RATE UPDATE] remaining=914.0, resets_in=178.0s
+2025-11-13 23:27:01,799 [INFO] [r/BitcoinCash] POST 38: Bitcart adds CashTokens support through Electron Cash 🚀... (0 comments)
+2025-11-13 23:27:02,032 [INFO] [RATE UPDATE] remaining=788.0, resets_in=178.0s
+2025-11-13 23:27:02,103 [INFO] [RATE UPDATE] remaining=969.0, resets_in=179.0s
+2025-11-13 23:27:02,207 [INFO] [RATE UPDATE] remaining=944.0, resets_in=178.0s
+2025-11-13 23:27:02,218 [INFO] [r/Cryptocurrency] POST 36: Will the Crypto Market Recover its Lost $408 Billion?... (30 comments)
+2025-11-13 23:27:02,269 [INFO] [RATE UPDATE] remaining=960.0, resets_in=178.0s
+2025-11-13 23:27:02,275 [INFO] [r/Monero] POST 36: How can my business receive a payment in Monero?... (38 comments)
+2025-11-13 23:27:02,394 [INFO] [RATE UPDATE] remaining=787.0, resets_in=177.0s
+2025-11-13 23:27:02,753 [INFO] [RATE UPDATE] remaining=786.0, resets_in=177.0s
+2025-11-13 23:27:03,096 [INFO] [RATE UPDATE] remaining=785.0, resets_in=177.0s
+2025-11-13 23:27:03,121 [INFO] [RATE UPDATE] remaining=960.0, resets_in=177.0s
+2025-11-13 23:27:03,123 [INFO] [r/Cryptomarkets] POST 39: The “Blockchain Trilemma” Explained — Why It’s So Hard to Ha... (6 comments)
+2025-11-13 23:27:03,456 [INFO] [RATE UPDATE] remaining=784.0, resets_in=176.0s
+2025-11-13 23:27:03,561 [INFO] [RATE UPDATE] remaining=961.0, resets_in=176.0s
+2025-11-13 23:27:03,561 [INFO] [r/Bittensor_] POST 38: xTAO Announces US$7.3M Investment by Off the Chain Capital... (0 comments)
+2025-11-13 23:27:03,811 [INFO] [RATE UPDATE] remaining=783.0, resets_in=176.0s
+2025-11-13 23:27:04,186 [INFO] [RATE UPDATE] remaining=782.0, resets_in=176.0s
+2025-11-13 23:27:04,476 [INFO] [RATE UPDATE] remaining=967.0, resets_in=175.0s
+2025-11-13 23:27:04,480 [INFO] [r/bittensor_] POST 32: Bitten by something... (32 comments)
+2025-11-13 23:27:04,542 [INFO] [RATE UPDATE] remaining=781.0, resets_in=175.0s
+2025-11-13 23:27:04,621 [INFO] [RATE UPDATE] remaining=957.0, resets_in=175.0s
+2025-11-13 23:27:04,622 [INFO] [r/Btc] POST 38: Bitcoin's Genesis Block (Block 0) That's beautiful... (0 comments)
+2025-11-13 23:27:04,887 [INFO] [RATE UPDATE] remaining=780.0, resets_in=175.0s
+2025-11-13 23:27:04,941 [INFO] [RATE UPDATE] remaining=967.0, resets_in=175.0s
+2025-11-13 23:27:04,942 [INFO] [RATE UPDATE] remaining=959.0, resets_in=175.0s
+2025-11-13 23:27:04,944 [INFO] [r/Polkadot] POST 39: I no longer get DOT rewards for my staked DOT on ledger sinc... (1 comments)
+2025-11-13 23:27:04,945 [INFO] [r/Solana] POST 31: IRS Greenlights Staking for ETH & SOL ETFs – Retail Investor... (12 comments)
+2025-11-13 23:27:04,955 [INFO] [RATE UPDATE] remaining=960.0, resets_in=175.0s
+2025-11-13 23:27:04,956 [INFO] [r/bitcoin] POST 38: Grandma spitting facts 🔥... (0 comments)
+2025-11-13 23:27:05,252 [INFO] [RATE UPDATE] remaining=779.0, resets_in=174.0s
+2025-11-13 23:27:05,317 [INFO] [RATE UPDATE] remaining=913.0, resets_in=174.0s
+2025-11-13 23:27:05,319 [INFO] [r/BitcoinCash] POST 39: Bitcoin Cash... (8 comments)
+2025-11-13 23:27:05,609 [INFO] [RATE UPDATE] remaining=778.0, resets_in=174.0s
+2025-11-13 23:27:05,620 [INFO] [RATE UPDATE] remaining=931.0, resets_in=174.0s
+2025-11-13 23:27:05,654 [INFO] [RATE UPDATE] remaining=943.0, resets_in=174.0s
+2025-11-13 23:27:05,655 [INFO] [r/Cryptocurrency] POST 37: Solana active addresses fall to 12-month low as memecoin fre... (4 comments)
+2025-11-13 23:27:05,941 [INFO] [RATE UPDATE] remaining=968.0, resets_in=175.0s
+2025-11-13 23:27:05,947 [INFO] [RATE UPDATE] remaining=930.0, resets_in=174.0s
+2025-11-13 23:27:05,947 [INFO] [r/Ethtrader] POST 36: The Next PayPal? How AI And Blockchain Are Rewriting Digital... (7 comments)
+2025-11-13 23:27:05,963 [INFO] [RATE UPDATE] remaining=777.0, resets_in=174.0s
+2025-11-13 23:27:06,307 [INFO] [RATE UPDATE] remaining=776.0, resets_in=173.0s
+2025-11-13 23:27:06,570 [INFO] [SAVE] 1 posts → reddit_data_EthereumClassic.json
+2025-11-13 23:27:06,570 [INFO] [STREAM END] r/EthereumClassic
+2025-11-13 23:27:06,570 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,572 [INFO] [SAVE] 39 posts → reddit_data_Polkadot.json
+2025-11-13 23:27:06,573 [INFO] [SCRAPE COMPLETE] r/Polkadot - Collected 39 posts
+2025-11-13 23:27:06,572 [INFO] [SAVE] 17 posts → reddit_data_Filecoin.json
+2025-11-13 23:27:06,573 [INFO] [STREAM END] r/Filecoin
+2025-11-13 23:27:06,573 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,573 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,574 [INFO] [SAVE] 32 posts → reddit_data_bittensor_.json
+2025-11-13 23:27:06,574 [INFO] [SCRAPE COMPLETE] r/bittensor_ - Collected 32 posts
+2025-11-13 23:27:06,574 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,574 [INFO] [SAVE] 38 posts → reddit_data_Bittensor_.json
+2025-11-13 23:27:06,575 [INFO] [SCRAPE COMPLETE] r/Bittensor_ - Collected 38 posts
+2025-11-13 23:27:06,575 [INFO] [SAVE] 6 posts → reddit_data_WallstreetBets.json
+2025-11-13 23:27:06,575 [INFO] [SCRAPE COMPLETE] r/WallstreetBets - Collected 6 posts
+2025-11-13 23:27:06,575 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,575 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,575 [INFO] [SAVE] 31 posts → reddit_data_Solana.json
+2025-11-13 23:27:06,575 [INFO] [SCRAPE COMPLETE] r/Solana - Collected 31 posts
+2025-11-13 23:27:06,575 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,580 [INFO] [SAVE] 39 posts → reddit_data_Cryptomarkets.json
+2025-11-13 23:27:06,580 [INFO] [SAVE] 38 posts → reddit_data_Btc.json
+2025-11-13 23:27:06,580 [INFO] [SCRAPE COMPLETE] r/Cryptomarkets - Collected 39 posts
+2025-11-13 23:27:06,580 [INFO] [SCRAPE COMPLETE] r/Btc - Collected 38 posts
+2025-11-13 23:27:06,580 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,581 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,583 [INFO] [SAVE] 38 posts → reddit_data_bitcoin.json
+2025-11-13 23:27:06,583 [INFO] [SCRAPE COMPLETE] r/bitcoin - Collected 38 posts
+2025-11-13 23:27:06,584 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,586 [INFO] [SAVE] 36 posts → reddit_data_Monero.json
+2025-11-13 23:27:06,587 [INFO] [SCRAPE COMPLETE] r/Monero - Collected 36 posts
+2025-11-13 23:27:06,588 [INFO] [SAVE] 37 posts → reddit_data_Cryptocurrency.json
+2025-11-13 23:27:06,588 [INFO] [SCRAPE COMPLETE] r/Cryptocurrency - Collected 37 posts
+2025-11-13 23:27:06,588 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,588 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:27:06,591 [INFO] [SAVE] 36 posts → reddit_data_Ethtrader.json
+2025-11-13 23:27:06,591 [INFO] [SCRAPE COMPLETE] r/Ethtrader - Collected 36 posts
+2025-11-13 23:27:06,591 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:45:55,084 [INFO] ================================================================================
+2025-11-13 23:45:55,085 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,085 [INFO] ================================================================================
+2025-11-13 23:45:55,085 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,088 [INFO] [CONFIG] Using subreddits from WORKER: bittensor_
+2025-11-13 23:45:55,088 [INFO] [CONFIG] Worker ID: worker_7
+2025-11-13 23:45:55,088 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,088 [INFO] ================================================================================
+2025-11-13 23:45:55,088 [INFO] [SCRAPE START] r/bittensor_ - Historical scrape (last 30 days)
+2025-11-13 23:45:55,088 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,088 [INFO] ================================================================================
+2025-11-13 23:45:55,088 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,090 [INFO] [CONFIG] Using subreddits from WORKER: Polkadot
+2025-11-13 23:45:55,090 [INFO] [CONFIG] Worker ID: worker_2
+2025-11-13 23:45:55,090 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,090 [INFO] ================================================================================
+2025-11-13 23:45:55,090 [INFO] [SCRAPE START] r/Polkadot - Historical scrape (last 30 days)
+2025-11-13 23:45:55,090 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,090 [INFO] ================================================================================
+2025-11-13 23:45:55,090 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,091 [INFO] [CONFIG] Using subreddits from WORKER: Bittensor_
+2025-11-13 23:45:55,091 [INFO] [CONFIG] Worker ID: worker_4
+2025-11-13 23:45:55,092 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,092 [INFO] ================================================================================
+2025-11-13 23:45:55,092 [INFO] [SCRAPE START] r/Bittensor_ - Historical scrape (last 30 days)
+2025-11-13 23:45:55,092 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,092 [INFO] ================================================================================
+2025-11-13 23:45:55,092 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,094 [INFO] [CONFIG] Using subreddits from WORKER: Solana
+2025-11-13 23:45:55,094 [INFO] [CONFIG] Worker ID: worker_9
+2025-11-13 23:45:55,095 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,095 [INFO] [SCRAPE START] r/Solana - Historical scrape (last 30 days)
+2025-11-13 23:45:55,099 [INFO] ================================================================================
+2025-11-13 23:45:55,100 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,100 [INFO] ================================================================================
+2025-11-13 23:45:55,100 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,100 [INFO] ================================================================================
+2025-11-13 23:45:55,101 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,101 [INFO] ================================================================================
+2025-11-13 23:45:55,101 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,102 [INFO] [CONFIG] Using subreddits from WORKER: bitcoin
+2025-11-13 23:45:55,102 [INFO] [CONFIG] Worker ID: worker_13
+2025-11-13 23:45:55,102 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,102 [INFO] [SCRAPE START] r/bitcoin - Historical scrape (last 30 days)
+2025-11-13 23:45:55,102 [INFO] [CONFIG] Using subreddits from WORKER: Ethtrader
+2025-11-13 23:45:55,102 [INFO] [CONFIG] Worker ID: worker_5
+2025-11-13 23:45:55,102 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,102 [INFO] [SCRAPE START] r/Ethtrader - Historical scrape (last 30 days)
+2025-11-13 23:45:55,104 [INFO] ================================================================================
+2025-11-13 23:45:55,104 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,104 [INFO] ================================================================================
+2025-11-13 23:45:55,104 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,105 [INFO] ================================================================================
+2025-11-13 23:45:55,105 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,105 [INFO] ================================================================================
+2025-11-13 23:45:55,106 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,106 [INFO] [CONFIG] Using subreddits from WORKER: Btc
+2025-11-13 23:45:55,106 [INFO] [CONFIG] Worker ID: worker_12
+2025-11-13 23:45:55,106 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,106 [INFO] [SCRAPE START] r/Btc - Historical scrape (last 30 days)
+2025-11-13 23:45:55,107 [INFO] [CONFIG] Using subreddits from WORKER: Cryptomarkets
+2025-11-13 23:45:55,107 [INFO] [CONFIG] Worker ID: worker_1
+2025-11-13 23:45:55,107 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,107 [INFO] [SCRAPE START] r/Cryptomarkets - Historical scrape (last 30 days)
+2025-11-13 23:45:55,109 [INFO] ================================================================================
+2025-11-13 23:45:55,109 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,109 [INFO] ================================================================================
+2025-11-13 23:45:55,109 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,110 [INFO] [CONFIG] Using subreddits from WORKER: BitcoinCash
+2025-11-13 23:45:55,110 [INFO] [CONFIG] Worker ID: worker_11
+2025-11-13 23:45:55,111 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,111 [INFO] [SCRAPE START] r/BitcoinCash - Historical scrape (last 30 days)
+2025-11-13 23:45:55,125 [INFO] ================================================================================
+2025-11-13 23:45:55,126 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,126 [INFO] ================================================================================
+2025-11-13 23:45:55,126 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,126 [INFO] ================================================================================
+2025-11-13 23:45:55,126 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,126 [INFO] ================================================================================
+2025-11-13 23:45:55,126 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,127 [INFO] [CONFIG] Using subreddits from WORKER: Cryptocurrency
+2025-11-13 23:45:55,127 [INFO] [CONFIG] Worker ID: worker_10
+2025-11-13 23:45:55,127 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,127 [INFO] [SCRAPE START] r/Cryptocurrency - Historical scrape (last 30 days)
+2025-11-13 23:45:55,127 [INFO] [CONFIG] Using subreddits from WORKER: Monero
+2025-11-13 23:45:55,127 [INFO] [CONFIG] Worker ID: worker_6
+2025-11-13 23:45:55,128 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,128 [INFO] [SCRAPE START] r/Monero - Historical scrape (last 30 days)
+2025-11-13 23:45:55,132 [INFO] ================================================================================
+2025-11-13 23:45:55,133 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,133 [INFO] ================================================================================
+2025-11-13 23:45:55,133 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,134 [INFO] [CONFIG] Using subreddits from WORKER: WallstreetBets
+2025-11-13 23:45:55,134 [INFO] [CONFIG] Worker ID: worker_8
+2025-11-13 23:45:55,134 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,134 [INFO] [SCRAPE START] r/WallstreetBets - Historical scrape (last 30 days)
+2025-11-13 23:45:55,135 [INFO] ================================================================================
+2025-11-13 23:45:55,135 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,135 [INFO] ================================================================================
+2025-11-13 23:45:55,135 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,136 [INFO] [CONFIG] Using subreddits from WORKER: Filecoin
+2025-11-13 23:45:55,136 [INFO] [CONFIG] Worker ID: worker_14
+2025-11-13 23:45:55,136 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,136 [INFO] [SCRAPE START] r/Filecoin - Historical scrape (last 30 days)
+2025-11-13 23:45:55,150 [INFO] ================================================================================
+2025-11-13 23:45:55,150 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:45:55,150 [INFO] ================================================================================
+2025-11-13 23:45:55,150 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:45:55,151 [INFO] [CONFIG] Using subreddits from WORKER: EthereumClassic
+2025-11-13 23:45:55,151 [INFO] [CONFIG] Worker ID: worker_3
+2025-11-13 23:45:55,151 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:45:55,151 [INFO] [SCRAPE START] r/EthereumClassic - Historical scrape (last 30 days)
+2025-11-13 23:45:55,433 [ERROR] [SCRAPE ERROR] r/Filecoin loop failed: OAuthException: invalid_grant error processing request
+2025-11-13 23:45:55,433 [INFO] [SAVE] 0 posts → reddit_data_Filecoin.json
+2025-11-13 23:45:55,433 [INFO] [SCRAPE COMPLETE] r/Filecoin - Collected 0 posts
+2025-11-13 23:45:55,434 [INFO] [PHASE 1] Historical scrape complete
+2025-11-13 23:45:55,434 [INFO] [PHASE 2] Starting live streaming mode
+2025-11-13 23:45:55,434 [INFO] [STREAM START] r/Filecoin - Live streaming mode
+2025-11-13 23:45:55,434 [INFO] [STREAM] Loaded existing data from reddit_data_Filecoin.json
+2025-11-13 23:45:55,744 [ERROR] [STREAM FATAL] r/Filecoin: OAuthException: invalid_grant error processing request
+2025-11-13 23:45:55,744 [INFO] [SAVE] 0 posts → reddit_data_Filecoin.json
+2025-11-13 23:45:55,744 [INFO] [STREAM END] r/Filecoin
+2025-11-13 23:45:55,745 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:45:55,785 [ERROR] [SCRAPE ERROR] r/bitcoin loop failed: OAuthException: invalid_grant error processing request
+2025-11-13 23:45:55,786 [INFO] [SAVE] 0 posts → reddit_data_bitcoin.json
+2025-11-13 23:45:55,786 [INFO] [SCRAPE COMPLETE] r/bitcoin - Collected 0 posts
+2025-11-13 23:45:55,786 [INFO] [PHASE 1] Historical scrape complete
+2025-11-13 23:45:55,786 [INFO] [PHASE 2] Starting live streaming mode
+2025-11-13 23:45:55,786 [INFO] [STREAM START] r/bitcoin - Live streaming mode
+2025-11-13 23:45:55,787 [INFO] [STREAM] Loaded existing data from reddit_data_bitcoin.json
+2025-11-13 23:45:56,085 [ERROR] [STREAM FATAL] r/bitcoin: OAuthException: invalid_grant error processing request
+2025-11-13 23:45:56,085 [INFO] [SAVE] 0 posts → reddit_data_bitcoin.json
+2025-11-13 23:45:56,086 [INFO] [STREAM END] r/bitcoin
+2025-11-13 23:45:56,086 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:45:57,331 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,334 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,416 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,504 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,542 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,589 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,621 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,871 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,958 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:57,964 [INFO] [RATE UPDATE] remaining=998.0, resets_in=242.0s
+2025-11-13 23:45:57,967 [INFO] [r/bittensor_] POST 1: James Altucher & JJ: Bittensor, the Open Source 2.0 That’s R... (0 comments)
+2025-11-13 23:45:58,085 [INFO] [RATE UPDATE] remaining=998.0, resets_in=242.0s
+2025-11-13 23:45:58,086 [INFO] [r/Polkadot] POST 1: Breakthrough SNARK Research From Web3 Foundation 🧵... (1 comments)
+2025-11-13 23:45:58,086 [INFO] [RATE UPDATE] remaining=998.0, resets_in=242.0s
+2025-11-13 23:45:58,086 [INFO] [RATE UPDATE] remaining=998.0, resets_in=242.0s
+2025-11-13 23:45:58,087 [INFO] [r/Cryptocurrency] POST 1: Bitcoin faces sell-side pressure as long-term holders sell 8... (3 comments)
+2025-11-13 23:45:58,087 [INFO] [r/EthereumClassic] POST 1: Ethereum Classic Vision — Why Sovereignty Matters Now More T... (3 comments)
+2025-11-13 23:45:58,199 [INFO] [RATE UPDATE] remaining=998.0, resets_in=242.0s
+2025-11-13 23:45:58,201 [INFO] [r/WallstreetBets] POST 1: PUTS 55K  11/14... (8 comments)
+2025-11-13 23:45:58,233 [INFO] [RATE UPDATE] remaining=998.0, resets_in=242.0s
+2025-11-13 23:45:58,234 [INFO] [r/Bittensor_] POST 1: James Altucher & JJ: Bittensor, the Open Source 2.0 That’s R... (0 comments)
+2025-11-13 23:45:58,239 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:58,359 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:58,611 [INFO] [RATE UPDATE] remaining=998.0, resets_in=241.0s
+2025-11-13 23:45:58,611 [INFO] [RATE UPDATE] remaining=998.0, resets_in=241.0s
+2025-11-13 23:45:58,612 [INFO] [r/Cryptomarkets] POST 1: So who got liquidated in the past 24 hours.... (3 comments)
+2025-11-13 23:45:58,800 [INFO] [RATE UPDATE] remaining=999.0, resets_in=243.0s
+2025-11-13 23:45:58,824 [INFO] [RATE UPDATE] remaining=998.0, resets_in=241.0s
+2025-11-13 23:45:58,825 [INFO] [r/Monero] POST 1: Running My First Local Node! And Other Earnings.... (0 comments)
+2025-11-13 23:45:58,984 [INFO] [RATE UPDATE] remaining=997.0, resets_in=241.0s
+2025-11-13 23:45:58,985 [INFO] [r/Ethtrader] POST 1: SharpLink shows why patience pays (7k+ ETH and counting).... (21 comments)
+2025-11-13 23:45:59,051 [INFO] [RATE UPDATE] remaining=998.0, resets_in=241.0s
+2025-11-13 23:45:59,052 [INFO] [r/Solana] POST 1: A minimal Anchor example that finally “clicks” together PDAs... (1 comments)
+2025-11-13 23:45:59,121 [INFO] [RATE UPDATE] remaining=998.0, resets_in=241.0s
+2025-11-13 23:45:59,122 [INFO] [r/BitcoinCash] POST 1: I’m keeping a bitcoin cash physical bill in my wallet... (1 comments)
+2025-11-13 23:45:59,531 [INFO] [RATE UPDATE] remaining=998.0, resets_in=240.0s
+2025-11-13 23:45:59,532 [INFO] [r/Btc] POST 1: How are my Bitcoin Millionaires doing today?... (0 comments)
+2025-11-13 23:46:01,058 [INFO] [RATE UPDATE] remaining=997.0, resets_in=239.0s
+2025-11-13 23:46:01,058 [INFO] [r/Polkadot] POST 2: Join Global Hackathon & fight deepfakes, fake news & AI misu... (0 comments)
+2025-11-13 23:46:01,553 [INFO] [RATE UPDATE] remaining=997.0, resets_in=238.0s
+2025-11-13 23:46:01,553 [INFO] [RATE UPDATE] remaining=996.0, resets_in=238.0s
+2025-11-13 23:46:01,555 [INFO] [r/BitcoinCash] POST 2: Chaingraph v1.3.4 released, support for Bitcoin Cash's May 2... (0 comments)
+2025-11-13 23:46:01,630 [INFO] [RATE UPDATE] remaining=997.0, resets_in=238.0s
+2025-11-13 23:46:01,631 [INFO] [r/bittensor_] POST 2: Tao is gradually collapsing 🤕... (10 comments)
+2025-11-13 23:46:01,702 [INFO] [SCRAPE DONE] r/EthereumClassic reached 30-day cutoff (2025-10-05)
+2025-11-13 23:46:01,702 [INFO] [SAVE] 1 posts → reddit_data_EthereumClassic.json
+2025-11-13 23:46:01,702 [INFO] [SCRAPE COMPLETE] r/EthereumClassic - Collected 1 posts
+2025-11-13 23:46:01,702 [INFO] [PHASE 1] Historical scrape complete
+2025-11-13 23:46:01,703 [INFO] [PHASE 2] Starting live streaming mode
+2025-11-13 23:46:01,703 [INFO] [STREAM START] r/EthereumClassic - Live streaming mode
+2025-11-13 23:46:01,703 [INFO] [STREAM] Loaded existing data from reddit_data_EthereumClassic.json
+2025-11-13 23:46:01,800 [INFO] [RATE UPDATE] remaining=997.0, resets_in=238.0s
+2025-11-13 23:46:01,801 [INFO] [r/Bittensor_] POST 2: Tao is gradually collapsing 🤕... (10 comments)
+2025-11-13 23:46:01,900 [INFO] [RATE UPDATE] remaining=995.0, resets_in=238.0s
+2025-11-13 23:46:01,901 [INFO] [r/Ethtrader] POST 2: Vitalik Buterin champions decentralization in ‘Trustless Man... (10 comments)
+2025-11-13 23:46:02,039 [INFO] [RATE UPDATE] remaining=997.0, resets_in=238.0s
+2025-11-13 23:46:02,041 [INFO] [r/Cryptocurrency] POST 2: I want bull season again... (15 comments)
+2025-11-13 23:46:02,690 [INFO] [RATE UPDATE] remaining=997.0, resets_in=237.0s
+2025-11-13 23:46:02,691 [INFO] [r/Solana] POST 2: I built and launched a vibe coded game on Pump.fun (6vjQQTFQ... (2 comments)
+2025-11-13 23:46:02,798 [INFO] [RATE UPDATE] remaining=997.0, resets_in=237.0s
+2025-11-13 23:46:02,800 [INFO] [r/Cryptomarkets] POST 2: so i’ve been cleaning up my 2024 trades and tested three too... (1 comments)
+2025-11-13 23:46:03,264 [INFO] [RATE UPDATE] remaining=997.0, resets_in=238.0s
+2025-11-13 23:46:03,304 [INFO] [RATE UPDATE] remaining=997.0, resets_in=237.0s
+2025-11-13 23:46:03,318 [INFO] [RATE UPDATE] remaining=997.0, resets_in=236.0s
+2025-11-13 23:46:03,319 [INFO] [r/Monero] POST 2: Store support XMR... (1 comments)
+2025-11-13 23:46:03,650 [INFO] [RATE UPDATE] remaining=996.0, resets_in=236.0s
+2025-11-13 23:46:03,651 [INFO] [r/WallstreetBets] POST 2: NVDA = QQQ = SPY... (42 comments)
+2025-11-13 23:46:05,208 [INFO] [RATE UPDATE] remaining=994.0, resets_in=235.0s
+2025-11-13 23:46:05,397 [INFO] [RATE UPDATE] remaining=996.0, resets_in=236.0s
+2025-11-13 23:46:05,397 [INFO] [RATE UPDATE] remaining=996.0, resets_in=235.0s
+2025-11-13 23:46:05,398 [INFO] [r/Polkadot] POST 3: 🎁 Ever wanted to gift someone crypto? Now you actually can.... (3 comments)
+2025-11-13 23:46:05,437 [INFO] [RATE UPDATE] remaining=996.0, resets_in=235.0s
+2025-11-13 23:46:05,437 [INFO] [RATE UPDATE] remaining=996.0, resets_in=234.0s
+2025-11-13 23:46:05,438 [INFO] [r/bittensor_] POST 3: Extremely weak price action, but at least it gives us an opp... (0 comments)
+2025-11-13 23:46:05,438 [INFO] [r/Bittensor_] POST 3: Extremely weak price action, but at least it gives us an opp... (0 comments)
+2025-11-13 23:46:05,527 [INFO] [RATE UPDATE] remaining=997.0, resets_in=235.0s
+2025-11-13 23:46:05,530 [INFO] [r/Btc] POST 2: Every cycle has that one guy who says it at 10 different pri... (21 comments)
+2025-11-13 23:46:05,708 [INFO] [RATE UPDATE] remaining=996.0, resets_in=235.0s
+2025-11-13 23:46:05,709 [INFO] [r/Cryptocurrency] POST 3: Visa Pioneers Fiat-Funded Stablecoin Payouts for US Business... (1 comments)
+2025-11-13 23:46:05,832 [INFO] [RATE UPDATE] remaining=993.0, resets_in=234.0s
+2025-11-13 23:46:05,833 [INFO] [r/Ethtrader] POST 3: Bitwise’s exec says 2026 will be crypto’s real bull year, he... (18 comments)
+2025-11-13 23:46:06,218 [INFO] [RATE UPDATE] remaining=996.0, resets_in=234.0s
+2025-11-13 23:46:06,219 [INFO] [r/Monero] POST 3: 2 main reasons why I think Monero’s adoption has been slow: ... (7 comments)
+2025-11-13 23:46:06,352 [INFO] [RATE UPDATE] remaining=996.0, resets_in=234.0s
+2025-11-13 23:46:06,352 [INFO] [RATE UPDATE] remaining=996.0, resets_in=234.0s
+2025-11-13 23:46:06,353 [INFO] [r/Solana] POST 3: Obtained my first SOL 😎 — starting my 2-year experiment... (2 comments)
+2025-11-13 23:46:06,353 [INFO] [r/BitcoinCash] POST 3: BCH mining tips... (2 comments)
+2025-11-13 23:46:07,462 [INFO] [RATE UPDATE] remaining=996.0, resets_in=232.0s
+2025-11-13 23:46:07,464 [INFO] [r/Cryptomarkets] POST 3: THREE WINTERS VS ZERO: Why Crypto’s Scar Tissue Matters More... (0 comments)
+2025-11-13 23:46:08,201 [INFO] [RATE UPDATE] remaining=995.0, resets_in=232.0s
+2025-11-13 23:46:08,212 [INFO] [r/WallstreetBets] POST 3: $BULL yolo... (12 comments)
+2025-11-13 23:46:08,322 [INFO] [RATE UPDATE] remaining=995.0, resets_in=231.0s
+2025-11-13 23:46:08,323 [INFO] [r/Polkadot] POST 4: PBA Bali 2025 Interview Episode #4 | Primavera de Filippi on... (0 comments)
+2025-11-13 23:46:08,672 [INFO] [RATE UPDATE] remaining=992.0, resets_in=231.0s
+2025-11-13 23:46:08,816 [INFO] [RATE UPDATE] remaining=995.0, resets_in=231.0s
+2025-11-13 23:46:08,817 [INFO] [r/Solana] POST 4: CashApp, With 57 Million Monthly Users, To Enable USDC Payme... (1 comments)
+2025-11-13 23:46:08,897 [INFO] [RATE UPDATE] remaining=995.0, resets_in=231.0s
+2025-11-13 23:46:08,899 [INFO] [r/BitcoinCash] POST 4: Why are blocks so irregular?... (7 comments)
+2025-11-13 23:46:09,042 [INFO] [RATE UPDATE] remaining=991.0, resets_in=231.0s
+2025-11-13 23:46:09,044 [INFO] [r/Ethtrader] POST 4: Daily General Discussion - November 13, 2025 (UTC+0)... (35 comments)
+2025-11-13 23:46:09,324 [INFO] [RATE UPDATE] remaining=995.0, resets_in=233.0s
+2025-11-13 23:46:09,502 [INFO] [RATE UPDATE] remaining=995.0, resets_in=230.0s
+2025-11-13 23:46:09,503 [INFO] [r/Bittensor_] POST 4: Subnet "commodity" access... (1 comments)
+2025-11-13 23:46:09,781 [INFO] [RATE UPDATE] remaining=995.0, resets_in=230.0s
+2025-11-13 23:46:09,783 [INFO] [r/Cryptocurrency] POST 4: 🕰️ Proof of Time (PoT) — Newly Launched on Base (Low Market ... (5 comments)
+2025-11-13 23:46:10,019 [INFO] [RATE UPDATE] remaining=995.0, resets_in=230.0s
+2025-11-13 23:46:10,020 [INFO] [r/Cryptomarkets] POST 4: IRS announces 2026 401(k) contribution limits, raises saving... (1 comments)
+2025-11-13 23:46:10,198 [INFO] [RATE UPDATE] remaining=996.0, resets_in=230.0s
+2025-11-13 23:46:10,199 [INFO] [r/Btc] POST 3: When in doubt, zoom out📈🥳... (2 comments)
+2025-11-13 23:46:10,280 [INFO] [RATE UPDATE] remaining=995.0, resets_in=229.0s
+2025-11-13 23:46:10,281 [INFO] [r/bittensor_] POST 4: Subnet "commodity" access... (1 comments)
+2025-11-13 23:46:11,356 [INFO] [RATE UPDATE] remaining=994.0, resets_in=229.0s
+2025-11-13 23:46:11,370 [INFO] [r/WallstreetBets] POST 4: $BULL $15k Yolo..yada..yada... (41 comments)
+2025-11-13 23:46:11,441 [INFO] [RATE UPDATE] remaining=995.0, resets_in=228.0s
+2025-11-13 23:46:11,442 [INFO] [r/Monero] POST 4: Stallion... (2 comments)
+2025-11-13 23:46:11,851 [INFO] [RATE UPDATE] remaining=994.0, resets_in=228.0s
+2025-11-13 23:46:11,851 [INFO] [r/BitcoinCash] POST 5: Silent RPA: Unifying Privacy on Bitcoin Cash... (1 comments)
+2025-11-13 23:46:12,131 [INFO] [RATE UPDATE] remaining=990.0, resets_in=228.0s
+2025-11-13 23:46:12,393 [INFO] [RATE UPDATE] remaining=994.0, resets_in=227.0s
+2025-11-13 23:46:12,394 [INFO] [r/Solana] POST 5: SEC Commissioner Peirce Just Gave Crypto a Massive Win: Most... (1 comments)
+2025-11-13 23:46:12,470 [INFO] [RATE UPDATE] remaining=989.0, resets_in=227.0s
+2025-11-13 23:46:12,471 [INFO] [r/Ethtrader] POST 5: If Hyperliquid really is the top perp DEX, how did it get th... (15 comments)
+2025-11-13 23:46:13,011 [INFO] [RATE UPDATE] remaining=994.0, resets_in=228.0s
+2025-11-13 23:46:13,031 [INFO] [RATE UPDATE] remaining=994.0, resets_in=227.0s
+2025-11-13 23:46:13,031 [INFO] [r/Polkadot] POST 5: The Road to Astar Evolution Phase 2: The Scarcity Era Begins... (0 comments)
+2025-11-13 23:46:13,258 [INFO] [RATE UPDATE] remaining=994.0, resets_in=226.0s
+2025-11-13 23:46:13,259 [INFO] [r/Cryptomarkets] POST 5: How did you end up in the crypto market?... (7 comments)
+2025-11-13 23:46:13,592 [INFO] [RATE UPDATE] remaining=994.0, resets_in=226.0s
+2025-11-13 23:46:13,593 [INFO] [r/Cryptocurrency] POST 5: Stablecoins Near a Breakout in Emerging Markets, Says Exodus... (1 comments)
+2025-11-13 23:46:13,597 [INFO] [RATE UPDATE] remaining=994.0, resets_in=226.0s
+2025-11-13 23:46:13,597 [INFO] [r/Bittensor_] POST 5: new genome and drug discovery subnet: a game changer?... (0 comments)
+2025-11-13 23:46:14,084 [INFO] [RATE UPDATE] remaining=993.0, resets_in=226.0s
+2025-11-13 23:46:14,088 [INFO] [r/WallstreetBets] POST 5: Housing Boom Coming (ITB, QXO, others)... (32 comments)
+2025-11-13 23:46:14,340 [INFO] [RATE UPDATE] remaining=994.0, resets_in=225.0s
+2025-11-13 23:46:14,341 [INFO] [r/bittensor_] POST 5: new genome and drug discovery subnet: a game changer?... (0 comments)
+2025-11-13 23:46:14,740 [INFO] [RATE UPDATE] remaining=995.0, resets_in=225.0s
+2025-11-13 23:46:14,741 [INFO] [r/Btc] POST 4: Clearing Crypto: Risk, Yields & the Future #87... (0 comments)
+2025-11-13 23:46:15,047 [INFO] [RATE UPDATE] remaining=994.0, resets_in=225.0s
+2025-11-13 23:46:15,074 [INFO] [r/Monero] POST 5: Why hold XMR? (discussion)... (56 comments)
+2025-11-13 23:46:15,481 [INFO] [RATE UPDATE] remaining=993.0, resets_in=224.0s
+2025-11-13 23:46:15,482 [INFO] [r/Polkadot] POST 6: Polkadot Ecosystem News... (1 comments)
+2025-11-13 23:46:16,146 [INFO] [RATE UPDATE] remaining=993.0, resets_in=224.0s
+2025-11-13 23:46:16,147 [INFO] [r/BitcoinCash] POST 6: First Team BCH block found using coordinated solo-mining ren... (0 comments)
+2025-11-13 23:46:16,375 [INFO] [RATE UPDATE] remaining=988.0, resets_in=224.0s
+2025-11-13 23:46:16,511 [INFO] [RATE UPDATE] remaining=993.0, resets_in=223.0s
+2025-11-13 23:46:16,514 [INFO] [r/Solana] POST 6: Need help to swap Bitcoin to Solana... (18 comments)
+2025-11-13 23:46:16,526 [INFO] [RATE UPDATE] remaining=993.0, resets_in=223.0s
+2025-11-13 23:46:16,527 [INFO] [r/Bittensor_] POST 6: TaoPod 11: Altucher + JJ  on the latest Bittensor / Tao / Dt... (6 comments)
+2025-11-13 23:46:16,726 [INFO] [RATE UPDATE] remaining=987.0, resets_in=223.0s
+2025-11-13 23:46:16,728 [INFO] [r/Ethtrader] POST 6: I told him to buy eth at $4,600... (40 comments)
+2025-11-13 23:46:17,476 [INFO] [RATE UPDATE] remaining=993.0, resets_in=222.0s
+2025-11-13 23:46:17,481 [INFO] [r/Cryptomarkets] POST 6: What do you actually spend your crypto on? Or do you just ho... (33 comments)
+2025-11-13 23:46:18,231 [INFO] [RATE UPDATE] remaining=993.0, resets_in=222.0s
+2025-11-13 23:46:18,232 [INFO] [r/Cryptocurrency] POST 6: Trump Crypto Corruption: The $2 Billion Pardon Scandal... (0 comments)
+2025-11-13 23:46:18,357 [INFO] [RATE UPDATE] remaining=992.0, resets_in=222.0s
+2025-11-13 23:46:18,651 [INFO] [RATE UPDATE] remaining=993.0, resets_in=222.0s
+2025-11-13 23:46:18,707 [INFO] [RATE UPDATE] remaining=991.0, resets_in=221.0s
+2025-11-13 23:46:18,709 [INFO] [r/WallstreetBets] POST 6: Disney falls 5% pre-market as Q4 revenue misses estimates; s... (122 comments)
+2025-11-13 23:46:19,386 [INFO] [RATE UPDATE] remaining=993.0, resets_in=220.0s
+2025-11-13 23:46:19,388 [INFO] [r/bittensor_] POST 6: TaoPod 11: Altucher + JJ  on the latest Bittensor / Tao / Dt... (6 comments)
+2025-11-13 23:46:19,404 [INFO] [RATE UPDATE] remaining=993.0, resets_in=220.0s
+2025-11-13 23:46:19,405 [INFO] [r/Monero] POST 6: Linux Bazzite x Monero... (1 comments)
+2025-11-13 23:46:19,537 [INFO] [RATE UPDATE] remaining=992.0, resets_in=220.0s
+2025-11-13 23:46:19,539 [INFO] [r/BitcoinCash] POST 7: I'm getting into Bitcoin cash, But...... (7 comments)
+2025-11-13 23:46:19,859 [INFO] [RATE UPDATE] remaining=992.0, resets_in=220.0s
+2025-11-13 23:46:19,860 [INFO] [r/Solana] POST 7: The Solana X402 Hackathon Ended With More Than 402 Submissio... (3 comments)
+2025-11-13 23:46:19,942 [INFO] [RATE UPDATE] remaining=992.0, resets_in=220.0s
+2025-11-13 23:46:19,943 [INFO] [r/Polkadot] POST 7: Polkadot Digest 13 November 2025... (0 comments)
+2025-11-13 23:46:20,001 [INFO] [RATE UPDATE] remaining=994.0, resets_in=220.0s
+2025-11-13 23:46:20,002 [INFO] [r/Btc] POST 5: OneClickMiner... (1 comments)
+2025-11-13 23:46:20,040 [INFO] [RATE UPDATE] remaining=992.0, resets_in=220.0s
+2025-11-13 23:46:20,049 [INFO] [r/Cryptomarkets] POST 7: Anyone still trading?... (31 comments)
+2025-11-13 23:46:20,269 [INFO] [RATE UPDATE] remaining=986.0, resets_in=220.0s
+2025-11-13 23:46:20,642 [INFO] [RATE UPDATE] remaining=992.0, resets_in=219.0s
+2025-11-13 23:46:20,642 [INFO] [RATE UPDATE] remaining=985.0, resets_in=219.0s
+2025-11-13 23:46:20,642 [INFO] [r/Cryptocurrency] POST 7: Czech central bank buys $1 million in crypto assets for test... (0 comments)
+2025-11-13 23:46:20,650 [INFO] [r/Ethtrader] POST 7: Ethereum keeps getting more decentralized while its rivals f... (28 comments)
+2025-11-13 23:46:21,802 [INFO] [RATE UPDATE] remaining=992.0, resets_in=218.0s
+2025-11-13 23:46:21,803 [INFO] [r/Bittensor_] POST 7: Astrid Intelligence develops AI trading platform on bittenso... (1 comments)
+2025-11-13 23:46:21,883 [INFO] [RATE UPDATE] remaining=992.0, resets_in=218.0s
+2025-11-13 23:46:21,884 [INFO] [r/Monero] POST 7: Has anyone got a link to the git tag for the latest FCMP rel... (2 comments)
+2025-11-13 23:46:22,442 [INFO] [RATE UPDATE] remaining=991.0, resets_in=217.0s
+2025-11-13 23:46:22,443 [INFO] [r/BitcoinCash] POST 8: Taproot: quantum vulnerable. P2PKH: maybe recoverable. Quant... (0 comments)
+2025-11-13 23:46:22,468 [INFO] [RATE UPDATE] remaining=991.0, resets_in=217.0s
+2025-11-13 23:46:22,468 [INFO] [r/Solana] POST 8: Accelerate with Mert - Balaji Srinivasan: The Future of Cryp... (1 comments)
+2025-11-13 23:46:23,152 [INFO] [RATE UPDATE] remaining=992.0, resets_in=217.0s
+2025-11-13 23:46:23,153 [INFO] [r/bittensor_] POST 7: Astrid Intelligence develops AI trading platform on bittenso... (1 comments)
+2025-11-13 23:46:24,226 [INFO] [RATE UPDATE] remaining=990.0, resets_in=218.0s
+2025-11-13 23:46:24,429 [INFO] [RATE UPDATE] remaining=991.0, resets_in=215.0s
+2025-11-13 23:46:24,430 [INFO] [r/Cryptomarkets] POST 8: Daily Crypto Discussion - November 13, 2025... (1 comments)
+2025-11-13 23:46:24,660 [INFO] [RATE UPDATE] remaining=993.0, resets_in=215.0s
+2025-11-13 23:46:24,661 [INFO] [r/Btc] POST 6: Bitcoin for me... (1 comments)
+2025-11-13 23:46:24,806 [INFO] [RATE UPDATE] remaining=984.0, resets_in=215.0s
+2025-11-13 23:46:24,807 [INFO] [r/Ethtrader] POST 8: Advertise on r/EthTrader - Reach Thousands of Crypto Enthusi... (0 comments)
+2025-11-13 23:46:24,842 [INFO] [RATE UPDATE] remaining=991.0, resets_in=215.0s
+2025-11-13 23:46:24,843 [INFO] [r/Bittensor_] POST 8: SubnetEdge is proud to be part of the first Bittensor mappin... (0 comments)
+2025-11-13 23:46:24,957 [INFO] ================================================================================
+2025-11-13 23:46:24,957 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:46:24,957 [INFO] ================================================================================
+2025-11-13 23:46:24,957 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:46:24,959 [INFO] [CONFIG] Using subreddits from WORKER: bitcoin
+2025-11-13 23:46:24,959 [INFO] [CONFIG] Worker ID: worker_13
+2025-11-13 23:46:24,959 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:46:24,959 [INFO] [SCRAPE START] r/bitcoin - Historical scrape (last 30 days)
+2025-11-13 23:46:24,960 [INFO] ================================================================================
+2025-11-13 23:46:24,960 [INFO] Reddit Multi-Scraper Starting
+2025-11-13 23:46:24,960 [INFO] ================================================================================
+2025-11-13 23:46:24,960 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-13 23:46:24,962 [INFO] [CONFIG] Using subreddits from WORKER: Filecoin
+2025-11-13 23:46:24,962 [INFO] [CONFIG] Worker ID: worker_14
+2025-11-13 23:46:24,962 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-13 23:46:24,962 [INFO] [SCRAPE START] r/Filecoin - Historical scrape (last 30 days)
+2025-11-13 23:46:25,000 [INFO] [RATE UPDATE] remaining=991.0, resets_in=215.0s
+2025-11-13 23:46:25,001 [INFO] [r/Polkadot] POST 8: A fully on-chain Web3 game, no off-chain logic, no RPC trick... (2 comments)
+2025-11-13 23:46:25,291 [INFO] [RATE UPDATE] remaining=991.0, resets_in=214.0s
+2025-11-13 23:46:25,292 [INFO] [r/Cryptocurrency] POST 8: How real are Crypto Twitter follower counts?... (3 comments)
+2025-11-13 23:46:25,355 [INFO] [RATE UPDATE] remaining=990.0, resets_in=214.0s
+2025-11-13 23:46:25,358 [INFO] [r/BitcoinCash] POST 9: Added "Team Mining" mode for those learning mining without b... (0 comments)
+2025-11-13 23:46:25,725 [INFO] [RATE UPDATE] remaining=991.0, resets_in=214.0s
+2025-11-13 23:46:26,034 [INFO] [RATE UPDATE] remaining=989.0, resets_in=215.0s
+2025-11-13 23:46:26,076 [INFO] [RATE UPDATE] remaining=990.0, resets_in=214.0s
+2025-11-13 23:46:26,077 [INFO] [r/Monero] POST 8: There seems to be some issues with the centralization of com... (6 comments)
+2025-11-13 23:46:26,451 [INFO] [RATE UPDATE] remaining=990.0, resets_in=213.0s
+2025-11-13 23:46:26,452 [INFO] [r/Solana] POST 9: Daily Discussion Thread, Chats & Trading Talks | November 13... (1 comments)
+2025-11-13 23:46:27,059 [INFO] [RATE UPDATE] remaining=990.0, resets_in=213.0s
+2025-11-13 23:46:27,060 [INFO] [r/Cryptomarkets] POST 9: Is KDA the new gamestop?... (4 comments)
+2025-11-13 23:46:27,294 [INFO] [RATE UPDATE] remaining=988.0, resets_in=213.0s
+2025-11-13 23:46:27,312 [INFO] [RATE UPDATE] remaining=999.0, resets_in=213.0s
+2025-11-13 23:46:27,504 [INFO] [RATE UPDATE] remaining=990.0, resets_in=212.0s
+2025-11-13 23:46:27,514 [INFO] [r/Bittensor_] POST 9: The best subnet you don't know about... (0 comments)
+2025-11-13 23:46:27,522 [INFO] [RATE UPDATE] remaining=999.0, resets_in=213.0s
+2025-11-13 23:46:27,676 [INFO] [RATE UPDATE] remaining=990.0, resets_in=212.0s
+2025-11-13 23:46:27,684 [INFO] [r/Polkadot] POST 9: Free event at UTN next Monday: Gavin Wood explains JAM and t... (1 comments)
+2025-11-13 23:46:27,823 [INFO] [RATE UPDATE] remaining=991.0, resets_in=212.0s
+2025-11-13 23:46:27,824 [INFO] [r/bittensor_] POST 8: SubnetEdge is proud to be part of the first Bittensor mappin... (0 comments)
+2025-11-13 23:46:27,882 [INFO] [RATE UPDATE] remaining=998.0, resets_in=212.0s
+2025-11-13 23:46:27,883 [INFO] [r/Filecoin] POST 1: Back to being a shitcoin... (0 comments)
+2025-11-13 23:46:28,077 [INFO] [RATE UPDATE] remaining=998.0, resets_in=212.0s
+2025-11-13 23:46:28,078 [INFO] [r/bitcoin] POST 1: Fear mongering... (0 comments)
+2025-11-13 23:46:28,102 [INFO] [RATE UPDATE] remaining=992.0, resets_in=213.0s
+2025-11-13 23:46:28,571 [INFO] [RATE UPDATE] remaining=987.0, resets_in=212.0s
+2025-11-13 23:46:28,705 [INFO] [RATE UPDATE] remaining=990.0, resets_in=211.0s
+2025-11-13 23:46:28,711 [INFO] [r/Cryptocurrency] POST 9: JPMorgan sees bitcoin support at $94,000, keeps $170,000 ups... (1 comments)
+2025-11-13 23:46:29,240 [INFO] [RATE UPDATE] remaining=989.0, resets_in=211.0s
+2025-11-13 23:46:29,240 [INFO] [r/BitcoinCash] POST 10: #165: BCH Promotion & ZCash Pump feat. John Moriarty... (0 comments)
+2025-11-13 23:46:29,241 [INFO] [SAVE] 10 posts → reddit_data_BitcoinCash.json
+2025-11-13 23:46:29,504 [INFO] [RATE UPDATE] remaining=983.0, resets_in=210.0s
+2025-11-13 23:46:29,672 [INFO] [RATE UPDATE] remaining=989.0, resets_in=210.0s
+2025-11-13 23:46:29,678 [INFO] [r/Monero] POST 9: NAXO... (47 comments)
+2025-11-13 23:46:29,866 [INFO] [RATE UPDATE] remaining=982.0, resets_in=210.0s
+2025-11-13 23:46:29,866 [INFO] [RATE UPDATE] remaining=992.0, resets_in=210.0s
+2025-11-13 23:46:29,867 [INFO] [r/Btc] POST 7: Chaingraph v1.3.4 released, support for Bitcoin Cash's May 2... (2 comments)
+2025-11-13 23:46:29,868 [INFO] [r/Ethtrader] POST 9: Ethereum Is Now More Scarce on Exchanges Than Bitcoin - A Ma... (40 comments)
+2025-11-13 23:46:29,901 [INFO] [RATE UPDATE] remaining=986.0, resets_in=211.0s
+2025-11-13 23:46:30,590 [INFO] [RATE UPDATE] remaining=989.0, resets_in=209.0s
+2025-11-13 23:46:30,592 [INFO] [r/Solana] POST 10: After Solana ETFs got approved, I started watching DEX volum... (9 comments)
+2025-11-13 23:46:30,593 [INFO] [SAVE] 10 posts → reddit_data_Solana.json
+2025-11-13 23:46:30,847 [INFO] [RATE UPDATE] remaining=989.0, resets_in=209.0s
+2025-11-13 23:46:30,848 [INFO] [r/Cryptomarkets] POST 10: Nano is the digital money of the future... (0 comments)
+2025-11-13 23:46:30,849 [INFO] [SAVE] 10 posts → reddit_data_Cryptomarkets.json
+2025-11-13 23:46:31,144 [INFO] [RATE UPDATE] remaining=985.0, resets_in=209.0s
+2025-11-13 23:46:31,554 [INFO] [RATE UPDATE] remaining=990.0, resets_in=208.0s
+2025-11-13 23:46:31,555 [INFO] [r/bittensor_] POST 9: The best subnet you don't know about... (0 comments)
+2025-11-13 23:46:31,607 [INFO] [RATE UPDATE] remaining=989.0, resets_in=208.0s
+2025-11-13 23:46:31,609 [INFO] [r/Cryptocurrency] POST 10: What happens if the Fed cuts rates before Christmas Eve?... (15 comments)
+2025-11-13 23:46:31,610 [INFO] [SAVE] 10 posts → reddit_data_Cryptocurrency.json
+2025-11-13 23:46:31,664 [INFO] [RATE UPDATE] remaining=989.0, resets_in=208.0s
+2025-11-13 23:46:31,666 [INFO] [r/Bittensor_] POST 10: Sportstensor SN41  levels up: what Leo Chan’s interview real... (3 comments)
+2025-11-13 23:46:31,667 [INFO] [SAVE] 10 posts → reddit_data_Bittensor_.json
+2025-11-13 23:46:32,252 [INFO] [RATE UPDATE] remaining=988.0, resets_in=208.0s
+2025-11-13 23:46:32,253 [INFO] [r/BitcoinCash] POST 11: CashConnect and Token Approvals (GP Shorts)... (1 comments)
+2025-11-13 23:46:32,399 [INFO] [RATE UPDATE] remaining=984.0, resets_in=208.0s
+2025-11-13 23:46:32,689 [INFO] [RATE UPDATE] remaining=989.0, resets_in=207.0s
+2025-11-13 23:46:32,690 [INFO] [r/Polkadot] POST 10: Introducing a new trio from PAPI: Staking Optimizer, Staking... (0 comments)
+2025-11-13 23:46:32,691 [INFO] [SAVE] 10 posts → reddit_data_Polkadot.json
+2025-11-13 23:46:32,854 [INFO] [RATE UPDATE] remaining=997.0, resets_in=207.0s
+2025-11-13 23:46:32,855 [INFO] [r/bitcoin] POST 2: Thanks for the dip... (4 comments)
+2025-11-13 23:46:32,967 [INFO] [RATE UPDATE] remaining=997.0, resets_in=207.0s
+2025-11-13 23:46:32,968 [INFO] [r/Filecoin] POST 2: Filecoin 25% Token Burn?... (8 comments)
+2025-11-13 23:46:33,199 [INFO] [RATE UPDATE] remaining=981.0, resets_in=207.0s
+2025-11-13 23:46:33,223 [INFO] [RATE UPDATE] remaining=991.0, resets_in=207.0s
+2025-11-13 23:46:33,224 [INFO] [r/Btc] POST 8: Coinbase packing their bags for Texas has big “follow the le... (2 comments)
+2025-11-13 23:46:33,562 [INFO] [RATE UPDATE] remaining=983.0, resets_in=207.0s
+2025-11-13 23:46:33,562 [INFO] [RATE UPDATE] remaining=980.0, resets_in=206.0s
+2025-11-13 23:46:33,563 [INFO] [r/Ethtrader] POST 10: Ethereum Spot Order Activity Hints at Institutional Re-Entry... (18 comments)
+2025-11-13 23:46:33,567 [INFO] [SAVE] 10 posts → reddit_data_Ethtrader.json
+2025-11-13 23:46:33,731 [INFO] [RATE UPDATE] remaining=988.0, resets_in=206.0s
+2025-11-13 23:46:33,732 [INFO] [r/Solana] POST 11: Empire Podcast - Phantom CEO: The Next Chapter For Phantom |... (1 comments)
+2025-11-13 23:46:34,248 [INFO] [RATE UPDATE] remaining=989.0, resets_in=206.0s
+2025-11-13 23:46:34,249 [INFO] [r/bittensor_] POST 10: Sportstensor SN41  levels up: what Leo Chan’s interview real... (3 comments)
+2025-11-13 23:46:34,250 [INFO] [SAVE] 10 posts → reddit_data_bittensor_.json
+2025-11-13 23:46:34,325 [INFO] [RATE UPDATE] remaining=988.0, resets_in=205.0s
+2025-11-13 23:46:34,327 [INFO] [r/Monero] POST 10: Use case... (10 comments)
+2025-11-13 23:46:34,331 [INFO] [SAVE] 10 posts → reddit_data_Monero.json
+2025-11-13 23:46:34,811 [INFO] [RATE UPDATE] remaining=982.0, resets_in=206.0s
+2025-11-13 23:46:35,166 [INFO] [RATE UPDATE] remaining=987.0, resets_in=205.0s
+2025-11-13 23:46:35,167 [INFO] [r/BitcoinCash] POST 12: A Vehicle That Became a Mobile Bitcoin Cash Classroom... (0 comments)
+2025-11-13 23:46:35,279 [INFO] [RATE UPDATE] remaining=988.0, resets_in=205.0s
+2025-11-13 23:46:35,281 [INFO] [r/Cryptocurrency] POST 11: What the Visa, Mastercard legal settlement means for your re... (3 comments)
+2025-11-13 23:46:35,378 [INFO] [RATE UPDATE] remaining=988.0, resets_in=204.0s
+2025-11-13 23:46:35,379 [INFO] [r/Cryptomarkets] POST 11: Digital Gold and Blood: The Bitcoin Cyberwar is Declared Bet... (0 comments)
+2025-11-13 23:46:35,561 [INFO] [RATE UPDATE] remaining=988.0, resets_in=204.0s
+2025-11-13 23:46:35,563 [INFO] [r/Bittensor_] POST 11: AtcoinDaily talks Bittensor @ 9 min 30... (4 comments)
+2025-11-13 23:46:35,857 [INFO] [RATE UPDATE] remaining=981.0, resets_in=205.0s
+2025-11-13 23:46:36,908 [INFO] [RATE UPDATE] remaining=980.0, resets_in=203.0s
+2025-11-13 23:46:37,186 [INFO] [RATE UPDATE] remaining=996.0, resets_in=203.0s
+2025-11-13 23:46:37,187 [INFO] [r/bitcoin] POST 3: Dollar is going to zero... (1 comments)
+2025-11-13 23:46:37,288 [INFO] [RATE UPDATE] remaining=987.0, resets_in=202.0s
+2025-11-13 23:46:37,288 [INFO] [RATE UPDATE] remaining=988.0, resets_in=202.0s
+2025-11-13 23:46:37,289 [INFO] [r/Polkadot] POST 11: Bybit report: fund freezing?... (3 comments)
+2025-11-13 23:46:37,290 [INFO] [r/Solana] POST 12: On The Road With Nick Duckoff Podcast - Mike Cagney, Figure... (1 comments)
+2025-11-13 23:46:37,362 [INFO] [RATE UPDATE] remaining=987.0, resets_in=202.0s
+2025-11-13 23:46:37,363 [INFO] [r/Monero] POST 11: Trezor Safe 3 + Monero shows 0 XMR after full sync, likely p... (1 comments)
+2025-11-13 23:46:37,657 [INFO] [RATE UPDATE] remaining=990.0, resets_in=202.0s
+2025-11-13 23:46:37,659 [INFO] [r/Btc] POST 9: If this “pre-parabolic” chart is right, we might be closer t... (4 comments)
+2025-11-13 23:46:37,873 [INFO] [RATE UPDATE] remaining=996.0, resets_in=202.0s
+2025-11-13 23:46:37,874 [INFO] [r/Filecoin] POST 3: The Filecoin Foundation’s Upload newsletter dives deep into ... (0 comments)
+2025-11-13 23:46:37,970 [INFO] [RATE UPDATE] remaining=979.0, resets_in=202.0s
+2025-11-13 23:46:38,313 [INFO] [RATE UPDATE] remaining=986.0, resets_in=201.0s
+2025-11-13 23:46:38,314 [INFO] [r/BitcoinCash] POST 13: "I've created a specification and example implementation for... (3 comments)
+2025-11-13 23:46:38,576 [INFO] [RATE UPDATE] remaining=988.0, resets_in=201.0s
+2025-11-13 23:46:38,577 [INFO] [r/bittensor_] POST 11: AtcoinDaily talks Bittensor @ 9 min 30... (4 comments)
+2025-11-13 23:46:38,729 [INFO] [RATE UPDATE] remaining=979.0, resets_in=201.0s
+2025-11-13 23:46:39,057 [INFO] [RATE UPDATE] remaining=978.0, resets_in=201.0s
+2025-11-13 23:46:39,092 [INFO] [RATE UPDATE] remaining=978.0, resets_in=201.0s
+2025-11-13 23:46:39,093 [INFO] [r/Ethtrader] POST 11: Daily General Discussion - November 12, 2025 (UTC+0)... (29 comments)
+2025-11-13 23:46:39,329 [INFO] [RATE UPDATE] remaining=987.0, resets_in=200.0s
+2025-11-13 23:46:39,330 [INFO] [r/Bittensor_] POST 12: Ventura Labs Ep. 70 - MentatMinds... (0 comments)
+2025-11-13 23:46:39,572 [INFO] [RATE UPDATE] remaining=987.0, resets_in=200.0s
+2025-11-13 23:46:39,574 [INFO] [r/Cryptomarkets] POST 12: If Artificial Superintelligence Can't........ (7 comments)
+2025-11-13 23:46:40,230 [INFO] [RATE UPDATE] remaining=977.0, resets_in=200.0s
+2025-11-13 23:46:40,254 [INFO] [RATE UPDATE] remaining=987.0, resets_in=200.0s
+2025-11-13 23:46:40,255 [INFO] [r/Cryptocurrency] POST 12: What’s more important when choosing a crypto for payments: t... (5 comments)
+2025-11-13 23:46:40,485 [INFO] [RATE UPDATE] remaining=986.0, resets_in=199.0s
+2025-11-13 23:46:40,486 [INFO] [r/Monero] POST 12: So is the home server currently not taking in any new accoun... (6 comments)
+2025-11-13 23:46:40,691 [INFO] [RATE UPDATE] remaining=995.0, resets_in=199.0s
+2025-11-13 23:46:40,693 [INFO] [r/bitcoin] POST 4: What yesterday was for pennies is what the year 2140 will be... (1 comments)
+2025-11-13 23:46:41,483 [INFO] [RATE UPDATE] remaining=976.0, resets_in=199.0s
+2025-11-13 23:46:41,568 [INFO] [RATE UPDATE] remaining=989.0, resets_in=198.0s
+2025-11-13 23:46:41,569 [INFO] [r/Btc] POST 10: Is tether buying gold or is this fake news?... (1 comments)
+2025-11-13 23:46:41,570 [INFO] [SAVE] 10 posts → reddit_data_Btc.json
+2025-11-13 23:46:41,649 [INFO] [RATE UPDATE] remaining=987.0, resets_in=198.0s
+2025-11-13 23:46:41,650 [INFO] [r/Polkadot] POST 12: Nova Shots x BLAST Premier: Rivals Season 2 is LIVE! Here’s ... (1 comments)
+2025-11-13 23:46:42,167 [INFO] [RATE UPDATE] remaining=986.0, resets_in=198.0s
+2025-11-13 23:46:42,169 [INFO] [r/Solana] POST 13: SOL Brothers Podcast - All you need to know about Solana Fou... (1 comments)
+2025-11-13 23:46:42,310 [INFO] [RATE UPDATE] remaining=986.0, resets_in=197.0s
+2025-11-13 23:46:42,311 [INFO] [r/Bittensor_] POST 13: Dual Gain Potential?... (4 comments)
+2025-11-13 23:46:42,420 [INFO] [RATE UPDATE] remaining=987.0, resets_in=197.0s
+2025-11-13 23:46:42,421 [INFO] [r/bittensor_] POST 12: Ventura Labs Ep. 70 - MentatMinds... (0 comments)
+2025-11-13 23:46:42,430 [INFO] [RATE UPDATE] remaining=995.0, resets_in=197.0s
+2025-11-13 23:46:42,441 [INFO] [r/Filecoin] POST 4: 🚨Filecoin (FIL) Forecast🔮| Hidden Altcoin Setup!... (0 comments)
+2025-11-13 23:46:42,526 [INFO] [RATE UPDATE] remaining=975.0, resets_in=198.0s
+2025-11-13 23:46:42,950 [INFO] [RATE UPDATE] remaining=985.0, resets_in=197.0s
+2025-11-13 23:46:42,951 [INFO] [r/Monero] POST 13: BawdyAnarchist's Monero Interview w/ ThreadGuy... (0 comments)
+2025-11-13 23:46:43,179 [INFO] [RATE UPDATE] remaining=985.0, resets_in=197.0s
+2025-11-13 23:46:43,180 [INFO] [r/BitcoinCash] POST 14: The BCH Bullet — Sunday 9th November 2025... (0 comments)
+2025-11-13 23:46:43,701 [INFO] [RATE UPDATE] remaining=974.0, resets_in=197.0s
+2025-11-13 23:46:43,986 [INFO] [RATE UPDATE] remaining=977.0, resets_in=196.0s
+2025-11-13 23:46:44,000 [INFO] [r/Ethtrader] POST 12: is this real or scam ?... (15 comments)
+2025-11-13 23:46:44,149 [INFO] [RATE UPDATE] remaining=986.0, resets_in=196.0s
+2025-11-13 23:46:44,150 [INFO] [r/Cryptomarkets] POST 13: Eth Bearish Pennant... (2 comments)
+2025-11-13 23:46:44,740 [INFO] [RATE UPDATE] remaining=973.0, resets_in=196.0s
+2025-11-13 23:46:44,873 [INFO] [RATE UPDATE] remaining=994.0, resets_in=195.0s
+2025-11-13 23:46:44,876 [INFO] [r/bitcoin] POST 5: Just broke 100k. Good time to buy!... (16 comments)
+2025-11-13 23:46:45,727 [INFO] [RATE UPDATE] remaining=991.0, resets_in=195.0s
+2025-11-13 23:46:45,744 [INFO] [RATE UPDATE] remaining=972.0, resets_in=195.0s
+2025-11-13 23:46:45,849 [INFO] [RATE UPDATE] remaining=986.0, resets_in=194.0s
+2025-11-13 23:46:46,160 [INFO] [RATE UPDATE] remaining=994.0, resets_in=194.0s
+2025-11-13 23:46:46,161 [INFO] [r/Filecoin] POST 5: file.app? Where can you see cost comparison?... (0 comments)
+2025-11-13 23:46:46,211 [INFO] [RATE UPDATE] remaining=985.0, resets_in=194.0s
+2025-11-13 23:46:46,220 [INFO] [r/Cryptocurrency] POST 13: Michael Saylor: 'Nothing great has ever been created by a sh... (62 comments)
+2025-11-13 23:46:46,240 [INFO] [RATE UPDATE] remaining=986.0, resets_in=193.0s
+2025-11-13 23:46:46,246 [INFO] [r/Polkadot] POST 13: The Power You Carry with Acurast | Proof of Possibility... (0 comments)
+2025-11-13 23:46:46,391 [INFO] [RATE UPDATE] remaining=988.0, resets_in=193.0s
+2025-11-13 23:46:46,392 [INFO] [r/Btc] POST 11: BTC Fear & Greed Index just hit its lowest sentiment reading... (1 comments)
+2025-11-13 23:46:46,703 [INFO] [RATE UPDATE] remaining=971.0, resets_in=194.0s
+2025-11-13 23:46:46,852 [INFO] [RATE UPDATE] remaining=985.0, resets_in=193.0s
+2025-11-13 23:46:46,858 [INFO] [r/Bittensor_] POST 14: Tik Tok Tik … 30 days to Bittensor Halving... (16 comments)
+2025-11-13 23:46:46,996 [INFO] [RATE UPDATE] remaining=976.0, resets_in=193.0s
+2025-11-13 23:46:47,017 [INFO] [RATE UPDATE] remaining=984.0, resets_in=193.0s
+2025-11-13 23:46:47,030 [INFO] [r/Monero] POST 14: ZCash vs Monero pros and cons... (44 comments)
+2025-11-13 23:46:47,113 [INFO] [RATE UPDATE] remaining=985.0, resets_in=193.0s
+2025-11-13 23:46:47,114 [INFO] [r/Solana] POST 14: Nasdaq "Figure" Brings $YLDS To Solana, Unlocking Real RWA U... (1 comments)
+2025-11-13 23:46:47,407 [INFO] [RATE UPDATE] remaining=985.0, resets_in=192.0s
+2025-11-13 23:46:47,409 [INFO] [r/Cryptomarkets] POST 14: Why ASTER ?... (4 comments)
+2025-11-13 23:46:47,600 [INFO] [RATE UPDATE] remaining=975.0, resets_in=192.0s
+2025-11-13 23:46:47,602 [INFO] [r/Ethtrader] POST 13: ETH below $4k feels a lot like BTC below $10k.... (90 comments)
+2025-11-13 23:46:47,657 [INFO] [RATE UPDATE] remaining=986.0, resets_in=192.0s
+2025-11-13 23:46:47,658 [INFO] [r/bittensor_] POST 13: Dual Gain Potential?... (4 comments)
+2025-11-13 23:46:47,988 [INFO] [RATE UPDATE] remaining=970.0, resets_in=193.0s
+2025-11-13 23:46:47,992 [INFO] [RATE UPDATE] remaining=984.0, resets_in=192.0s
+2025-11-13 23:46:47,994 [INFO] [r/BitcoinCash] POST 15: How to Read BCH Bull Premiums Like a Pro... (2 comments)
+2025-11-13 23:46:49,051 [INFO] [RATE UPDATE] remaining=969.0, resets_in=191.0s
+2025-11-13 23:46:49,083 [INFO] [RATE UPDATE] remaining=993.0, resets_in=191.0s
+2025-11-13 23:46:49,085 [INFO] [r/Filecoin] POST 6: Filecoin Price Predictions | How High FIL Can Rise? Your Tho... (17 comments)
+2025-11-13 23:46:49,372 [INFO] [RATE UPDATE] remaining=984.0, resets_in=190.0s
+2025-11-13 23:46:49,373 [INFO] [r/Bittensor_] POST 15: Accidentally sent staked TAO to Binance — any chance of reco... (3 comments)
+2025-11-13 23:46:49,470 [INFO] [RATE UPDATE] remaining=990.0, resets_in=191.0s
+2025-11-13 23:46:49,853 [INFO] [RATE UPDATE] remaining=983.0, resets_in=190.0s
+2025-11-13 23:46:49,854 [INFO] [r/Monero] POST 15: Help with downloading blockchain to external hard drive... (3 comments)
+2025-11-13 23:46:50,061 [INFO] [RATE UPDATE] remaining=968.0, resets_in=190.0s
+2025-11-13 23:46:50,196 [INFO] [RATE UPDATE] remaining=993.0, resets_in=190.0s
+2025-11-13 23:46:50,197 [INFO] [r/bitcoin] POST 6: Morningstar Article on the BTC Market... (0 comments)
+2025-11-13 23:46:50,216 [INFO] [RATE UPDATE] remaining=974.0, resets_in=190.0s
+2025-11-13 23:46:50,411 [INFO] [RATE UPDATE] remaining=984.0, resets_in=189.0s
+2025-11-13 23:46:50,414 [INFO] [r/Solana] POST 15: anyone else feel like solana defi is getting overcomplicated... (15 comments)
+2025-11-13 23:46:50,586 [INFO] [RATE UPDATE] remaining=973.0, resets_in=189.0s
+2025-11-13 23:46:50,586 [INFO] [r/Ethtrader] POST 14: The mashup culture is reborn! On-chain, using the NFT 2.0 (E... (18 comments)
+2025-11-13 23:46:50,819 [INFO] [RATE UPDATE] remaining=967.0, resets_in=189.0s
+2025-11-13 23:46:51,400 [INFO] [RATE UPDATE] remaining=985.0, resets_in=188.0s
+2025-11-13 23:46:51,402 [INFO] [r/Polkadot] POST 14: Following in Phala, Kilt not looking good... (3 comments)
+2025-11-13 23:46:51,437 [INFO] [RATE UPDATE] remaining=984.0, resets_in=188.0s
+2025-11-13 23:46:51,452 [INFO] [r/Cryptocurrency] POST 14: Welcome to crypto - All coins in one chart... (19 comments)
+2025-11-13 23:46:51,747 [INFO] [RATE UPDATE] remaining=966.0, resets_in=188.0s
+2025-11-13 23:46:51,748 [INFO] [RATE UPDATE] remaining=983.0, resets_in=188.0s
+2025-11-13 23:46:51,750 [INFO] [r/BitcoinCash] POST 16: How to anonymize Bitcoin Cash with CashFusion... (10 comments)
+2025-11-13 23:46:51,838 [INFO] [RATE UPDATE] remaining=984.0, resets_in=188.0s
+2025-11-13 23:46:51,839 [INFO] [r/Cryptomarkets] POST 15: Liquidations Hit $613M With XRP & ADA Pulling Back Hard... (0 comments)
+2025-11-13 23:46:52,039 [INFO] [RATE UPDATE] remaining=992.0, resets_in=188.0s
+2025-11-13 23:46:52,040 [INFO] [r/Filecoin] POST 7: SP storage evolution... (1 comments)
+2025-11-13 23:46:52,094 [INFO] [RATE UPDATE] remaining=989.0, resets_in=189.0s
+2025-11-13 23:46:52,154 [INFO] [RATE UPDATE] remaining=987.0, resets_in=188.0s
+2025-11-13 23:46:52,167 [INFO] [r/Btc] POST 12: US Government Shutdown is Over - What Does It Mean for Bitco... (55 comments)
+2025-11-13 23:46:52,214 [INFO] [RATE UPDATE] remaining=985.0, resets_in=188.0s
+2025-11-13 23:46:52,224 [INFO] [r/bittensor_] POST 14: Tik Tok Tik … 30 days to Bittensor Halving... (16 comments)
+2025-11-13 23:46:52,409 [INFO] [RATE UPDATE] remaining=983.0, resets_in=187.0s
+2025-11-13 23:46:52,410 [INFO] [r/Bittensor_] POST 16: Bittensor is Kaggle on Steroids... (0 comments)
+2025-11-13 23:46:52,671 [INFO] [RATE UPDATE] remaining=965.0, resets_in=187.0s
+2025-11-13 23:46:52,804 [INFO] [RATE UPDATE] remaining=983.0, resets_in=187.0s
+2025-11-13 23:46:52,805 [INFO] [r/Solana] POST 16: Understanding Solana’s Account Model: why everything revolve... (2 comments)
+2025-11-13 23:46:53,311 [INFO] [RATE UPDATE] remaining=982.0, resets_in=186.0s
+2025-11-13 23:46:53,313 [INFO] [r/Monero] POST 16: Monerujo wallet?... (2 comments)
+2025-11-13 23:46:53,873 [INFO] [RATE UPDATE] remaining=972.0, resets_in=186.0s
+2025-11-13 23:46:54,208 [INFO] [RATE UPDATE] remaining=971.0, resets_in=186.0s
+2025-11-13 23:46:54,209 [INFO] [r/Ethtrader] POST 15: Base just processed 15.4M transactions on Nov. 9th... (13 comments)
+2025-11-13 23:46:54,285 [INFO] [RATE UPDATE] remaining=984.0, resets_in=185.0s
+2025-11-13 23:46:54,286 [INFO] [r/Polkadot] POST 15: Polkadot CodeCamp - Walk through Polkadot Grant Ecosystem... (0 comments)
+2025-11-13 23:46:54,697 [INFO] [RATE UPDATE] remaining=986.0, resets_in=185.0s
+2025-11-13 23:46:54,698 [INFO] [r/Btc] POST 13: ITRG va atteindre 25$ ! Les résultats du T3 sont de fous ! L... (0 comments)
+2025-11-13 23:46:54,698 [INFO] [RATE UPDATE] remaining=991.0, resets_in=185.0s
+2025-11-13 23:46:54,712 [INFO] [r/Filecoin] POST 8: Great day to own FIL... (22 comments)
+2025-11-13 23:46:55,052 [INFO] [RATE UPDATE] remaining=984.0, resets_in=185.0s
+2025-11-13 23:46:55,053 [INFO] [r/bittensor_] POST 15: Accidentally sent staked TAO to Binance — any chance of reco... (3 comments)
+2025-11-13 23:46:55,366 [INFO] [RATE UPDATE] remaining=982.0, resets_in=184.0s
+2025-11-13 23:46:55,367 [INFO] [r/Bittensor_] POST 17: The $170B AI Accounting Gap And Why Bittensor Can’t Replicat... (2 comments)
+2025-11-13 23:46:55,457 [INFO] [RATE UPDATE] remaining=964.0, resets_in=186.0s
+2025-11-13 23:46:55,457 [INFO] [RATE UPDATE] remaining=982.0, resets_in=184.0s
+2025-11-13 23:46:55,458 [INFO] [r/Solana] POST 17: Options on Grayscale Solana Trust (GSOL) ETFs are now availa... (4 comments)
+2025-11-13 23:46:55,505 [INFO] [RATE UPDATE] remaining=992.0, resets_in=184.0s
+2025-11-13 23:46:55,506 [INFO] [r/bitcoin] POST 7: Each month, more people will realize the significance of own... (0 comments)
+2025-11-13 23:46:55,589 [INFO] [RATE UPDATE] remaining=988.0, resets_in=185.0s
+2025-11-13 23:46:55,771 [INFO] [RATE UPDATE] remaining=982.0, resets_in=184.0s
+2025-11-13 23:46:55,772 [INFO] [r/BitcoinCash] POST 17: BLAZE Workshop 3 live with Kallisti!... (0 comments)
+2025-11-13 23:46:56,100 [INFO] [RATE UPDATE] remaining=983.0, resets_in=184.0s
+2025-11-13 23:46:56,102 [INFO] [r/Cryptomarkets] POST 16: How do you guys feel about ATOM? Is it still relevant?... (14 comments)
+2025-11-13 23:46:56,150 [INFO] [RATE UPDATE] remaining=983.0, resets_in=184.0s
+2025-11-13 23:46:56,152 [INFO] [r/Cryptocurrency] POST 15: $AVNT Avantis spike in trading this morning up 13+%... (1 comments)
+2025-11-13 23:46:56,229 [INFO] [RATE UPDATE] remaining=963.0, resets_in=184.0s
+2025-11-13 23:46:57,165 [INFO] [RATE UPDATE] remaining=962.0, resets_in=183.0s
+2025-11-13 23:46:57,683 [INFO] [RATE UPDATE] remaining=983.0, resets_in=182.0s
+2025-11-13 23:46:57,684 [INFO] [r/Polkadot] POST 16: Polkadot Made Easy: How to Connect your Ledger Account on No... (0 comments)
+2025-11-13 23:46:57,939 [INFO] [RATE UPDATE] remaining=991.0, resets_in=182.0s
+2025-11-13 23:46:57,945 [INFO] [r/bitcoin] POST 8: Anyone not leading you to Bitcoin is misleading you... (20 comments)
+2025-11-13 23:46:57,974 [INFO] [RATE UPDATE] remaining=990.0, resets_in=182.0s
+2025-11-13 23:46:57,976 [INFO] [r/Filecoin] POST 9: Great action….... (5 comments)
+2025-11-13 23:46:58,118 [INFO] [RATE UPDATE] remaining=961.0, resets_in=182.0s
+2025-11-13 23:46:58,151 [INFO] [RATE UPDATE] remaining=981.0, resets_in=182.0s
+2025-11-13 23:46:58,152 [INFO] [r/Solana] POST 18: Introducing "Unruggable", A Solana-native Hardware Wallet An... (1 comments)
+2025-11-13 23:46:58,449 [INFO] [RATE UPDATE] remaining=981.0, resets_in=181.0s
+2025-11-13 23:46:58,450 [INFO] [r/Bittensor_] POST 18: What is the staking APY% when staking on root?... (8 comments)
+2025-11-13 23:46:58,571 [INFO] [RATE UPDATE] remaining=983.0, resets_in=181.0s
+2025-11-13 23:46:58,571 [INFO] [r/bittensor_] POST 16: Bittensor is Kaggle on Steroids... (0 comments)
+2025-11-13 23:46:58,714 [INFO] [RATE UPDATE] remaining=985.0, resets_in=181.0s
+2025-11-13 23:46:58,727 [INFO] [r/Btc] POST 14: BTC mixer... (25 comments)
+2025-11-13 23:46:59,013 [INFO] [SAVE] 16 posts → reddit_data_Polkadot.json
+2025-11-13 23:46:59,013 [INFO] [SCRAPE COMPLETE] r/Polkadot - Collected 16 posts
+2025-11-13 23:46:59,013 [INFO] [SAVE] 8 posts → reddit_data_bitcoin.json
+2025-11-13 23:46:59,014 [INFO] [SCRAPE COMPLETE] r/bitcoin - Collected 8 posts
+2025-11-13 23:46:59,014 [INFO] [SAVE] 17 posts → reddit_data_BitcoinCash.json
+2025-11-13 23:46:59,014 [INFO] [SAVE] 9 posts → reddit_data_Filecoin.json
+2025-11-13 23:46:59,014 [INFO] [SAVE] 1 posts → reddit_data_EthereumClassic.json
+2025-11-13 23:46:59,014 [INFO] [SCRAPE COMPLETE] r/BitcoinCash - Collected 17 posts
+2025-11-13 23:46:59,014 [INFO] [SCRAPE COMPLETE] r/Filecoin - Collected 9 posts
+2025-11-13 23:46:59,014 [INFO] [STREAM END] r/EthereumClassic
+2025-11-13 23:46:59,014 [INFO] [SAVE] 16 posts → reddit_data_bittensor_.json
+2025-11-13 23:46:59,014 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,014 [INFO] [SCRAPE COMPLETE] r/bittensor_ - Collected 16 posts
+2025-11-13 23:46:59,014 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,014 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,014 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,014 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,014 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,014 [INFO] [SAVE] 18 posts → reddit_data_Bittensor_.json
+2025-11-13 23:46:59,015 [INFO] [SCRAPE COMPLETE] r/Bittensor_ - Collected 18 posts
+2025-11-13 23:46:59,015 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,015 [INFO] [SAVE] 14 posts → reddit_data_Btc.json
+2025-11-13 23:46:59,015 [INFO] [SCRAPE COMPLETE] r/Btc - Collected 14 posts
+2025-11-13 23:46:59,016 [INFO] [SAVE] 15 posts → reddit_data_Cryptocurrency.json
+2025-11-13 23:46:59,016 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,016 [INFO] [SCRAPE COMPLETE] r/Cryptocurrency - Collected 15 posts
+2025-11-13 23:46:59,016 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,015 [INFO] [SAVE] 18 posts → reddit_data_Solana.json
+2025-11-13 23:46:59,016 [INFO] [SCRAPE COMPLETE] r/Solana - Collected 18 posts
+2025-11-13 23:46:59,017 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,018 [INFO] [SAVE] 16 posts → reddit_data_Monero.json
+2025-11-13 23:46:59,018 [INFO] [SCRAPE COMPLETE] r/Monero - Collected 16 posts
+2025-11-13 23:46:59,018 [INFO] [SAVE] 6 posts → reddit_data_WallstreetBets.json
+2025-11-13 23:46:59,018 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,018 [INFO] [SCRAPE COMPLETE] r/WallstreetBets - Collected 6 posts
+2025-11-13 23:46:59,018 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-13 23:46:59,021 [INFO] [SAVE] 15 posts → reddit_data_Ethtrader.json
+2025-11-13 23:46:59,022 [INFO] [SCRAPE COMPLETE] r/Ethtrader - Collected 15 posts
+2025-11-13 23:46:59,022 [INFO] [SHUTDOWN] Cleanup complete

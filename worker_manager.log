@@ -124,3 +124,193 @@
 2025-11-13 18:33:52,040 [INFO] [WORKER worker_13] Stopped gracefully
 2025-11-13 18:33:52,043 [INFO] [WORKER worker_14] Stopped gracefully
 2025-11-13 18:33:52,043 [INFO] [SHUTDOWN] All workers stopped
+2025-11-13 23:24:33,330 [INFO] ================================================================================
+2025-11-13 23:24:33,331 [INFO] Worker Manager Starting - 24/7 Reddit Scraping System
+2025-11-13 23:24:33,331 [INFO] ================================================================================
+2025-11-13 23:24:33,331 [INFO] [CONFIG] Loaded 24 active accounts from envActive
+2025-11-13 23:24:33,331 [INFO] [CONFIG] Loaded 14 subreddits from scraping_config.json
+2025-11-13 23:24:33,331 [INFO] [ACCOUNTS] Using 14 workers, keeping 10 in reserve (subreddits: 14)
+2025-11-13 23:24:33,331 [INFO] [DISTRIBUTION] Worker 1: 1 subreddits - BitcoinCash
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 2: 1 subreddits - WallstreetBets
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 3: 1 subreddits - EthereumClassic
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 4: 1 subreddits - Btc
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 5: 1 subreddits - Filecoin
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 6: 1 subreddits - Cryptomarkets
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 7: 1 subreddits - Polkadot
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 8: 1 subreddits - Ethtrader
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 9: 1 subreddits - Monero
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 10: 1 subreddits - Cryptocurrency
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 11: 1 subreddits - bitcoin
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 12: 1 subreddits - Bittensor_
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 13: 1 subreddits - Solana
+2025-11-13 23:24:33,332 [INFO] [DISTRIBUTION] Worker 14: 1 subreddits - bittensor_
+2025-11-13 23:24:33,334 [INFO] [WORKER worker_1] Started with account BeautifulNew30, PID 655611, subreddits: BitcoinCash
+2025-11-13 23:24:33,335 [INFO] [WORKER worker_2] Started with account Gold-Patience-343, PID 655613, subreddits: WallstreetBets
+2025-11-13 23:24:33,336 [INFO] [WORKER worker_3] Started with account Adorable_Sample3963, PID 655615, subreddits: EthereumClassic
+2025-11-13 23:24:33,337 [INFO] [WORKER worker_4] Started with account Negative_Ad_6955, PID 655617, subreddits: Btc
+2025-11-13 23:24:33,338 [INFO] [WORKER worker_5] Started with account Beneficial_Throat977, PID 655619, subreddits: Filecoin
+2025-11-13 23:24:33,339 [INFO] [WORKER worker_6] Started with account Timely_Revolution951, PID 655621, subreddits: Cryptomarkets
+2025-11-13 23:24:33,340 [INFO] [WORKER worker_7] Started with account Tight_Pick8870, PID 655623, subreddits: Polkadot
+2025-11-13 23:24:33,342 [INFO] [WORKER worker_8] Started with account DepartureVarious8576, PID 655625, subreddits: Ethtrader
+2025-11-13 23:24:33,344 [INFO] [WORKER worker_9] Started with account Federal-Goat-5341, PID 655627, subreddits: Monero
+2025-11-13 23:24:33,346 [INFO] [WORKER worker_10] Started with account ClearCommercial5742, PID 655629, subreddits: Cryptocurrency
+2025-11-13 23:24:33,348 [INFO] [WORKER worker_11] Started with account extremecurve928, PID 655631, subreddits: bitcoin
+2025-11-13 23:24:33,351 [INFO] [WORKER worker_12] Started with account fabiobebber, PID 655633, subreddits: Bittensor_
+2025-11-13 23:24:33,353 [INFO] [WORKER worker_13] Started with account SuperGalaxyRumble, PID 655635, subreddits: Solana
+2025-11-13 23:24:33,361 [INFO] [WORKER worker_14] Started with account Consistent-Friend166, PID 655637, subreddits: bittensor_
+2025-11-13 23:24:33,362 [INFO] [MANAGER] Spawned 14 workers successfully
+2025-11-13 23:24:33,363 [INFO] [CYCLE 1] Regular cycle: 60 min work + 5 min rest
+2025-11-13 23:25:03,364 [ERROR] [WORKER worker_13] Process died with code 0
+2025-11-13 23:25:03,364 [WARNING] [HEALTH] worker_13 is unhealthy, attempting replacement
+2025-11-13 23:25:03,365 [INFO] [WORKER worker_13] Restarting...
+2025-11-13 23:25:03,365 [INFO] [WORKER worker_13] Replaced account SuperGalaxyRumble → Joelby-1993
+2025-11-13 23:25:03,366 [INFO] [WORKER worker_13] Started with account Joelby-1993, PID 656117, subreddits: Solana
+2025-11-13 23:25:03,367 [INFO] [REPLACE] Successfully replaced worker_13 with account Joelby-1993. Reserves remaining: 10
+2025-11-13 23:25:03,367 [ERROR] [WORKER worker_14] Process died with code 0
+2025-11-13 23:25:03,368 [WARNING] [HEALTH] worker_14 is unhealthy, attempting replacement
+2025-11-13 23:25:03,368 [INFO] [WORKER worker_14] Restarting...
+2025-11-13 23:25:03,368 [INFO] [WORKER worker_14] Replaced account Consistent-Friend166 → HayaAlm
+2025-11-13 23:25:03,369 [INFO] [WORKER worker_14] Started with account HayaAlm, PID 656119, subreddits: bittensor_
+2025-11-13 23:25:03,369 [INFO] [REPLACE] Successfully replaced worker_14 with account HayaAlm. Reserves remaining: 10
+2025-11-13 23:27:06,569 [INFO] [SIGNAL] Received shutdown signal
+2025-11-13 23:27:06,570 [INFO] [MANAGER] Tasks cancelled, shutting down
+2025-11-13 23:27:06,570 [INFO] [SHUTDOWN] Initiating graceful shutdown...
+2025-11-13 23:27:06,581 [INFO] [WORKER worker_1] Stopped gracefully
+2025-11-13 23:27:06,599 [INFO] [WORKER worker_2] Stopped gracefully
+2025-11-13 23:27:06,618 [INFO] [WORKER worker_3] Stopped gracefully
+2025-11-13 23:27:06,630 [INFO] [WORKER worker_4] Stopped gracefully
+2025-11-13 23:27:06,638 [INFO] [WORKER worker_5] Stopped gracefully
+2025-11-13 23:27:06,648 [INFO] [WORKER worker_6] Stopped gracefully
+2025-11-13 23:27:06,656 [INFO] [WORKER worker_7] Stopped gracefully
+2025-11-13 23:27:06,664 [INFO] [WORKER worker_8] Stopped gracefully
+2025-11-13 23:27:06,672 [INFO] [WORKER worker_9] Stopped gracefully
+2025-11-13 23:27:06,682 [INFO] [WORKER worker_10] Stopped gracefully
+2025-11-13 23:27:06,688 [INFO] [WORKER worker_11] Stopped gracefully
+2025-11-13 23:27:06,694 [INFO] [WORKER worker_12] Stopped gracefully
+2025-11-13 23:27:06,702 [INFO] [WORKER worker_13] Stopped gracefully
+2025-11-13 23:27:06,708 [INFO] [WORKER worker_14] Stopped gracefully
+2025-11-13 23:27:06,709 [INFO] [SHUTDOWN] All workers stopped
+2025-11-13 23:45:54,600 [INFO] ================================================================================
+2025-11-13 23:45:54,600 [INFO] Worker Manager Starting - 24/7 Reddit Scraping System
+2025-11-13 23:45:54,600 [INFO] ================================================================================
+2025-11-13 23:45:54,600 [INFO] [CONFIG] Loaded 24 active accounts from envActive
+2025-11-13 23:45:54,601 [INFO] [CONFIG] Loaded 14 subreddits from scraping_config.json
+2025-11-13 23:45:54,601 [INFO] [ACCOUNTS] Using 14 workers, keeping 10 in reserve (subreddits: 14)
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 1: 1 subreddits - Cryptomarkets
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 2: 1 subreddits - Polkadot
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 3: 1 subreddits - EthereumClassic
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 4: 1 subreddits - Bittensor_
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 5: 1 subreddits - Ethtrader
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 6: 1 subreddits - Monero
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 7: 1 subreddits - bittensor_
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 8: 1 subreddits - WallstreetBets
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 9: 1 subreddits - Solana
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 10: 1 subreddits - Cryptocurrency
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 11: 1 subreddits - BitcoinCash
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 12: 1 subreddits - Btc
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 13: 1 subreddits - bitcoin
+2025-11-13 23:45:54,601 [INFO] [DISTRIBUTION] Worker 14: 1 subreddits - Filecoin
+2025-11-13 23:45:54,603 [INFO] [WORKER worker_1] Started with account BeautifulNew30, PID 673438, subreddits: Cryptomarkets
+2025-11-13 23:45:54,604 [INFO] [WORKER worker_2] Started with account Gold-Patience-343, PID 673440, subreddits: Polkadot
+2025-11-13 23:45:54,605 [INFO] [WORKER worker_3] Started with account Adorable_Sample3963, PID 673442, subreddits: EthereumClassic
+2025-11-13 23:45:54,606 [INFO] [WORKER worker_4] Started with account Negative_Ad_6955, PID 673444, subreddits: Bittensor_
+2025-11-13 23:45:54,607 [INFO] [WORKER worker_5] Started with account Beneficial_Throat977, PID 673446, subreddits: Ethtrader
+2025-11-13 23:45:54,608 [INFO] [WORKER worker_6] Started with account Timely_Revolution951, PID 673448, subreddits: Monero
+2025-11-13 23:45:54,610 [INFO] [WORKER worker_7] Started with account Tight_Pick8870, PID 673450, subreddits: bittensor_
+2025-11-13 23:45:54,611 [INFO] [WORKER worker_8] Started with account DepartureVarious8576, PID 673452, subreddits: WallstreetBets
+2025-11-13 23:45:54,613 [INFO] [WORKER worker_9] Started with account Federal-Goat-5341, PID 673454, subreddits: Solana
+2025-11-13 23:45:54,614 [INFO] [WORKER worker_10] Started with account ClearCommercial5742, PID 673456, subreddits: Cryptocurrency
+2025-11-13 23:45:54,616 [INFO] [WORKER worker_11] Started with account extremecurve928, PID 673458, subreddits: BitcoinCash
+2025-11-13 23:45:54,619 [INFO] [WORKER worker_12] Started with account fabiobebber, PID 673460, subreddits: Btc
+2025-11-13 23:45:54,629 [INFO] [WORKER worker_13] Started with account SuperGalaxyRumble, PID 673462, subreddits: bitcoin
+2025-11-13 23:45:54,637 [INFO] [WORKER worker_14] Started with account Consistent-Friend166, PID 673465, subreddits: Filecoin
+2025-11-13 23:45:54,637 [INFO] [MANAGER] Spawned 14 workers successfully
+2025-11-13 23:45:54,639 [INFO] [CYCLE 1] Regular cycle: 60 min work + 5 min rest
+2025-11-13 23:46:24,640 [ERROR] [WORKER worker_13] Process died with code 0
+2025-11-13 23:46:24,640 [WARNING] [HEALTH] worker_13 is unhealthy, attempting replacement
+2025-11-13 23:46:24,640 [INFO] [WORKER worker_13] Restarting...
+2025-11-13 23:46:24,640 [INFO] [WORKER worker_13] Replaced account SuperGalaxyRumble → Joelby-1993
+2025-11-13 23:46:24,642 [INFO] [WORKER worker_13] Started with account Joelby-1993, PID 673978, subreddits: bitcoin
+2025-11-13 23:46:24,642 [INFO] [REPLACE] Successfully replaced worker_13 with account Joelby-1993. Reserves remaining: 10
+2025-11-13 23:46:24,644 [ERROR] [WORKER worker_14] Process died with code 0
+2025-11-13 23:46:24,644 [WARNING] [HEALTH] worker_14 is unhealthy, attempting replacement
+2025-11-13 23:46:24,644 [INFO] [WORKER worker_14] Restarting...
+2025-11-13 23:46:24,644 [INFO] [WORKER worker_14] Replaced account Consistent-Friend166 → HayaAlm
+2025-11-13 23:46:24,645 [INFO] [WORKER worker_14] Started with account HayaAlm, PID 673980, subreddits: Filecoin
+2025-11-13 23:46:24,645 [INFO] [REPLACE] Successfully replaced worker_14 with account HayaAlm. Reserves remaining: 10
+2025-11-13 23:46:59,012 [INFO] [SIGNAL] Received shutdown signal
+2025-11-13 23:46:59,013 [INFO] [MANAGER] Tasks cancelled, shutting down
+2025-11-13 23:46:59,013 [INFO] [SHUTDOWN] Initiating graceful shutdown...
+2025-11-13 23:46:59,024 [INFO] [WORKER worker_1] Stopped gracefully
+2025-11-13 23:46:59,036 [INFO] [WORKER worker_2] Stopped gracefully
+2025-11-13 23:46:59,052 [INFO] [WORKER worker_3] Stopped gracefully
+2025-11-13 23:46:59,068 [INFO] [WORKER worker_4] Stopped gracefully
+2025-11-13 23:46:59,080 [INFO] [WORKER worker_5] Stopped gracefully
+2025-11-13 23:46:59,088 [INFO] [WORKER worker_6] Stopped gracefully
+2025-11-13 23:46:59,101 [INFO] [WORKER worker_7] Stopped gracefully
+2025-11-13 23:46:59,113 [INFO] [WORKER worker_8] Stopped gracefully
+2025-11-13 23:46:59,128 [INFO] [WORKER worker_9] Stopped gracefully
+2025-11-13 23:46:59,136 [INFO] [WORKER worker_10] Stopped gracefully
+2025-11-13 23:46:59,146 [INFO] [WORKER worker_11] Stopped gracefully
+2025-11-13 23:46:59,151 [INFO] [WORKER worker_12] Stopped gracefully
+2025-11-13 23:46:59,157 [INFO] [WORKER worker_13] Stopped gracefully
+2025-11-13 23:46:59,164 [INFO] [WORKER worker_14] Stopped gracefully
+2025-11-13 23:46:59,165 [INFO] [SHUTDOWN] All workers stopped
+2025-11-13 23:48:47,477 [INFO] ================================================================================
+2025-11-13 23:48:47,477 [INFO] Worker Manager Starting - 24/7 Reddit Scraping System
+2025-11-13 23:48:47,477 [INFO] ================================================================================
+2025-11-13 23:48:47,477 [INFO] [CONFIG] Loaded 24 active accounts from envActive
+2025-11-13 23:48:47,477 [INFO] [CONFIG] Loaded 14 subreddits from scraping_config.json
+2025-11-13 23:48:47,477 [INFO] [ACCOUNTS] Using 14 workers, keeping 10 in reserve (subreddits: 14)
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 1: 1 subreddits - Monero
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 2: 1 subreddits - Ethtrader
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 3: 1 subreddits - Cryptomarkets
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 4: 1 subreddits - Bittensor_
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 5: 1 subreddits - Btc
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 6: 1 subreddits - Cryptocurrency
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 7: 1 subreddits - EthereumClassic
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 8: 1 subreddits - bittensor_
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 9: 1 subreddits - WallstreetBets
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 10: 1 subreddits - Filecoin
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 11: 1 subreddits - bitcoin
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 12: 1 subreddits - Polkadot
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 13: 1 subreddits - Solana
+2025-11-13 23:48:47,478 [INFO] [DISTRIBUTION] Worker 14: 1 subreddits - BitcoinCash
+2025-11-13 23:48:47,480 [INFO] [WORKER worker_1] Started with account BeautifulNew30, PID 676103, subreddits: Monero
+2025-11-13 23:48:47,481 [INFO] [WORKER worker_2] Started with account Gold-Patience-343, PID 676105, subreddits: Ethtrader
+2025-11-13 23:48:47,482 [INFO] [WORKER worker_3] Started with account Adorable_Sample3963, PID 676107, subreddits: Cryptomarkets
+2025-11-13 23:48:47,483 [INFO] [WORKER worker_4] Started with account Negative_Ad_6955, PID 676109, subreddits: Bittensor_
+2025-11-13 23:48:47,484 [INFO] [WORKER worker_5] Started with account Beneficial_Throat977, PID 676111, subreddits: Btc
+2025-11-13 23:48:47,485 [INFO] [WORKER worker_6] Started with account Timely_Revolution951, PID 676113, subreddits: Cryptocurrency
+2025-11-13 23:48:47,487 [INFO] [WORKER worker_7] Started with account Tight_Pick8870, PID 676115, subreddits: EthereumClassic
+2025-11-13 23:48:47,488 [INFO] [WORKER worker_8] Started with account DepartureVarious8576, PID 676117, subreddits: bittensor_
+2025-11-13 23:48:47,490 [INFO] [WORKER worker_9] Started with account Federal-Goat-5341, PID 676119, subreddits: WallstreetBets
+2025-11-13 23:48:47,491 [INFO] [WORKER worker_10] Started with account ClearCommercial5742, PID 676121, subreddits: Filecoin
+2025-11-13 23:48:47,493 [INFO] [WORKER worker_11] Started with account extremecurve928, PID 676123, subreddits: bitcoin
+2025-11-13 23:48:47,498 [INFO] [WORKER worker_12] Started with account fabiobebber, PID 676125, subreddits: Polkadot
+2025-11-13 23:48:47,500 [INFO] [WORKER worker_13] Started with account SuperGalaxyRumble, PID 676127, subreddits: Solana
+2025-11-13 23:48:47,503 [INFO] [WORKER worker_14] Started with account Consistent-Friend166, PID 676129, subreddits: BitcoinCash
+2025-11-13 23:48:47,503 [INFO] [MANAGER] Spawned 14 workers successfully
+2025-11-13 23:48:47,505 [INFO] [CYCLE 1] Regular cycle: 60 min work + 5 min rest
+2025-11-13 23:49:55,557 [INFO] [SIGNAL] Received shutdown signal
+2025-11-13 23:49:55,746 [INFO] [MANAGER] Tasks cancelled, shutting down
+2025-11-13 23:49:55,746 [INFO] [SHUTDOWN] Initiating graceful shutdown...
+2025-11-13 23:49:55,776 [INFO] [WORKER worker_1] Stopped gracefully
+2025-11-13 23:49:55,779 [INFO] [SIGNAL] Received shutdown signal
+2025-11-13 23:49:55,863 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676105 is closed
+2025-11-13 23:49:56,036 [ERROR] Task was destroyed but it is pending!
+task: <Task pending name='Task-24' coro=<WorkerManager.shutdown() running at /home/anirudh/Algo-test-script/worker_manager.py:547>>
+2025-11-13 23:50:04,202 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676129 is closed
+2025-11-13 23:50:04,203 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676107 is closed
+2025-11-13 23:50:04,203 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676117 is closed
+2025-11-13 23:50:04,203 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676111 is closed
+2025-11-13 23:50:04,203 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676119 is closed
+2025-11-13 23:50:04,203 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676121 is closed
+2025-11-13 23:50:04,203 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676113 is closed
+2025-11-13 23:50:04,204 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676127 is closed
+2025-11-13 23:50:04,204 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676115 is closed
+2025-11-13 23:50:04,204 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676123 is closed
+2025-11-13 23:50:04,204 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676125 is closed
+2025-11-13 23:50:04,204 [WARNING] Loop <_UnixSelectorEventLoop running=False closed=True debug=False> that handles pid 676109 is closed
+2025-11-13 23:50:04,542 [ERROR] Task was destroyed but it is pending!
+task: <Task pending name='Task-23' coro=<Process.wait() running at /usr/lib/python3.10/asyncio/subprocess.py:134> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[_release_waiter(<Future pendi...ask_wakeup()]>)() at /usr/lib/python3.10/asyncio/tasks.py:387]>
