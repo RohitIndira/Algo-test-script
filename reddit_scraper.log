@@ -6616,3 +6616,221 @@
 2025-11-13 18:33:51,942 [INFO] [SCRAPE COMPLETE] r/Ethtrader - Collected 8 posts
 2025-11-13 18:33:51,943 [INFO] [SHUTDOWN] Cleanup complete
 2025-11-13 18:33:51,943 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] ================================================================================
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,561 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,562 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [INFO] ================================================================================
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,562 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,564 [INFO] ================================================================================
+2025-11-14 15:49:17,564 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,564 [INFO] ================================================================================
+2025-11-14 15:49:17,564 [INFO] ================================================================================
+2025-11-14 15:49:17,564 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,564 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,564 [INFO] ================================================================================
+2025-11-14 15:49:17,564 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,564 [INFO] ================================================================================
+2025-11-14 15:49:17,564 [INFO] Reddit Multi-Scraper Starting
+2025-11-14 15:49:17,564 [INFO] ================================================================================
+2025-11-14 15:49:17,564 [WARNING] [PROXY] Invalid PROXY format. Expected host:port:user:pass
+2025-11-14 15:49:17,849 [INFO] [CONFIG] Using subreddits from WORKER: Cryptocurrency
+2025-11-14 15:49:17,849 [INFO] [CONFIG] Using subreddits from WORKER: WallstreetBets
+2025-11-14 15:49:17,849 [INFO] [CONFIG] Worker ID: worker_9
+2025-11-14 15:49:17,849 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:17,849 [INFO] [CONFIG] Worker ID: worker_11
+2025-11-14 15:49:17,850 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:17,850 [INFO] [SCRAPE START] r/Cryptocurrency - Historical scrape (last 30 days)
+2025-11-14 15:49:17,850 [INFO] [SCRAPE START] r/WallstreetBets - Historical scrape (last 30 days)
+2025-11-14 15:49:17,857 [INFO] [CONFIG] Using subreddits from WORKER: Bittensor_
+2025-11-14 15:49:17,857 [INFO] [CONFIG] Using subreddits from WORKER: Polkadot
+2025-11-14 15:49:17,857 [INFO] [CONFIG] Using subreddits from WORKER: BitcoinCash
+2025-11-14 15:49:17,857 [INFO] [CONFIG] Worker ID: worker_5
+2025-11-14 15:49:17,857 [INFO] [CONFIG] Worker ID: worker_12
+2025-11-14 15:49:17,857 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:17,857 [INFO] [CONFIG] Worker ID: worker_4
+2025-11-14 15:49:17,857 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:17,857 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:17,857 [INFO] [SCRAPE START] r/Polkadot - Historical scrape (last 30 days)
+2025-11-14 15:49:17,858 [INFO] [SCRAPE START] r/Bittensor_ - Historical scrape (last 30 days)
+2025-11-14 15:49:17,858 [INFO] [SCRAPE START] r/BitcoinCash - Historical scrape (last 30 days)
+2025-11-14 15:49:17,939 [INFO] [CONFIG] Using subreddits from WORKER: Filecoin
+2025-11-14 15:49:17,939 [INFO] [CONFIG] Worker ID: worker_1
+2025-11-14 15:49:17,939 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:17,939 [INFO] [SCRAPE START] r/Filecoin - Historical scrape (last 30 days)
+2025-11-14 15:49:18,218 [INFO] [CONFIG] Using subreddits from WORKER: bitcoin
+2025-11-14 15:49:18,218 [INFO] [CONFIG] Worker ID: worker_2
+2025-11-14 15:49:18,218 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:18,219 [INFO] [SCRAPE START] r/bitcoin - Historical scrape (last 30 days)
+2025-11-14 15:49:18,615 [INFO] [CONFIG] Using subreddits from WORKER: Monero
+2025-11-14 15:49:18,616 [INFO] [CONFIG] Worker ID: worker_14
+2025-11-14 15:49:18,616 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:18,616 [INFO] [SCRAPE START] r/Monero - Historical scrape (last 30 days)
+2025-11-14 15:49:18,623 [INFO] [CONFIG] Using subreddits from WORKER: Ethtrader
+2025-11-14 15:49:18,623 [INFO] [CONFIG] Worker ID: worker_7
+2025-11-14 15:49:18,623 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:18,623 [INFO] [SCRAPE START] r/Ethtrader - Historical scrape (last 30 days)
+2025-11-14 15:49:18,629 [INFO] [CONFIG] Using subreddits from WORKER: Solana
+2025-11-14 15:49:18,629 [INFO] [CONFIG] Worker ID: worker_10
+2025-11-14 15:49:18,629 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:18,630 [INFO] [SCRAPE START] r/Solana - Historical scrape (last 30 days)
+2025-11-14 15:49:18,632 [INFO] [CONFIG] Using subreddits from WORKER: EthereumClassic
+2025-11-14 15:49:18,632 [INFO] [CONFIG] Worker ID: worker_8
+2025-11-14 15:49:18,632 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:18,632 [INFO] [SCRAPE START] r/EthereumClassic - Historical scrape (last 30 days)
+2025-11-14 15:49:18,672 [INFO] [CONFIG] Using subreddits from WORKER: Btc
+2025-11-14 15:49:18,672 [INFO] [CONFIG] Worker ID: worker_6
+2025-11-14 15:49:18,672 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:18,672 [INFO] [CONFIG] Using subreddits from WORKER: Cryptomarkets
+2025-11-14 15:49:18,672 [INFO] [SCRAPE START] r/Btc - Historical scrape (last 30 days)
+2025-11-14 15:49:18,672 [INFO] [CONFIG] Worker ID: worker_13
+2025-11-14 15:49:18,672 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:18,672 [INFO] [SCRAPE START] r/Cryptomarkets - Historical scrape (last 30 days)
+2025-11-14 15:49:18,825 [INFO] [CONFIG] Using subreddits from WORKER: bittensor_
+2025-11-14 15:49:18,826 [INFO] [CONFIG] Worker ID: worker_3
+2025-11-14 15:49:18,826 [INFO] [PHASE 1] Starting historical scrape (last 30 days)
+2025-11-14 15:49:18,826 [INFO] [SCRAPE START] r/bittensor_ - Historical scrape (last 30 days)
+2025-11-14 15:49:20,217 [INFO] [RATE UPDATE] remaining=977.0, resets_in=40.0s
+2025-11-14 15:49:20,275 [INFO] [RATE UPDATE] remaining=973.0, resets_in=40.0s
+2025-11-14 15:49:20,380 [INFO] [RATE UPDATE] remaining=982.0, resets_in=40.0s
+2025-11-14 15:49:20,454 [INFO] [RATE UPDATE] remaining=971.0, resets_in=41.0s
+2025-11-14 15:49:20,615 [INFO] [RATE UPDATE] remaining=976.0, resets_in=39.0s
+2025-11-14 15:49:20,616 [INFO] [r/Filecoin] POST 1: Back to being a shitcoin... (8 comments)
+2025-11-14 15:49:20,727 [INFO] [RATE UPDATE] remaining=972.0, resets_in=40.0s
+2025-11-14 15:49:20,828 [INFO] [RATE UPDATE] remaining=972.0, resets_in=39.0s
+2025-11-14 15:49:20,829 [INFO] [r/Bittensor_] POST 1: Const: What's Bittensor?... (0 comments)
+2025-11-14 15:49:20,888 [INFO] [RATE UPDATE] remaining=972.0, resets_in=40.0s
+2025-11-14 15:49:20,923 [INFO] [RATE UPDATE] remaining=982.0, resets_in=40.0s
+2025-11-14 15:49:20,928 [INFO] [RATE UPDATE] remaining=981.0, resets_in=39.0s
+2025-11-14 15:49:20,930 [INFO] [r/bitcoin] POST 1: Which technical analysis (TA) indicators do you find most re... (0 comments)
+2025-11-14 15:49:20,993 [INFO] [RATE UPDATE] remaining=972.0, resets_in=40.0s
+2025-11-14 15:49:21,205 [INFO] [RATE UPDATE] remaining=970.0, resets_in=39.0s
+2025-11-14 15:49:21,208 [INFO] [r/Cryptocurrency] POST 1: Aerodrome devs unveil new protocol, token in bid to dethrone... (2 comments)
+2025-11-14 15:49:21,225 [INFO] [RATE UPDATE] remaining=968.0, resets_in=41.0s
+2025-11-14 15:49:21,475 [INFO] [RATE UPDATE] remaining=981.0, resets_in=38.0s
+2025-11-14 15:49:21,477 [INFO] [r/bittensor_] POST 1: Const: What's Bittensor?... (0 comments)
+2025-11-14 15:49:21,488 [INFO] [RATE UPDATE] remaining=971.0, resets_in=38.0s
+2025-11-14 15:49:21,491 [INFO] [r/EthereumClassic] POST 1: Ethereum Classic Vision — Why Sovereignty Matters Now More T... (3 comments)
+2025-11-14 15:49:21,646 [INFO] [RATE UPDATE] remaining=977.0, resets_in=39.0s
+2025-11-14 15:49:21,647 [INFO] [RATE UPDATE] remaining=971.0, resets_in=38.0s
+2025-11-14 15:49:21,649 [INFO] [r/Monero] POST 1: Friday Monero Market Thread - November 14, 2025... (0 comments)
+2025-11-14 15:49:21,759 [INFO] [RATE UPDATE] remaining=979.0, resets_in=40.0s
+2025-11-14 15:49:21,783 [INFO] [RATE UPDATE] remaining=971.0, resets_in=38.0s
+2025-11-14 15:49:21,815 [INFO] [RATE UPDATE] remaining=980.0, resets_in=40.0s
+2025-11-14 15:49:21,822 [INFO] [RATE UPDATE] remaining=967.0, resets_in=38.0s
+2025-11-14 15:49:21,823 [INFO] [r/BitcoinCash] POST 1: Badger Tokens and Badger NFTs (GP Shorts)... (1 comments)
+2025-11-14 15:49:22,022 [INFO] [RATE UPDATE] remaining=972.0, resets_in=40.0s
+2025-11-14 15:49:22,329 [INFO] [RATE UPDATE] remaining=970.0, resets_in=37.0s
+2025-11-14 15:49:22,332 [INFO] [r/Ethtrader] POST 1: A malicious "Safery: Ethereum wallet" extension stealing see... (11 comments)
+2025-11-14 15:49:22,531 [INFO] [RATE UPDATE] remaining=978.0, resets_in=37.0s
+2025-11-14 15:49:22,535 [INFO] [r/Solana] POST 1: Seeker pre order new payment due?... (8 comments)
+2025-11-14 15:49:22,776 [INFO] [RATE UPDATE] remaining=971.0, resets_in=37.0s
+2025-11-14 15:49:22,778 [INFO] [r/Btc] POST 1: 2025 is a Red Candle!?... (0 comments)
+2025-11-14 15:49:22,865 [INFO] [RATE UPDATE] remaining=978.0, resets_in=38.0s
+2025-11-14 15:49:22,881 [INFO] [RATE UPDATE] remaining=979.0, resets_in=37.0s
+2025-11-14 15:49:23,176 [INFO] [r/Cryptomarkets] POST 1: $5k to $25k last 2 weeks. Outperformed the market, but now I... (0 comments)
+2025-11-14 15:49:23,214 [INFO] [RATE UPDATE] remaining=971.0, resets_in=37.0s
+2025-11-14 15:49:23,320 [INFO] [RATE UPDATE] remaining=976.0, resets_in=36.0s
+2025-11-14 15:49:23,341 [INFO] [r/WallstreetBets] POST 1: WSB degens I could use your take on this... (15 comments)
+2025-11-14 15:49:23,568 [INFO] [r/Bittensor_] POST 2: BitTensor Is About to Shock Everyone (Nobody’s Ready for Thi... (3 comments)
+2025-11-14 15:49:23,753 [INFO] [RATE UPDATE] remaining=977.0, resets_in=36.0s
+2025-11-14 15:49:23,756 [INFO] [r/Polkadot] POST 1: Gain a clear understanding of the ELVES protocol in under th... (0 comments)
+2025-11-14 15:49:24,697 [INFO] [RATE UPDATE] remaining=975.0, resets_in=35.0s
+2025-11-14 15:49:24,698 [INFO] [r/Filecoin] POST 2: Filecoin 25% Token Burn?... (8 comments)
+2025-11-14 15:49:25,011 [INFO] [RATE UPDATE] remaining=969.0, resets_in=35.0s
+2025-11-14 15:49:25,012 [INFO] [r/Cryptocurrency] POST 2: Cash App Revolutionizes Payment Experience with 11 Major Upd... (2 comments)
+2025-11-14 15:49:25,182 [INFO] [SCRAPE DONE] r/EthereumClassic reached 30-day cutoff (2025-10-05)
+2025-11-14 15:49:25,183 [INFO] [SAVE] 1 posts → reddit_data_EthereumClassic.json
+2025-11-14 15:49:25,183 [INFO] [SCRAPE COMPLETE] r/EthereumClassic - Collected 1 posts
+2025-11-14 15:49:25,183 [INFO] [PHASE 1] Historical scrape complete
+2025-11-14 15:49:25,184 [INFO] [PHASE 2] Starting live streaming mode
+2025-11-14 15:49:25,184 [INFO] [STREAM START] r/EthereumClassic - Live streaming mode
+2025-11-14 15:49:25,184 [INFO] [STREAM] Loaded existing data from reddit_data_EthereumClassic.json
+2025-11-14 15:49:25,702 [INFO] [RATE UPDATE] remaining=977.0, resets_in=34.0s
+2025-11-14 15:49:25,706 [INFO] [r/Solana] POST 2: The Future on Spending is on Solana 💜... (5 comments)
+2025-11-14 15:49:26,016 [INFO] [RATE UPDATE] remaining=980.0, resets_in=34.0s
+2025-11-14 15:49:26,021 [INFO] [r/bitcoin] POST 2: Exodus wallet help... (10 comments)
+2025-11-14 15:49:26,079 [INFO] [RATE UPDATE] remaining=980.0, resets_in=34.0s
+2025-11-14 15:49:26,082 [INFO] [r/bittensor_] POST 2: BitTensor Is About to Shock Everyone (Nobody’s Ready for Thi... (3 comments)
+2025-11-14 15:49:26,143 [INFO] [RATE UPDATE] remaining=970.0, resets_in=34.0s
+2025-11-14 15:49:26,151 [INFO] [r/Btc] POST 2: Bitcoin, Gold, or Fiat for Your Savings Vehicle? Which one c... (1 comments)
+2025-11-14 15:49:26,349 [INFO] [SAVE] 1 posts → reddit_data_Polkadot.json
+2025-11-14 15:49:26,349 [INFO] [SAVE] 1 posts → reddit_data_Monero.json
+2025-11-14 15:49:26,350 [INFO] [SAVE] 1 posts → reddit_data_Cryptomarkets.json
+2025-11-14 15:49:26,350 [INFO] [SCRAPE COMPLETE] r/Polkadot - Collected 1 posts
+2025-11-14 15:49:26,350 [INFO] [SCRAPE COMPLETE] r/Monero - Collected 1 posts
+2025-11-14 15:49:26,350 [INFO] [SAVE] 1 posts → reddit_data_BitcoinCash.json
+2025-11-14 15:49:26,350 [INFO] [SCRAPE COMPLETE] r/Cryptomarkets - Collected 1 posts
+2025-11-14 15:49:26,350 [INFO] [SAVE] 2 posts → reddit_data_Btc.json
+2025-11-14 15:49:26,350 [INFO] [SAVE] 2 posts → reddit_data_Cryptocurrency.json
+2025-11-14 15:49:26,350 [INFO] [SCRAPE COMPLETE] r/BitcoinCash - Collected 1 posts
+2025-11-14 15:49:26,350 [INFO] [SCRAPE COMPLETE] r/Btc - Collected 2 posts
+2025-11-14 15:49:26,350 [INFO] [SAVE] 2 posts → reddit_data_bittensor_.json
+2025-11-14 15:49:26,350 [INFO] [SAVE] 2 posts → reddit_data_Bittensor_.json
+2025-11-14 15:49:26,350 [INFO] [SCRAPE COMPLETE] r/Cryptocurrency - Collected 2 posts
+2025-11-14 15:49:26,350 [INFO] [SAVE] 1 posts → reddit_data_EthereumClassic.json
+2025-11-14 15:49:26,350 [INFO] [SCRAPE COMPLETE] r/bittensor_ - Collected 2 posts
+2025-11-14 15:49:26,350 [INFO] [SCRAPE COMPLETE] r/Bittensor_ - Collected 2 posts
+2025-11-14 15:49:26,350 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,350 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,350 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,350 [INFO] [STREAM END] r/EthereumClassic
+2025-11-14 15:49:26,350 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,350 [INFO] [SAVE] 1 posts → reddit_data_Ethtrader.json
+2025-11-14 15:49:26,350 [INFO] [SAVE] 2 posts → reddit_data_Solana.json
+2025-11-14 15:49:26,350 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,350 [INFO] [SAVE] 2 posts → reddit_data_bitcoin.json
+2025-11-14 15:49:26,351 [INFO] [SCRAPE COMPLETE] r/Ethtrader - Collected 1 posts
+2025-11-14 15:49:26,351 [INFO] [SCRAPE COMPLETE] r/Solana - Collected 2 posts
+2025-11-14 15:49:26,351 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,351 [INFO] [SCRAPE COMPLETE] r/bitcoin - Collected 2 posts
+2025-11-14 15:49:26,351 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,351 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,351 [INFO] [SAVE] 2 posts → reddit_data_Filecoin.json
+2025-11-14 15:49:26,351 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,351 [INFO] [SCRAPE COMPLETE] r/Filecoin - Collected 2 posts
+2025-11-14 15:49:26,351 [INFO] [SAVE] 1 posts → reddit_data_WallstreetBets.json
+2025-11-14 15:49:26,351 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,351 [INFO] [SCRAPE COMPLETE] r/WallstreetBets - Collected 1 posts
+2025-11-14 15:49:26,351 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,351 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,351 [INFO] [SHUTDOWN] Cleanup complete
+2025-11-14 15:49:26,352 [INFO] [SHUTDOWN] Cleanup complete

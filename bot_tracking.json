@@ -1,0 +1,449 @@
+{
+  "timestamp": "2025-11-18T16:27:36.975838",
+  "manager_info": {
+    "manager_start_time": "2025-11-18T16:26:46.506624",
+    "total_posts": 0,
+    "total_comments": 19,
+    "total_upvotes": 0,
+    "total_errors": 0
+  },
+  "accounts": {
+    "BeautifulNew30": {
+      "username": "BeautifulNew30",
+      "total_posts": 0,
+      "total_comments": 0,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": null,
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 0,
+      "rate_limit": {
+        "remaining": 979.0,
+        "reset_in_seconds": 142.74387788772583,
+        "last_update": "2025-11-18T16:26:50.719758",
+        "used": 21.0
+      }
+    },
+    "Gold-Patience-343": {
+      "username": "Gold-Patience-343",
+      "total_posts": 0,
+      "total_comments": 0,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": null,
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 0,
+      "rate_limit": {
+        "remaining": 988.0,
+        "reset_in_seconds": 142.5296335220337,
+        "last_update": "2025-11-18T16:26:50.505540",
+        "used": 12.0
+      }
+    },
+    "Adorable_Sample3963": {
+      "username": "Adorable_Sample3963",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:50.525160",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 981.0,
+        "reset_in_seconds": 142.5489912033081,
+        "last_update": "2025-11-18T16:26:50.524919",
+        "used": 19.0
+      }
+    },
+    "Negative_Ad_6955": {
+      "username": "Negative_Ad_6955",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:51.207422",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 976.0,
+        "reset_in_seconds": 142.33230996131897,
+        "last_update": "2025-11-18T16:27:30.308258",
+        "used": 24.0
+      }
+    },
+    "Beneficial_Throat977": {
+      "username": "Beneficial_Throat977",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:50.557299",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 989.0,
+        "reset_in_seconds": 142.5812225341797,
+        "last_update": "2025-11-18T16:26:50.557189",
+        "used": 11.0
+      }
+    },
+    "Timely_Revolution951": {
+      "username": "Timely_Revolution951",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:50.547846",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 983.0,
+        "reset_in_seconds": 142.571613073349,
+        "last_update": "2025-11-18T16:26:50.547598",
+        "used": 17.0
+      }
+    },
+    "Tight_Pick8870": {
+      "username": "Tight_Pick8870",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:51.290707",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 986.0,
+        "reset_in_seconds": 142.87061977386475,
+        "last_update": "2025-11-18T16:27:36.846627",
+        "used": 14.0
+      }
+    },
+    "DepartureVarious8576": {
+      "username": "DepartureVarious8576",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:51.076868",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 984.0,
+        "reset_in_seconds": 142.91513061523438,
+        "last_update": "2025-11-18T16:27:27.891154",
+        "used": 16.0
+      }
+    },
+    "Federal-Goat-5341": {
+      "username": "Federal-Goat-5341",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:50.437352",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 994.0,
+        "reset_in_seconds": 142.28412055969238,
+        "last_update": "2025-11-18T16:27:28.260163",
+        "used": 6.0
+      }
+    },
+    "ClearCommercial5742": {
+      "username": "ClearCommercial5742",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:50.638473",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 994.0,
+        "reset_in_seconds": 142.57640385627747,
+        "last_update": "2025-11-18T16:27:27.552467",
+        "used": 6.0
+      }
+    },
+    "extremecurve928": {
+      "username": "extremecurve928",
+      "total_posts": 0,
+      "total_comments": 0,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": null,
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 0,
+      "rate_limit": {
+        "remaining": 997.0,
+        "reset_in_seconds": 143.06396985054016,
+        "last_update": "2025-11-18T16:26:51.040044",
+        "used": 3.0
+      }
+    },
+    "fabiobebber": {
+      "username": "fabiobebber",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:51.967226",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 996.0,
+        "reset_in_seconds": 143.5961983203888,
+        "last_update": "2025-11-18T16:27:36.572296",
+        "used": 4.0
+      }
+    },
+    "SuperGalaxyRumble": {
+      "username": "SuperGalaxyRumble",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:50.901275",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 994.0,
+        "reset_in_seconds": 142.97854232788086,
+        "last_update": "2025-11-18T16:27:24.954673",
+        "used": 6.0
+      }
+    },
+    "Consistent-Friend166": {
+      "username": "Consistent-Friend166",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:51.318694",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 981.0,
+        "reset_in_seconds": 143.34230017662048,
+        "last_update": "2025-11-18T16:26:51.318448",
+        "used": 19.0
+      }
+    },
+    "Joelby-1993": {
+      "username": "Joelby-1993",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:50.515441",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 986.0,
+        "reset_in_seconds": 143.71369671821594,
+        "last_update": "2025-11-18T16:27:36.689862",
+        "used": 14.0
+      }
+    },
+    "HayaAlm": {
+      "username": "HayaAlm",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:50.471864",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 994.0,
+        "reset_in_seconds": 142.29342555999756,
+        "last_update": "2025-11-18T16:27:28.269611",
+        "used": 6.0
+      }
+    },
+    "MrClown23": {
+      "username": "MrClown23",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:50.624980",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 994.0,
+        "reset_in_seconds": 142.8540861606598,
+        "last_update": "2025-11-18T16:27:18.830293",
+        "used": 6.0
+      }
+    },
+    "randomerlight1": {
+      "username": "randomerlight1",
+      "total_posts": 0,
+      "total_comments": 0,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": null,
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 0,
+      "rate_limit": {
+        "remaining": 997.0,
+        "reset_in_seconds": 142.6775712966919,
+        "last_update": "2025-11-18T16:26:51.653790",
+        "used": 3.0
+      }
+    },
+    "gchan7127": {
+      "username": "gchan7127",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:50.565585",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 994.0,
+        "reset_in_seconds": 142.91457152366638,
+        "last_update": "2025-11-18T16:27:27.890804",
+        "used": 6.0
+      }
+    },
+    "ZarcosLaBita": {
+      "username": "ZarcosLaBita",
+      "total_posts": 0,
+      "total_comments": 0,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": null,
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 0,
+      "rate_limit": {
+        "remaining": 997.0,
+        "reset_in_seconds": 142.43857884407043,
+        "last_update": "2025-11-18T16:26:50.414827",
+        "used": 3.0
+      }
+    },
+    "recskak": {
+      "username": "recskak",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:50.592854",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 958.0,
+        "reset_in_seconds": 144.0865285396576,
+        "last_update": "2025-11-18T16:27:36.062793",
+        "used": 42.0
+      }
+    },
+    "Macetheace420": {
+      "username": "Macetheace420",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:51.833764",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 997.0,
+        "reset_in_seconds": 142.85731983184814,
+        "last_update": "2025-11-18T16:26:51.833603",
+        "used": 3.0
+      }
+    },
+    "thebigbluecanoe": {
+      "username": "thebigbluecanoe",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 0,
+      "last_action": "2025-11-18T16:26:51.370893",
+      "status": "active",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 997.0,
+        "reset_in_seconds": 143.39408493041992,
+        "last_update": "2025-11-18T16:26:51.370393",
+        "used": 3.0
+      }
+    },
+    "Stone-Rose9898": {
+      "username": "Stone-Rose9898",
+      "total_posts": 0,
+      "total_comments": 1,
+      "total_upvotes": 0,
+      "total_downvotes": 0,
+      "errors": 1,
+      "last_action": "2025-11-18T16:26:51.740982",
+      "status": "error",
+      "posts_last_hour": 0,
+      "comments_last_hour": 1,
+      "rate_limit": {
+        "remaining": 994.0,
+        "reset_in_seconds": 142.9614245891571,
+        "last_update": "2025-11-18T16:27:30.937751",
+        "used": 6.0
+      }
+    }
+  },
+  "configuration": {
+    "total_accounts": 24,
+    "total_subreddits": 14,
+    "cross_account_engagement": true
+  }
+}

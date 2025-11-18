@@ -1,0 +1,78 @@
+2025-11-14 15:57:59,273 [INFO] ================================================================================
+2025-11-14 15:57:59,273 [INFO] 24/7 REDDIT STREAMING BOT - STARTING
+2025-11-14 15:57:59,273 [INFO] ================================================================================
+2025-11-14 15:57:59,273 [INFO] [CONFIG] Loaded 14 subreddits from scraping_config.json
+2025-11-14 15:57:59,273 [INFO] [CONFIG] Monitoring 14 subreddits:
+2025-11-14 15:57:59,273 [INFO]   - r/bittensor_
+2025-11-14 15:57:59,273 [INFO]   - r/bitcoin
+2025-11-14 15:57:59,273 [INFO]   - r/BitcoinCash
+2025-11-14 15:57:59,273 [INFO]   - r/Bittensor_
+2025-11-14 15:57:59,273 [INFO]   - r/Btc
+2025-11-14 15:57:59,273 [INFO]   - r/Cryptocurrency
+2025-11-14 15:57:59,273 [INFO]   - r/Cryptomarkets
+2025-11-14 15:57:59,273 [INFO]   - r/EthereumClassic
+2025-11-14 15:57:59,273 [INFO]   - r/Ethtrader
+2025-11-14 15:57:59,273 [INFO]   - r/Filecoin
+2025-11-14 15:57:59,273 [INFO]   - r/Monero
+2025-11-14 15:57:59,273 [INFO]   - r/Polkadot
+2025-11-14 15:57:59,273 [INFO]   - r/Solana
+2025-11-14 15:57:59,273 [INFO]   - r/WallstreetBets
+2025-11-14 15:57:59,273 [INFO] [AUTH] Using Reddit account: BeautifulNew30
+2025-11-14 15:57:59,273 [INFO] [STATUS] Starting infinite streaming loop...
+2025-11-14 15:57:59,274 [INFO] [INFO] Press Ctrl+C to stop gracefully
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/bittensor_
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/bitcoin
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/BitcoinCash
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Bittensor_
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Btc
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Cryptocurrency
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Cryptomarkets
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/EthereumClassic
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Ethtrader
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Filecoin
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Monero
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Polkadot
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/Solana
+2025-11-14 15:57:59,274 [INFO] [MONITOR] Starting 24/7 monitoring for r/WallstreetBets
+2025-11-14 15:57:59,274 [INFO] [STREAM POSTS] Starting for r/bittensor_
+2025-11-14 15:57:59,276 [INFO] [STREAM COMMENTS] Starting for r/bittensor_
+2025-11-14 15:57:59,277 [INFO] [STREAM POSTS] Starting for r/bitcoin
+2025-11-14 15:57:59,278 [INFO] [STREAM COMMENTS] Starting for r/bitcoin
+2025-11-14 15:57:59,278 [INFO] [STREAM POSTS] Starting for r/BitcoinCash
+2025-11-14 15:57:59,278 [INFO] [STREAM COMMENTS] Starting for r/BitcoinCash
+2025-11-14 15:57:59,279 [INFO] [STREAM POSTS] Starting for r/Bittensor_
+2025-11-14 15:57:59,279 [INFO] [STREAM COMMENTS] Starting for r/Bittensor_
+2025-11-14 15:57:59,280 [INFO] [STREAM POSTS] Starting for r/Btc
+2025-11-14 15:57:59,280 [INFO] [STREAM COMMENTS] Starting for r/Btc
+2025-11-14 15:57:59,280 [INFO] [STREAM POSTS] Starting for r/Cryptocurrency
+2025-11-14 15:57:59,281 [INFO] [STREAM COMMENTS] Starting for r/Cryptocurrency
+2025-11-14 15:57:59,281 [INFO] [STREAM POSTS] Starting for r/Cryptomarkets
+2025-11-14 15:57:59,281 [INFO] [STREAM COMMENTS] Starting for r/Cryptomarkets
+2025-11-14 15:57:59,282 [INFO] [STREAM POSTS] Starting for r/EthereumClassic
+2025-11-14 15:57:59,282 [INFO] [STREAM COMMENTS] Starting for r/EthereumClassic
+2025-11-14 15:57:59,283 [INFO] [STREAM POSTS] Starting for r/Ethtrader
+2025-11-14 15:57:59,283 [INFO] [STREAM COMMENTS] Starting for r/Ethtrader
+2025-11-14 15:57:59,284 [INFO] [STREAM POSTS] Starting for r/Filecoin
+2025-11-14 15:57:59,284 [INFO] [STREAM COMMENTS] Starting for r/Filecoin
+2025-11-14 15:57:59,284 [INFO] [STREAM POSTS] Starting for r/Monero
+2025-11-14 15:57:59,285 [INFO] [STREAM COMMENTS] Starting for r/Monero
+2025-11-14 15:57:59,285 [INFO] [STREAM POSTS] Starting for r/Polkadot
+2025-11-14 15:57:59,285 [INFO] [STREAM COMMENTS] Starting for r/Polkadot
+2025-11-14 15:57:59,286 [INFO] [STREAM POSTS] Starting for r/Solana
+2025-11-14 15:57:59,286 [INFO] [STREAM COMMENTS] Starting for r/Solana
+2025-11-14 15:57:59,286 [INFO] [STREAM POSTS] Starting for r/WallstreetBets
+2025-11-14 15:57:59,287 [INFO] [STREAM COMMENTS] Starting for r/WallstreetBets
+2025-11-14 15:58:13,445 [INFO] [RATE STATS] Requests: 100, Remaining: 732.0, Resets in: 107.0s
+2025-11-14 15:58:46,680 [INFO] [RATE STATS] Requests: 200, Remaining: 635.0, Resets in: 74.0s
+2025-11-14 15:59:03,073 [INFO] [RATE STATS] Requests: 300, Remaining: 537.0, Resets in: 58.0s
+2025-11-14 15:59:29,818 [INFO] [RATE STATS] Requests: 400, Remaining: 430.0, Resets in: 30.0s
+2025-11-14 15:59:33,170 [INFO] [SAVE] WallstreetBets: 0 posts, 10 comments → stream_data_WallstreetBets.json
+2025-11-14 15:59:49,382 [INFO] [RATE STATS] Requests: 500, Remaining: 330.0, Resets in: 11.0s
+2025-11-14 16:00:33,537 [INFO] [RATE STATS] Requests: 600, Remaining: 933.0, Resets in: 567.0s
+2025-11-14 16:00:48,674 [INFO] [POST] r/Polkadot: While everyone’s eyes are on Buenos Aires and the updates co... (Total: 1)
+2025-11-14 16:00:51,338 [INFO] [SAVE] WallstreetBets: 0 posts, 20 comments → stream_data_WallstreetBets.json
+2025-11-14 16:01:22,524 [INFO] [POST] r/Cryptocurrency: Bitcoin price slips toward $97K as spot BTC ETFs record seco... (Total: 1)
+2025-11-14 16:01:26,591 [INFO] [RATE STATS] Requests: 700, Remaining: 833.0, Resets in: 514.0s
+2025-11-14 16:01:47,599 [INFO] [SAVE] WallstreetBets: 0 posts, 30 comments → stream_data_WallstreetBets.json
+2025-11-14 16:02:15,105 [INFO] [SHUTDOWN] Saving final data...
+2025-11-14 16:02:15,106 [INFO] [SHUTDOWN] Cleanup complete. Goodbye!

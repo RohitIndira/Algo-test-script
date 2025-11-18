@@ -1,0 +1,87 @@
+2025-11-18 16:16:31,548 [INFO] ✅ Loaded account: BeautifulNew30
+2025-11-18 16:16:31,548 [INFO] ✅ Loaded 500 proxies from proxy.txt
+2025-11-18 16:16:31,548 [INFO] ================================================================================
+2025-11-18 16:16:31,548 [INFO] 🚀 PROXY ROTATION TEST STARTED
+2025-11-18 16:16:31,548 [INFO] Account: BeautifulNew30
+2025-11-18 16:16:31,548 [INFO] Proxies: 500
+2025-11-18 16:16:31,548 [INFO] Subreddits: test, CryptoMoonShots, SatoshiStreetBets, altcoin
+2025-11-18 16:16:31,548 [INFO] Duration: 24 hours
+2025-11-18 16:16:31,548 [INFO] ================================================================================
+2025-11-18 16:16:31,680 [ERROR] ❌ Comment failed: error with request http://5.249.176.154:5432:uae2k:ddfivl8d
+2025-11-18 16:16:31,681 [INFO] ================================================================================
+2025-11-18 16:16:31,681 [INFO] 📊 PROGRESS REPORT
+2025-11-18 16:16:31,681 [INFO] Total Comments: 0
+2025-11-18 16:16:31,681 [INFO] Total Errors: 1
+2025-11-18 16:16:31,681 [INFO] Success Rate: 0.0%
+2025-11-18 16:16:31,682 [INFO] Comments/Hour: 0.0
+2025-11-18 16:16:31,682 [INFO] Elapsed: 0.00 hours
+2025-11-18 16:16:31,682 [INFO] Working Proxies: 0/500
+2025-11-18 16:16:31,682 [INFO] Proxy Success Rate: 0.0%
+2025-11-18 16:16:31,682 [INFO] ================================================================================
+2025-11-18 16:17:14,378 [ERROR] Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x725ce9437640>
+2025-11-18 16:17:33,548 [INFO] ✅ Loaded account: BeautifulNew30
+2025-11-18 16:17:33,549 [INFO] ✅ Loaded 500 proxies from proxy.txt
+2025-11-18 16:17:33,549 [INFO] ================================================================================
+2025-11-18 16:17:33,549 [INFO] 🚀 PROXY ROTATION TEST STARTED
+2025-11-18 16:17:33,549 [INFO] Account: BeautifulNew30
+2025-11-18 16:17:33,549 [INFO] Proxies: 500
+2025-11-18 16:17:33,549 [INFO] Subreddits: test, CryptoMoonShots, SatoshiStreetBets, altcoin
+2025-11-18 16:17:33,549 [INFO] Duration: 24 hours
+2025-11-18 16:17:33,549 [INFO] ================================================================================
+2025-11-18 16:17:37,595 [INFO] [TRACKER] Database initialized: bot_activity.db
+2025-11-18 16:17:37,601 [INFO] ✅ [1] Commented on r/SatoshiStreetBets: 'Give me trading analysis on MANA coin...' | Proxy: http://5.249.176.154:5432
+2025-11-18 16:18:14,800 [ERROR] ❌ Comment failed: RATELIMIT: "Looks like you've been doing that a lot. Take a break for 9 minutes before trying again." on field 'ratelimit'
+2025-11-18 16:18:58,865 [ERROR] ❌ Comment failed: RATELIMIT: "Looks like you've been doing that a lot. Take a break for 8 minutes before trying again." on field 'ratelimit'
+2025-11-18 16:19:05,932 [ERROR] Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7395cfd52e90>
+2025-11-18 16:19:05,932 [ERROR] Unclosed connector
+connections: ['[(<aiohttp.client_proto.ResponseHandler object at 0x7395cfba2140>, 23604.011758744)]']
+connector: <aiohttp.connector.TCPConnector object at 0x7395cfd37ac0>
+2025-11-18 16:22:50,260 [INFO] ✅ Loaded account: BeautifulNew30
+2025-11-18 16:22:50,260 [INFO] ✅ Loaded 500 proxies from proxy.txt
+2025-11-18 16:22:50,260 [INFO] ================================================================================
+2025-11-18 16:22:50,260 [INFO] 🚀 PROXY ROTATION TEST STARTED
+2025-11-18 16:22:50,260 [INFO] Account: BeautifulNew30
+2025-11-18 16:22:50,260 [INFO] Proxies: 500
+2025-11-18 16:22:50,260 [INFO] Subreddits: test, CryptoMoonShots, SatoshiStreetBets, altcoin
+2025-11-18 16:22:50,260 [INFO] Duration: 24 hours
+2025-11-18 16:22:50,260 [INFO] ================================================================================
+2025-11-18 16:22:54,107 [ERROR] ❌ Comment failed: RATELIMIT: "Looks like you've been doing that a lot. Take a break for 4 minutes before trying again." on field 'ratelimit'
+2025-11-18 16:22:54,108 [INFO] ================================================================================
+2025-11-18 16:22:54,108 [INFO] 📊 PROGRESS REPORT
+2025-11-18 16:22:54,108 [INFO] Total Comments: 0
+2025-11-18 16:22:54,108 [INFO] Total Errors: 1
+2025-11-18 16:22:54,108 [INFO] Success Rate: 0.0%
+2025-11-18 16:22:54,108 [INFO] Comments/Hour: 0.0
+2025-11-18 16:22:54,108 [INFO] Elapsed: 0.00 hours
+2025-11-18 16:22:54,108 [INFO] Working Proxies: 0/500
+2025-11-18 16:22:54,108 [INFO] Proxy Success Rate: 0.0%
+2025-11-18 16:22:54,108 [INFO] ================================================================================
+2025-11-18 16:23:21,038 [ERROR] Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x7d6770b3bd30>
+2025-11-18 16:23:21,038 [ERROR] Unclosed connector
+connections: ['[(<aiohttp.client_proto.ResponseHandler object at 0x7d6770b8b5e0>, 23839.254670877)]']
+connector: <aiohttp.connector.TCPConnector object at 0x7d6770b3bb20>
+2025-11-18 16:25:07,484 [INFO] ✅ Loaded account: BeautifulNew30
+2025-11-18 16:25:07,484 [INFO] ✅ Loaded 500 proxies from proxy.txt
+2025-11-18 16:25:07,484 [INFO] ================================================================================
+2025-11-18 16:25:07,484 [INFO] 🚀 PROXY ROTATION TEST STARTED
+2025-11-18 16:25:07,484 [INFO] Account: BeautifulNew30
+2025-11-18 16:25:07,484 [INFO] Proxies: 500
+2025-11-18 16:25:07,484 [INFO] Subreddits: test, CryptoMoonShots, SatoshiStreetBets, altcoin
+2025-11-18 16:25:07,484 [INFO] Duration: 24 hours
+2025-11-18 16:25:07,484 [INFO] ================================================================================
+2025-11-18 16:25:10,869 [ERROR] ❌ Comment failed: RATELIMIT: "Looks like you've been doing that a lot. Take a break for 2 minutes before trying again." on field 'ratelimit'
+2025-11-18 16:25:10,869 [INFO] ================================================================================
+2025-11-18 16:25:10,869 [INFO] 📊 PROGRESS REPORT
+2025-11-18 16:25:10,869 [INFO] Total Comments: 0
+2025-11-18 16:25:10,869 [INFO] Total Errors: 1
+2025-11-18 16:25:10,869 [INFO] Success Rate: 0.0%
+2025-11-18 16:25:10,869 [INFO] Comments/Hour: 0.0
+2025-11-18 16:25:10,869 [INFO] Elapsed: 0.00 hours
+2025-11-18 16:25:10,869 [INFO] Working Proxies: 0/500
+2025-11-18 16:25:10,869 [INFO] Proxy Success Rate: 0.0%
+2025-11-18 16:25:10,869 [INFO] ================================================================================
+2025-11-18 16:25:46,969 [ERROR] Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x79d0c61a50f0>

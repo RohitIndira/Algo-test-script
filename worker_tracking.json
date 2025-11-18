@@ -1,7 +1,7 @@
 {
-  "timestamp": "2025-11-13T18:33:52.043395",
+  "timestamp": "2025-11-14T15:49:26.427516",
   "manager_info": {
-    "manager_start_time": "2025-11-13T18:33:18.211829",
+    "manager_start_time": "2025-11-14T15:49:17.278641",
     "total_workers_spawned": 14,
     "total_replacements": 0,
     "total_job_rotations": 0,
@@ -16,11 +16,11 @@
         "Filecoin"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.212928",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228185",
-      "process_pid": 658869,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.287399",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304660",
+      "process_pid": 219258,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -29,14 +29,14 @@
       "worker_id": "worker_2",
       "account_username": "Gold-Patience-343",
       "subreddits": [
-        "WallstreetBets"
+        "bitcoin"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.213529",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228190",
-      "process_pid": 658871,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.288078",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304665",
+      "process_pid": 219260,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -48,11 +48,11 @@
         "bittensor_"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.214112",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228193",
-      "process_pid": 658873,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.288605",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304668",
+      "process_pid": 219262,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -61,14 +61,14 @@
       "worker_id": "worker_4",
       "account_username": "Negative_Ad_6955",
       "subreddits": [
-        "bitcoin"
+        "BitcoinCash"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.214711",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228196",
-      "process_pid": 658875,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.289110",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304672",
+      "process_pid": 219264,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -77,14 +77,14 @@
       "worker_id": "worker_5",
       "account_username": "Beneficial_Throat977",
       "subreddits": [
-        "EthereumClassic"
+        "Polkadot"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.215347",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228199",
-      "process_pid": 658877,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.289581",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304673",
+      "process_pid": 219266,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -93,14 +93,14 @@
       "worker_id": "worker_6",
       "account_username": "Timely_Revolution951",
       "subreddits": [
-        "Cryptomarkets"
+        "Btc"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.216103",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228202",
-      "process_pid": 658879,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.289989",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304675",
+      "process_pid": 219268,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -109,14 +109,14 @@
       "worker_id": "worker_7",
       "account_username": "Tight_Pick8870",
       "subreddits": [
-        "Polkadot"
+        "Ethtrader"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.216774",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228204",
-      "process_pid": 658881,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.290425",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304677",
+      "process_pid": 219270,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -125,14 +125,14 @@
       "worker_id": "worker_8",
       "account_username": "DepartureVarious8576",
       "subreddits": [
-        "Bittensor_"
+        "EthereumClassic"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.217599",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228207",
-      "process_pid": 658883,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.290916",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304679",
+      "process_pid": 219272,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -141,14 +141,14 @@
       "worker_id": "worker_9",
       "account_username": "Federal-Goat-5341",
       "subreddits": [
-        "BitcoinCash"
+        "Cryptocurrency"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.218440",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228210",
-      "process_pid": 658885,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.291479",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304680",
+      "process_pid": 219274,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -157,14 +157,14 @@
       "worker_id": "worker_10",
       "account_username": "ClearCommercial5742",
       "subreddits": [
-        "Monero"
+        "Solana"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.219244",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228212",
-      "process_pid": 658887,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.292338",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304682",
+      "process_pid": 219276,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -173,14 +173,14 @@
       "worker_id": "worker_11",
       "account_username": "extremecurve928",
       "subreddits": [
-        "Cryptocurrency"
+        "WallstreetBets"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.220247",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228215",
-      "process_pid": 658889,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.293410",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304684",
+      "process_pid": 219278,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -189,14 +189,14 @@
       "worker_id": "worker_12",
       "account_username": "fabiobebber",
       "subreddits": [
-        "Ethtrader"
+        "Bittensor_"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.221469",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228218",
-      "process_pid": 658891,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.294831",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304686",
+      "process_pid": 219280,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -205,14 +205,14 @@
       "worker_id": "worker_13",
       "account_username": "SuperGalaxyRumble",
       "subreddits": [
-        "Solana"
+        "Cryptomarkets"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.222567",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228220",
-      "process_pid": 658893,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.296046",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304688",
+      "process_pid": 219282,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
@@ -221,14 +221,14 @@
       "worker_id": "worker_14",
       "account_username": "Consistent-Friend166",
       "subreddits": [
-        "Btc"
+        "Monero"
       ],
       "status": "stopped",
-      "start_time": "2025-11-13T18:33:18.223758",
-      "uptime_minutes": 0.56,
-      "last_health_check": "2025-11-13T18:33:48.228223",
-      "process_pid": 658895,
-      "total_runtime_minutes": 0.56,
+      "start_time": "2025-11-14T15:49:17.299227",
+      "uptime_minutes": 0.15,
+      "last_health_check": "2025-11-14T15:49:17.304690",
+      "process_pid": 219284,
+      "total_runtime_minutes": 0.15,
       "errors_count": 0,
       "last_error": null,
       "assigned_subreddits_count": 1
