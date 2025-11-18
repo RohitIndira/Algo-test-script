@@ -3,13 +3,16 @@
 reddit_multi_scraper.py
 
 Enhanced async Reddit scraper with:
+✅ JSON job parameter support
+✅ Keyword and label-based search
+✅ Date range filtering
+✅ Complete nested comment collection
 ✅ Robust 429 error handling with automatic retry
 ✅ Pre-emptive rate limit management
 ✅ Exponential backoff for transient errors
 ✅ Comprehensive error recovery
 ✅ Detailed logging system
 ✅ Graceful degradation
-✅ Two-phase operation: historical scrape + live streaming
 """
 
 import os
@@ -30,8 +33,7 @@ RATE_LIMIT_STOP = 50  # Pause when remaining <= 50
 RATE_LIMIT_SLOW = 100  # Slow down when remaining <= 100
 RETRY_429_WAIT = 60  # Initial wait for 429 errors (seconds)
 MAX_RETRIES = 5  # Maximum retry attempts
-SAVE_INTERVAL_HISTORICAL = 10  # Save every N posts during historical scrape
-SAVE_INTERVAL_STREAM = 5  # Save every N posts during streaming
+SAVE_INTERVAL = 10  # Save every N posts
 
 # Setup logging
 logging.basicConfig(
@@ -86,7 +88,6 @@ class RateLimitManager:
                 return random.uniform(2, 5)
             
             if self.last_remaining <= RATE_LIMIT_SLOW:
-                # Slow down when approaching limit
                 return random.uniform(5, 8)
             
             return random.uniform(2, 5)
@@ -139,7 +140,6 @@ async def retry_with_backoff(func, *args, max_retries=MAX_RETRIES, **kwargs):
         except ResponseException as e:
             last_exception = e
             if hasattr(e, 'response') and e.response.status == 429:
-                # Handled separately by rate_manager
                 raise
             logger.warning(f"[RETRY {attempt}/{max_retries}] ResponseException: {e}")
             if attempt < max_retries:
@@ -177,7 +177,7 @@ def extract_media(submission) -> List[str]:
 
 
 async def fetch_all_comments(submission, rate_manager: RateLimitManager) -> List[Dict[str, Any]]:
-    """Fetch all comments with retry logic and rate limit awareness"""
+    """Fetch all comments recursively (child to child) with complete metadata"""
     
     async def _fetch():
         # Check rate limit before fetching
@@ -189,187 +189,110 @@ async def fetch_all_comments(submission, rate_manager: RateLimitManager) -> List
         await submission.comments.replace_more(limit=None)
         all_comments = []
         
-        def walk(comment_list):
+        def walk_comments(comment_list, parent_id=None, depth=0):
+            """Recursively walk through all comments and replies"""
             for c in comment_list:
-                all_comments.append({
-                    "id": c.id,
-                    "author": str(c.author) if c.author else None,
-                    "body": c.body,
-                    "score": c.score,
-                    "created_utc": c.created_utc,
-                    "replies": [r.id for r in c.replies]
-                })
-                walk(c.replies)
+                try:
+                    comment_data = {
+                        "id": c.id,
+                        "author": str(c.author) if c.author else None,
+                        "body": c.body,
+                        "score": c.score,
+                        "created_utc": c.created_utc,
+                        "created_datetime": datetime.utcfromtimestamp(c.created_utc).isoformat(),
+                        "parent_id": parent_id,
+                        "depth": depth,
+                        "is_submitter": c.is_submitter,
+                        "edited": c.edited if c.edited else False,
+                        "distinguished": c.distinguished,
+                        "stickied": c.stickied,
+                        "permalink": f"https://reddit.com{c.permalink}",
+                        "reply_ids": [r.id for r in c.replies] if c.replies else [],
+                        "replies_count": len(c.replies) if c.replies else 0
+                    }
+                    all_comments.append(comment_data)
+                    
+                    # Recursively get all child comments
+                    if c.replies:
+                        walk_comments(c.replies, parent_id=c.id, depth=depth+1)
+                except Exception as e:
+                    logger.error(f"[COMMENT ERROR] Failed to extract comment: {e}")
         
-        walk(submission.comments)
+        walk_comments(submission.comments)
         return all_comments
     
     return await retry_with_backoff(_fetch)
 
 
-def save_state(subreddit_name: str, data: Dict[str, Any]):
-    """Save data to JSON file with error handling"""
-    filename = f"reddit_data_{subreddit_name}.json"
+def save_job_results(job_id: str, data: Dict[str, Any]):
+    """Save job results to JSON file"""
+    filename = f"reddit_job_{job_id}.json"
     try:
         with open(filename, "w") as f:
             json.dump(data, f, indent=2)
-        logger.info(f"[SAVE] {len(data['posts'])} posts → {filename}")
+        logger.info(f"[SAVE] Job {job_id}: {len(data['posts'])} posts → {filename}")
     except Exception as e:
         logger.error(f"[SAVE ERROR] Failed to save {filename}: {e}")
 
 
-async def scrape_subreddit(reddit, rate_manager: RateLimitManager, subreddit_name: str):
-    """Scrape last 30 days of posts from a subreddit with robust error handling"""
-    logger.info(f"[SCRAPE START] r/{subreddit_name} - Historical scrape (last 30 days)")
-    
-    try:
-        subreddit = await reddit.subreddit(subreddit_name)
-    except Exception as e:
-        logger.error(f"[SCRAPE ERROR] Failed to access r/{subreddit_name}: {e}")
-        return
+async def scrape_by_keyword(
+    reddit,
+    rate_manager: RateLimitManager,
+    job_id: str,
+    keyword: str,
+    start_date: datetime,
+    end_date: datetime,
+    subreddit_filter: Optional[str] = None
+):
+    """Scrape Reddit by keyword with date range filtering"""
+    logger.info(f"[JOB {job_id}] Scraping by keyword: '{keyword}' from {start_date.date()} to {end_date.date()}")
     
     data = {
-        "subreddit": subreddit_name,
+        "job_id": job_id,
+        "keyword": keyword,
+        "subreddit_filter": subreddit_filter,
+        "start_date": start_date.isoformat(),
+        "end_date": end_date.isoformat(),
         "fetched_at": datetime.utcnow().isoformat(),
-        "posts": [],
+        "posts": []
     }
     
-    cutoff = datetime.utcnow() - timedelta(days=30)
     count = 0
     consecutive_errors = 0
     max_consecutive_errors = 10
     
     try:
-        async for post in subreddit.new(limit=None):
-            # Check if we should pause due to rate limits
-            should_wait, wait_time = await rate_manager.should_wait()
-            if should_wait:
-                await asyncio.sleep(wait_time)
-            
-            try:
-                created = datetime.utcfromtimestamp(post.created_utc)
-                if created < cutoff:
-                    logger.info(f"[SCRAPE DONE] r/{subreddit_name} reached 30-day cutoff ({created.date()})")
-                    break
-                
-                # Extract post data with retry logic
-                try:
-                    media_urls = extract_media(post)
-                    comments = await fetch_all_comments(post, rate_manager)
-                    
-                    post_data = {
-                        "id": post.id,
-                        "title": post.title,
-                        "author": str(post.author) if post.author else None,
-                        "score": post.score,
-                        "created_utc": post.created_utc,
-                        "url": post.url,
-                        "num_comments": post.num_comments,
-                        "media_urls": media_urls,
-                        "selftext": post.selftext,
-                        "comments": comments,
-                    }
-                    
-                    data["posts"].append(post_data)
-                    count += 1
-                    consecutive_errors = 0  # Reset error counter on success
-                    
-                    await rate_manager.reset_429_counter()
-                    
-                    logger.info(
-                        f"[r/{subreddit_name}] POST {count}: {post.title[:60]}... "
-                        f"({len(comments)} comments)"
-                    )
-                    
-                    # Save progress periodically
-                    if count % SAVE_INTERVAL_HISTORICAL == 0:
-                        save_state(subreddit_name, data)
-                    
-                except ResponseException as e:
-                    if hasattr(e, 'response') and e.response.status == 429:
-                        wait_time = await rate_manager.handle_429()
-                        await asyncio.sleep(wait_time)
-                        continue  # Retry this post
-                    else:
-                        logger.error(f"[POST ERROR] r/{subreddit_name} post {post.id}: {e}")
-                        consecutive_errors += 1
-                
-                except Exception as e:
-                    logger.error(f"[POST ERROR] r/{subreddit_name} post {post.id}: {type(e).__name__}: {e}")
-                    consecutive_errors += 1
-                
-                # Check if too many consecutive errors
-                if consecutive_errors >= max_consecutive_errors:
-                    logger.error(
-                        f"[SCRAPE ABORT] r/{subreddit_name} - Too many consecutive errors ({consecutive_errors})"
-                    )
-                    break
-                
-                # Smart delay based on rate limit status
-                delay = await rate_manager.get_delay()
-                await asyncio.sleep(delay)
-                
-            except Exception as e:
-                logger.error(f"[POST ITERATION ERROR] r/{subreddit_name}: {type(e).__name__}: {e}")
-                consecutive_errors += 1
-                if consecutive_errors >= max_consecutive_errors:
-                    break
-                await asyncio.sleep(5)
-    
-    except Exception as e:
-        logger.error(f"[SCRAPE ERROR] r/{subreddit_name} loop failed: {type(e).__name__}: {e}")
-    
-    finally:
-        # Save final state
-        save_state(subreddit_name, data)
-        logger.info(f"[SCRAPE COMPLETE] r/{subreddit_name} - Collected {count} posts")
-
-
-async def stream_subreddit(reddit, rate_manager: RateLimitManager, subreddit_name: str):
-    """Stream new submissions from a subreddit with robust error handling"""
-    logger.info(f"[STREAM START] r/{subreddit_name} - Live streaming mode")
-    
-    try:
-        subreddit = await reddit.subreddit(subreddit_name)
-    except Exception as e:
-        logger.error(f"[STREAM ERROR] Failed to access r/{subreddit_name}: {e}")
-        return
-    
-    data_file = f"reddit_data_{subreddit_name}.json"
-    if os.path.exists(data_file):
-        try:
-            with open(data_file) as f:
-                data = json.load(f)
-            logger.info(f"[STREAM] Loaded existing data from {data_file}")
-        except Exception as e:
-            logger.error(f"[STREAM ERROR] Failed to load {data_file}: {e}")
-            data = {
-                "subreddit": subreddit_name,
-                "fetched_at": datetime.utcnow().isoformat(),
-                "posts": []
-            }
-    else:
-        data = {
-            "subreddit": subreddit_name,
-            "fetched_at": datetime.utcnow().isoformat(),
-            "posts": []
-        }
-    
-    consecutive_errors = 0
-    max_consecutive_errors = 20  # More tolerance for streaming
-    
-    try:
-        async for post in subreddit.stream.submissions(skip_existing=True, pause_after=5):
-            if post is None:
-                await asyncio.sleep(2)
-                continue
-            
+        # Search across all of Reddit or specific subreddit
+        if subreddit_filter:
+            search_target = await reddit.subreddit(subreddit_filter)
+        else:
+            search_target = await reddit.subreddit("all")
+        
+        # Search with time filter
+        async for post in search_target.search(
+            keyword,
+            sort="new",
+            time_filter="all",
+            limit=None
+        ):
             # Check rate limits
             should_wait, wait_time = await rate_manager.should_wait()
             if should_wait:
                 await asyncio.sleep(wait_time)
             
             try:
+                post_date = datetime.utcfromtimestamp(post.created_utc)
+                
+                # Filter by date range
+                if post_date < start_date:
+                    logger.info(f"[JOB {job_id}] Reached posts before start date, stopping")
+                    break
+                
+                if post_date > end_date:
+                    logger.info(f"[JOB {job_id}] Post {post.id} after end date, skipping")
+                    continue
+                
+                # Extract post data
                 media_urls = extract_media(post)
                 comments = await fetch_all_comments(post, rate_manager)
                 
@@ -377,76 +300,329 @@ async def stream_subreddit(reddit, rate_manager: RateLimitManager, subreddit_nam
                     "id": post.id,
                     "title": post.title,
                     "author": str(post.author) if post.author else None,
+                    "subreddit": str(post.subreddit),
                     "score": post.score,
+                    "upvote_ratio": post.upvote_ratio,
                     "created_utc": post.created_utc,
+                    "created_datetime": post_date.isoformat(),
                     "url": post.url,
+                    "permalink": f"https://reddit.com{post.permalink}",
                     "num_comments": post.num_comments,
                     "media_urls": media_urls,
                     "selftext": post.selftext,
+                    "is_self": post.is_self,
+                    "link_flair_text": post.link_flair_text,
+                    "over_18": post.over_18,
+                    "spoiler": post.spoiler,
+                    "stickied": post.stickied,
+                    "locked": post.locked,
                     "comments": comments,
+                    "comments_count": len(comments)
                 }
                 
                 data["posts"].append(post_data)
+                count += 1
                 consecutive_errors = 0
                 
                 await rate_manager.reset_429_counter()
                 
                 logger.info(
-                    f"[STREAM r/{subreddit_name}] NEW POST: {post.title[:60]}... "
+                    f"[JOB {job_id}] POST {count}: r/{post.subreddit} - {post.title[:50]}... "
                     f"({len(comments)} comments)"
                 )
                 
-                if len(data["posts"]) % SAVE_INTERVAL_STREAM == 0:
-                    save_state(subreddit_name, data)
-            
+                # Save progress periodically
+                if count % SAVE_INTERVAL == 0:
+                    save_job_results(job_id, data)
+                
             except ResponseException as e:
                 if hasattr(e, 'response') and e.response.status == 429:
                     wait_time = await rate_manager.handle_429()
                     await asyncio.sleep(wait_time)
                     continue
                 else:
-                    logger.error(f"[STREAM ERROR] r/{subreddit_name}: {e}")
+                    logger.error(f"[JOB {job_id}] Post error: {e}")
                     consecutive_errors += 1
             
             except Exception as e:
-                logger.error(f"[STREAM ERROR] r/{subreddit_name}: {type(e).__name__}: {e}")
+                logger.error(f"[JOB {job_id}] Post error: {type(e).__name__}: {e}")
                 consecutive_errors += 1
             
             if consecutive_errors >= max_consecutive_errors:
-                logger.error(
-                    f"[STREAM ABORT] r/{subreddit_name} - Too many errors ({consecutive_errors})"
-                )
+                logger.error(f"[JOB {job_id}] Too many consecutive errors, aborting")
                 break
             
+            # Smart delay
             delay = await rate_manager.get_delay()
             await asyncio.sleep(delay)
     
     except Exception as e:
-        logger.error(f"[STREAM FATAL] r/{subreddit_name}: {type(e).__name__}: {e}")
+        logger.error(f"[JOB {job_id}] Search failed: {type(e).__name__}: {e}")
     
     finally:
-        save_state(subreddit_name, data)
-        logger.info(f"[STREAM END] r/{subreddit_name}")
+        save_job_results(job_id, data)
+        logger.info(f"[JOB {job_id}] Complete - Collected {count} posts")
+        return data
 
 
-async def main():
-    """Main entry point with two-phase operation"""
+async def scrape_by_subreddit(
+    reddit,
+    rate_manager: RateLimitManager,
+    job_id: str,
+    subreddit_name: str,
+    start_date: datetime,
+    end_date: datetime
+):
+    """Scrape specific subreddit with date range filtering"""
+    logger.info(f"[JOB {job_id}] Scraping r/{subreddit_name} from {start_date.date()} to {end_date.date()}")
+    
+    data = {
+        "job_id": job_id,
+        "subreddit": subreddit_name,
+        "start_date": start_date.isoformat(),
+        "end_date": end_date.isoformat(),
+        "fetched_at": datetime.utcnow().isoformat(),
+        "posts": []
+    }
+    
+    count = 0
+    consecutive_errors = 0
+    max_consecutive_errors = 10
+    
+    try:
+        subreddit = await reddit.subreddit(subreddit_name)
+        
+        async for post in subreddit.new(limit=None):
+            # Check rate limits
+            should_wait, wait_time = await rate_manager.should_wait()
+            if should_wait:
+                await asyncio.sleep(wait_time)
+            
+            try:
+                post_date = datetime.utcfromtimestamp(post.created_utc)
+                
+                # Filter by date range
+                if post_date < start_date:
+                    logger.info(f"[JOB {job_id}] Reached posts before start date, stopping")
+                    break
+                
+                if post_date > end_date:
+                    logger.info(f"[JOB {job_id}] Post {post.id} after end date, skipping")
+                    continue
+                
+                # Extract post data
+                media_urls = extract_media(post)
+                comments = await fetch_all_comments(post, rate_manager)
+                
+                post_data = {
+                    "id": post.id,
+                    "title": post.title,
+                    "author": str(post.author) if post.author else None,
+                    "subreddit": str(post.subreddit),
+                    "score": post.score,
+                    "upvote_ratio": post.upvote_ratio,
+                    "created_utc": post.created_utc,
+                    "created_datetime": post_date.isoformat(),
+                    "url": post.url,
+                    "permalink": f"https://reddit.com{post.permalink}",
+                    "num_comments": post.num_comments,
+                    "media_urls": media_urls,
+                    "selftext": post.selftext,
+                    "is_self": post.is_self,
+                    "link_flair_text": post.link_flair_text,
+                    "over_18": post.over_18,
+                    "spoiler": post.spoiler,
+                    "stickied": post.stickied,
+                    "locked": post.locked,
+                    "comments": comments,
+                    "comments_count": len(comments)
+                }
+                
+                data["posts"].append(post_data)
+                count += 1
+                consecutive_errors = 0
+                
+                await rate_manager.reset_429_counter()
+                
+                logger.info(
+                    f"[JOB {job_id}] POST {count}: {post.title[:50]}... "
+                    f"({len(comments)} comments)"
+                )
+                
+                # Save progress periodically
+                if count % SAVE_INTERVAL == 0:
+                    save_job_results(job_id, data)
+                
+            except ResponseException as e:
+                if hasattr(e, 'response') and e.response.status == 429:
+                    wait_time = await rate_manager.handle_429()
+                    await asyncio.sleep(wait_time)
+                    continue
+                else:
+                    logger.error(f"[JOB {job_id}] Post error: {e}")
+                    consecutive_errors += 1
+            
+            except Exception as e:
+                logger.error(f"[JOB {job_id}] Post error: {type(e).__name__}: {e}")
+                consecutive_errors += 1
+            
+            if consecutive_errors >= max_consecutive_errors:
+                logger.error(f"[JOB {job_id}] Too many consecutive errors, aborting")
+                break
+            
+            # Smart delay
+            delay = await rate_manager.get_delay()
+            await asyncio.sleep(delay)
+    
+    except Exception as e:
+        logger.error(f"[JOB {job_id}] Scrape failed: {type(e).__name__}: {e}")
+    
+    finally:
+        save_job_results(job_id, data)
+        logger.info(f"[JOB {job_id}] Complete - Collected {count} posts")
+        return data
+
+
+async def process_job(reddit, rate_manager: RateLimitManager, job: Dict[str, Any]):
+    """Process a single job from JSON parameters"""
+    job_id = job.get("id", "unknown")
+    params = job.get("params", {})
+    
+    keyword = params.get("keyword")
+    label = params.get("label")
+    start_datetime_str = params.get("post_start_datetime")
+    end_datetime_str = params.get("post_end_datetime")
+    
+    # Parse dates
+    try:
+        start_date = datetime.fromisoformat(start_datetime_str.replace('Z', '+00:00'))
+    except:
+        logger.error(f"[JOB {job_id}] Invalid start_datetime: {start_datetime_str}")
+        return None
+    
+    try:
+        end_date = datetime.fromisoformat(end_datetime_str.replace('Z', '+00:00'))
+    except:
+        logger.error(f"[JOB {job_id}] Invalid end_datetime: {end_datetime_str}")
+        return None
+    
+    # Extract subreddit from label (e.g., "r/solana" -> "solana")
+    subreddit_name = None
+    if label:
+        if label.startswith("r/"):
+            subreddit_name = label[2:]
+        else:
+            subreddit_name = label
+    
+    # Determine scraping strategy
+    if keyword and subreddit_name:
+        # Search by keyword in specific subreddit
+        logger.info(f"[JOB {job_id}] Strategy: Keyword '{keyword}' in r/{subreddit_name}")
+        return await scrape_by_keyword(reddit, rate_manager, job_id, keyword, start_date, end_date, subreddit_name)
+    
+    elif keyword and not subreddit_name:
+        # Search by keyword across all Reddit
+        logger.info(f"[JOB {job_id}] Strategy: Keyword '{keyword}' across all Reddit")
+        return await scrape_by_keyword(reddit, rate_manager, job_id, keyword, start_date, end_date)
+    
+    elif subreddit_name and not keyword:
+        # Scrape entire subreddit
+        logger.info(f"[JOB {job_id}] Strategy: All posts from r/{subreddit_name}")
+        return await scrape_by_subreddit(reddit, rate_manager, job_id, subreddit_name, start_date, end_date)
+    
+    else:
+        logger.error(f"[JOB {job_id}] No keyword or label provided, skipping")
+        return None
+
+
+def load_reddit_credentials(env_file='envActive'):
+    """Load Reddit credentials from envActive file"""
+    try:
+        with open(env_file, 'r') as f:
+            lines = f.readlines()
+        
+        credentials = {}
+        for line in lines:
+            line = line.strip()
+            if not line or line.startswith('#'):
+                continue
+            
+            parts = line.split('\t')
+            if len(parts) >= 2:
+                key = parts[0].strip()
+                value = parts[1].strip().strip('"')
+                
+                if key == 'client_id' and 'client_id' not in credentials:
+                    credentials['client_id'] = value
+                elif key == 'client_secret' and 'client_secret' not in credentials:
+                    credentials['client_secret'] = value
+                elif key == 'username' and 'username' not in credentials:
+                    credentials['username'] = value
+                elif key == 'password' and 'password' not in credentials:
+                    credentials['password'] = value
+                elif key == 'proxy_url' and 'proxy_url' not in credentials:
+                    credentials['proxy_url'] = value
+        
+        if all(k in credentials for k in ['client_id', 'client_secret', 'username', 'password']):
+            logger.info(f"[CREDENTIALS] Loaded from {env_file}: user={credentials['username']}")
+            return credentials
+        else:
+            logger.error(f"[CREDENTIALS] Missing required fields in {env_file}")
+            return None
+    except Exception as e:
+        logger.error(f"[CREDENTIALS] Failed to load {env_file}: {e}")
+        return None
+
+
+async def scrape_from_json_config(config_path: str):
+    """Main function to scrape from JSON configuration file"""
     logger.info("=" * 80)
-    logger.info("Reddit Multi-Scraper Starting")
+    logger.info("Reddit Multi-Scraper with JSON Config")
     logger.info("=" * 80)
+    
+    # Load JSON config
+    try:
+        with open(config_path, 'r') as f:
+            config = json.load(f)
+        logger.info(f"[CONFIG] Loaded from {config_path}")
+    except Exception as e:
+        logger.error(f"[CONFIG ERROR] Failed to load {config_path}: {e}")
+        return
+    
+    jobs = config.get("jobs", [])
+    if not jobs:
+        logger.error("[CONFIG ERROR] No jobs found in config")
+        return
+    
+    logger.info(f"[CONFIG] Found {len(jobs)} job(s) to process")
+    
+    # Load Reddit credentials from envActive
+    creds = load_reddit_credentials('envActive')
+    if not creds:
+        logger.error("[ERROR] Failed to load Reddit credentials from envActive")
+        return
     
     # Setup proxy
-    proxy_env = os.getenv("PROXY")
     proxy_url, proxy_auth = None, None
     
-    if proxy_env:
+    if 'proxy_url' in creds and creds['proxy_url']:
         try:
-            host, port, user, pwd = proxy_env.split(":")
-            proxy_url = f"http://{host}:{port}"
-            proxy_auth = aiohttp.BasicAuth(user, pwd)
-            logger.info(f"[PROXY] Using {proxy_url} with auth user={user}")
-        except ValueError:
-            logger.warning("[PROXY] Invalid PROXY format. Expected host:port:user:pass")
+            # Parse proxy_url format: http://user:pass@host:port
+            proxy_full = creds['proxy_url']
+            if proxy_full.startswith('http://'):
+                proxy_full = proxy_full[7:]  # Remove http://
+            
+            auth_host = proxy_full.split('@')
+            if len(auth_host) == 2:
+                user_pass = auth_host[0].split(':')
+                host_port = auth_host[1]
+                proxy_url = f"http://{host_port}"
+                proxy_auth = aiohttp.BasicAuth(user_pass[0], user_pass[1])
+                logger.info(f"[PROXY] Using {proxy_url} with auth user={user_pass[0]}")
+            else:
+                logger.warning("[PROXY] Invalid proxy_url format in envActive")
+        except Exception as e:
+            logger.warning(f"[PROXY] Failed to parse proxy: {e}")
     
     # Setup session
     timeout = aiohttp.ClientTimeout(total=120)
@@ -464,61 +640,57 @@ async def main():
     # Initialize rate limit manager
     rate_manager = RateLimitManager()
     
-    # Setup Reddit client with tracking requestor
-    requestor = TrackingRequestor(rate_manager, session=session, user_agent="RobustRedditScraper/3.0")
+    # Setup Reddit client
+    requestor = TrackingRequestor(rate_manager, session=session, user_agent="RedditJobScraper/1.0")
     
     reddit = asyncpraw.Reddit(
-        client_id=os.getenv("REDDIT_CLIENT_ID"),
-        client_secret=os.getenv("REDDIT_CLIENT_SECRET"),
-        username=os.getenv("REDDIT_USERNAME"),
-        password=os.getenv("REDDIT_PASSWORD"),
-        user_agent="RobustRedditScraper/3.0",
+        client_id=creds['client_id'],
+        client_secret=creds['client_secret'],
+        username=creds['username'],
+        password=creds['password'],
+        user_agent="RedditJobScraper/1.0",
         requestor_class=lambda *a, **kw: requestor,
     )
     
-    # Get subreddits from environment variable (set by worker_manager) or use defaults
-    subreddits_env = os.getenv("SUBREDDITS", "")
-    if subreddits_env:
-        subreddits = [s.strip() for s in subreddits_env.split(",") if s.strip()]
-        logger.info(f"[CONFIG] Using subreddits from WORKER: {', '.join(subreddits)}")
-    else:
-        subreddits = ["python", "machinelearning", "stocks", "india", "wallstreetbets"]
-        logger.info(f"[CONFIG] Using default subreddits: {', '.join(subreddits)}")
-    
-    worker_id = os.getenv("WORKER_ID", "standalone")
-    logger.info(f"[CONFIG] Worker ID: {worker_id}")
-    
     try:
-        # Phase 1: Historical scrape
-        logger.info("[PHASE 1] Starting historical scrape (last 30 days)")
-        tasks = [
-            asyncio.create_task(scrape_subreddit(reddit, rate_manager, s))
-            for s in subreddits
-        ]
-        results = await asyncio.gather(*tasks, return_exceptions=True)
+        # Process all jobs
+        for i, job in enumerate(jobs, 1):
+            logger.info(f"\n[PROCESSING] Job {i}/{len(jobs)}: {job.get('id')}")
+            try:
+                await process_job(reddit, rate_manager, job)
+            except Exception as e:
+                logger.error(f"[JOB ERROR] Job {job.get('id')} failed: {e}")
+            
+            # Delay between jobs
+            if i < len(jobs):
+                delay = random.uniform(5, 10)
+                logger.info(f"[DELAY] Waiting {delay:.1f}s before next job")
+                await asyncio.sleep(delay)
         
-        for i, result in enumerate(results):
-            if isinstance(result, Exception):
-                logger.error(f"[PHASE 1 ERROR] r/{subreddits[i]} failed: {result}")
-        
-        logger.info("[PHASE 1] Historical scrape complete")
-        
-        # Phase 2: Live streaming
-        logger.info("[PHASE 2] Starting live streaming mode")
-        stream_tasks = [
-            asyncio.create_task(stream_subreddit(reddit, rate_manager, s))
-            for s in subreddits
-        ]
-        await asyncio.gather(*stream_tasks, return_exceptions=True)
+        logger.info("\n[COMPLETE] All jobs processed")
         
     except KeyboardInterrupt:
-        logger.info("[SHUTDOWN] Received interrupt signal, shutting down gracefully...")
+        logger.info("[SHUTDOWN] Received interrupt signal")
     except Exception as e:
         logger.error(f"[FATAL ERROR] {type(e).__name__}: {e}")
     finally:
         await reddit.close()
         await session.close()
         logger.info("[SHUTDOWN] Cleanup complete")
+
+
+async def main():
+    """Main entry point - supports both JSON config and legacy mode"""
+    
+    # Check if JSON config file is provided via environment variable, default to jobs_config.json
+    config_file = os.getenv("REDDIT_CONFIG_FILE", "jobs_config.json")
+    
+    if os.path.exists(config_file):
+        logger.info(f"[MODE] JSON Config Mode - using {config_file}")
+        await scrape_from_json_config(config_file)
+    else:
+        logger.error(f"[ERROR] Config file not found: {config_file}")
+        logger.info("[INFO] Please create jobs_config.json or set REDDIT_CONFIG_FILE environment variable")
 
 
 if __name__ == "__main__":

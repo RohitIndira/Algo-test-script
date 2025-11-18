@@ -1,0 +1,15 @@
+{
+    "jobs": [
+        {
+            "id": "test-solana-1",
+            "weight": 1.0,
+            "params": {
+                "keyword": "solana",
+                "platform": "reddit",
+                "label": "r/solana",
+                "post_start_datetime": "2025-11-01T00:00:00Z",
+                "post_end_datetime": "2025-11-18T23:59:59Z"
+            }
+        }
+    ]
+}
