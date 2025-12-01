@@ -28,6 +28,15 @@ import logging
 from typing import Optional, Dict, Any, List
 import time
 
+# Import pagination manager
+try:
+    from pagination_manager import PaginationManager
+    PAGINATION_AVAILABLE = True
+except ImportError:
+    logger.warning("[PAGINATION] pagination_manager.py not found, pagination disabled")
+    PAGINATION_AVAILABLE = False
+    PaginationManager = None
+
 # Configuration
 RATE_LIMIT_STOP = 50  # Pause when remaining <= 50
 RATE_LIMIT_SLOW = 100  # Slow down when remaining <= 100
@@ -484,7 +493,7 @@ async def scrape_by_subreddit(
 
 
 async def process_job(reddit, rate_manager: RateLimitManager, job: Dict[str, Any]):
-    """Process a single job from JSON parameters"""
+    """Process a single job from JSON parameters with enhanced priority logic"""
     job_id = job.get("id", "unknown")
     params = job.get("params", {})
     
@@ -493,18 +502,26 @@ async def process_job(reddit, rate_manager: RateLimitManager, job: Dict[str, Any
     start_datetime_str = params.get("post_start_datetime")
     end_datetime_str = params.get("post_end_datetime")
     
-    # Parse dates
-    try:
-        start_date = datetime.fromisoformat(start_datetime_str.replace('Z', '+00:00'))
-    except:
-        logger.error(f"[JOB {job_id}] Invalid start_datetime: {start_datetime_str}")
-        return None
+    # Handle null dates - default to last 30 days
+    if not start_datetime_str or start_datetime_str is None:
+        start_date = datetime.utcnow() - timedelta(days=30)
+        logger.info(f"[JOB {job_id}] start_datetime is null, using last 30 days: {start_date.date()}")
+    else:
+        try:
+            start_date = datetime.fromisoformat(start_datetime_str.replace('Z', '+00:00'))
+        except Exception as e:
+            logger.error(f"[JOB {job_id}] Invalid start_datetime: {start_datetime_str}, using last 30 days")
+            start_date = datetime.utcnow() - timedelta(days=30)
     
-    try:
-        end_date = datetime.fromisoformat(end_datetime_str.replace('Z', '+00:00'))
-    except:
-        logger.error(f"[JOB {job_id}] Invalid end_datetime: {end_datetime_str}")
-        return None
+    if not end_datetime_str or end_datetime_str is None:
+        end_date = datetime.utcnow()
+        logger.info(f"[JOB {job_id}] end_datetime is null, using current time: {end_date.date()}")
+    else:
+        try:
+            end_date = datetime.fromisoformat(end_datetime_str.replace('Z', '+00:00'))
+        except Exception as e:
+            logger.error(f"[JOB {job_id}] Invalid end_datetime: {end_datetime_str}, using current time")
+            end_date = datetime.utcnow()
     
     # Extract subreddit from label (e.g., "r/solana" -> "solana")
     subreddit_name = None
@@ -514,21 +531,63 @@ async def process_job(reddit, rate_manager: RateLimitManager, job: Dict[str, Any
         else:
             subreddit_name = label
     
-    # Determine scraping strategy
-    if keyword and subreddit_name:
-        # Search by keyword in specific subreddit
-        logger.info(f"[JOB {job_id}] Strategy: Keyword '{keyword}' in r/{subreddit_name}")
-        return await scrape_by_keyword(reddit, rate_manager, job_id, keyword, start_date, end_date, subreddit_name)
+    logger.info(f"[JOB {job_id}] Configuration: label='{label}', keyword='{keyword}', dates={start_date.date()} to {end_date.date()}")
     
+    # PRIORITY SCRAPING LOGIC:
+    # 1. First: Scrape by label (subreddit) if exists
+    # 2. Second: Scrape by label + keyword if both exist
+    # 3. Third: Scrape by keyword only if no label
+    
+    all_results = []
+    
+    # Priority 1: Scrape by LABEL only (get all posts from subreddit)
+    if subreddit_name and not keyword:
+        logger.info(f"[JOB {job_id}] PRIORITY 1: Scraping all posts from r/{subreddit_name}")
+        result = await scrape_by_subreddit(reddit, rate_manager, job_id, subreddit_name, start_date, end_date)
+        if result:
+            all_results.append(result)
+        return result
+    
+    # Priority 2: Scrape by LABEL first, then LABEL + KEYWORD
+    elif subreddit_name and keyword:
+        logger.info(f"[JOB {job_id}] PRIORITY 2a: First scraping all posts from r/{subreddit_name}")
+        result1 = await scrape_by_subreddit(reddit, rate_manager, f"{job_id}_label", subreddit_name, start_date, end_date)
+        if result1:
+            all_results.append(result1)
+        
+        # Add delay between strategies
+        logger.info(f"[JOB {job_id}] Waiting 5s before keyword search...")
+        await asyncio.sleep(5)
+        
+        logger.info(f"[JOB {job_id}] PRIORITY 2b: Now searching keyword '{keyword}' in r/{subreddit_name}")
+        result2 = await scrape_by_keyword(reddit, rate_manager, f"{job_id}_label_keyword", keyword, start_date, end_date, subreddit_name)
+        if result2:
+            all_results.append(result2)
+        
+        # Combine results
+        combined = {
+            "job_id": job_id,
+            "strategy": "label_then_label+keyword",
+            "label": label,
+            "keyword": keyword,
+            "start_date": start_date.isoformat(),
+            "end_date": end_date.isoformat(),
+            "fetched_at": datetime.utcnow().isoformat(),
+            "label_only_posts": len(result1.get("posts", [])) if result1 else 0,
+            "label_keyword_posts": len(result2.get("posts", [])) if result2 else 0,
+            "total_posts": (len(result1.get("posts", [])) if result1 else 0) + (len(result2.get("posts", [])) if result2 else 0),
+            "results": all_results
+        }
+        save_job_results(job_id, combined)
+        return combined
+    
+    # Priority 3: Scrape by KEYWORD only (across all Reddit)
     elif keyword and not subreddit_name:
-        # Search by keyword across all Reddit
-        logger.info(f"[JOB {job_id}] Strategy: Keyword '{keyword}' across all Reddit")
-        return await scrape_by_keyword(reddit, rate_manager, job_id, keyword, start_date, end_date)
-    
-    elif subreddit_name and not keyword:
-        # Scrape entire subreddit
-        logger.info(f"[JOB {job_id}] Strategy: All posts from r/{subreddit_name}")
-        return await scrape_by_subreddit(reddit, rate_manager, job_id, subreddit_name, start_date, end_date)
+        logger.info(f"[JOB {job_id}] PRIORITY 3: Searching keyword '{keyword}' across all Reddit")
+        result = await scrape_by_keyword(reddit, rate_manager, job_id, keyword, start_date, end_date)
+        if result:
+            all_results.append(result)
+        return result
     
     else:
         logger.error(f"[JOB {job_id}] No keyword or label provided, skipping")
@@ -589,7 +648,12 @@ async def scrape_from_json_config(config_path: str):
         logger.error(f"[CONFIG ERROR] Failed to load {config_path}: {e}")
         return
     
-    jobs = config.get("jobs", [])
+    # Handle both list format and object with "jobs" key
+    if isinstance(config, list):
+        jobs = config
+    else:
+        jobs = config.get("jobs", [])
+    
     if not jobs:
         logger.error("[CONFIG ERROR] No jobs found in config")
         return
@@ -682,8 +746,8 @@ async def scrape_from_json_config(config_path: str):
 async def main():
     """Main entry point - supports both JSON config and legacy mode"""
     
-    # Check if JSON config file is provided via environment variable, default to jobs_config.json
-    config_file = os.getenv("REDDIT_CONFIG_FILE", "jobs_config.json")
+    # Check if JSON config file is provided via environment variable, default to scraping_config.json
+    config_file = os.getenv("REDDIT_CONFIG_FILE", "scraping_config.json")
     
     if os.path.exists(config_file):
         logger.info(f"[MODE] JSON Config Mode - using {config_file}")

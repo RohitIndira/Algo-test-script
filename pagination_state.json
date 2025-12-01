@@ -1,0 +1,24 @@
+{
+  "jobs": {
+    "default_0": {
+      "job_id": "default_0",
+      "status": "in_progress",
+      "current_account": "AdInfamous8880",
+      "total_posts_collected": 40,
+      "total_comments_collected": 0,
+      "pagination": {
+        "last_post_id": "1patclk",
+        "last_post_timestamp": 1764536457.0,
+        "last_batch_count": 0,
+        "reached_end": false
+      },
+      "accounts_used": [
+        "AdInfamous8880"
+      ],
+      "started_at": "2025-12-01T10:59:15.888462",
+      "completed_at": null,
+      "error": null
+    }
+  },
+  "last_updated": "2025-12-01T10:59:57.505972"
+}

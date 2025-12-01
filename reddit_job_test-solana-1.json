@@ -1,9 +1,0 @@
-{
-  "job_id": "test-solana-1",
-  "keyword": "solana",
-  "subreddit_filter": "solana",
-  "start_date": "2025-11-01T00:00:00+00:00",
-  "end_date": "2025-11-18T23:59:59+00:00",
-  "fetched_at": "2025-11-18T12:22:33.929228",
-  "posts": []
-}
